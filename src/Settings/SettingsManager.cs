@@ -16,6 +16,7 @@
 
 using System.Runtime.CompilerServices;
 using LibreccioWeather.Core.Configuration;
+using LibreccioWeather.Core.Localization;
 using LibreccioWeather.Core.Settings.Options;
 using LibreccioWeather.Core.Units;
 
@@ -346,7 +347,7 @@ public sealed class SettingsManager
     /// </summary>
     public bool IsForecastColumnTooltipEnabled
     {
-        get => _config.GetBoolean("forecast_column_tooltip", true);
+        get => _config.GetBoolean("forecast_column_tooltip", false);
         set => SetAndNotify(() => _config.PutBoolean("forecast_column_tooltip", value));
     }
 
@@ -407,6 +408,15 @@ public sealed class SettingsManager
     {
         get => _config.GetBoolean("item_animation_switch", true);
         set => SetAndNotify(() => _config.PutBoolean("item_animation_switch", value));
+    }
+
+    /// <summary>
+    /// The chosen date format, or null to follow the selected language.
+    /// </summary>
+    public DateFormat? DateFormat
+    {
+        get => DateFormat.GetInstance(_config.GetString("date_format", null));
+        set => SetAndNotify(() => _config.PutString("date_format", value?.Id ?? ""));
     }
 
     public string AlternateCalendar

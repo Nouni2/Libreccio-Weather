@@ -101,6 +101,7 @@ public partial class App : System.Windows.Application
         FormatterSettings.UseNumberFormatter = settings.UseNumberFormatter;
         FormatterSettings.UseMeasureFormat = settings.UseMeasureFormat;
         FormatterSettings.UseWindowsTimeZones = settings.IsWindowsTimeZonesEnabled;
+        FormatterSettings.DateFormat = settings.DateFormat;
         settings.SettingsChanged += (_, _) =>
         {
             RefreshRate.MatchesMonitor = settings.IsScreenRefreshRateEnabled;
@@ -108,6 +109,7 @@ public partial class App : System.Windows.Application
             FormatterSettings.UseNumberFormatter = settings.UseNumberFormatter;
             FormatterSettings.UseMeasureFormat = settings.UseMeasureFormat;
             FormatterSettings.UseWindowsTimeZones = settings.IsWindowsTimeZonesEnabled;
+            FormatterSettings.DateFormat = settings.DateFormat;
         };
 
         // The language is set before the first window opens, because translated text is read when XAML loads.

@@ -248,10 +248,14 @@ public static class SettingsPages
             withState: false);
 
         long lastRun = settings.WeatherUpdateLastTimestamp;
+        DateTimeOffset lastRunTime = DateTimeOffset.FromUnixTimeMilliseconds(lastRun).ToLocalTime();
+        string lastRunDate = settings.DateFormat is { } dateFormat
+            ? DateFormatting.GetFormattedNumericDate(lastRunTime, TimeZoneInfo.Local, dateFormat)
+            : lastRunTime.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
         string? lastRunSummary = lastRun > 0
             ? Strings.Format(
                 "settings_background_updates_worker_info_summary",
-                DateTimeOffset.FromUnixTimeMilliseconds(lastRun).ToLocalTime().ToString("yyyy-MM-dd HH:mm", CultureInfo.InvariantCulture))
+                lastRunDate + " " + lastRunTime.ToString("HH:mm", CultureInfo.InvariantCulture))
             : null;
 
         List<object> items =
@@ -332,6 +336,8 @@ public static class SettingsPages
                 selected,
                 value => main.ChangeLanguage(value.Length == 0 ? null : value),
                 isFirst: true),
+            SeparatorPreference.Small,
+            DateFormatPreference(main),
             SeparatorPreference.Small,
             new ClickablePreference(
                 Strings.Get("settings_units"),
@@ -874,6 +880,23 @@ public static class SettingsPages
     }
 
     // A stored calendar that is no longer offered selects the regional preference.
+    // Each format is named by the last day of the year written in it, which cannot be read with day and month swapped.
+    private static ListPreference DateFormatPreference(MainViewModel main)
+    {
+        DateTimeOffset example = new(DateTime.Today.Year, 12, 31, 12, 0, 0, TimeSpan.Zero);
+        string Name(DateFormat? format) => DateFormatting.GetFormattedNumericDate(example, TimeZoneInfo.Utc, format);
+        return new ListPreference(
+            main,
+            Strings.Get("settings_appearance_date_format"),
+            ["", .. DateFormat.All.Select(format => format.Id)],
+            [
+                Strings.Format("parenthesis", Strings.Get("settings_regional_preference"), Name(null)),
+                .. DateFormat.All.Select(Name),
+            ],
+            main.Settings.DateFormat?.Id ?? "",
+            value => main.Settings.DateFormat = DateFormat.GetInstance(value));
+    }
+
     private static ListPreference CalendarPreference(MainViewModel main)
     {
         IReadOnlyList<CalendarHelper.AlternateCalendar> calendars = CalendarHelper.GetCalendars();

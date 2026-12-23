@@ -18,6 +18,7 @@ using System.Globalization;
 using System.Windows;
 using System.Windows.Input;
 using System.Windows.Media;
+using LibreccioWeather.Display;
 using LibreccioWeather.Localization;
 using LibreccioWeather.ViewModels.Details;
 using Brush = System.Windows.Media.Brush;
@@ -89,7 +90,10 @@ public sealed class NowcastChartView : FrameworkElement
 
     protected override Size MeasureOverride(Size availableSize)
     {
-        return new Size(double.IsInfinity(availableSize.Width) ? 0 : availableSize.Width, ChartHeight);
+        // The height grows with the text size, in whole physical pixels, so the reference labels keep apart.
+        double density = VisualTreeHelper.GetDpi(this).DpiScaleY;
+        float height = (float)Math.Floor(ChartHeight * density + 0.5) * TextScale.FontScaleToApply;
+        return new Size(double.IsInfinity(availableSize.Width) ? 0 : availableSize.Width, Math.Floor(height + 0.5) / density);
     }
 
     protected override void OnRender(DrawingContext drawingContext)

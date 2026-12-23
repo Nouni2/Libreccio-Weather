@@ -31,6 +31,9 @@
   <data name="about_app" xml:space="preserve">
     <value>За апликацијата</value>
   </data>
+  <data name="about_check_for_app_updates" xml:space="preserve">
+    <value>Провери за ажурирања на апликацијата</value>
+  </data>
   <data name="about_contact" xml:space="preserve">
     <value>Контакт</value>
   </data>
@@ -49,6 +52,12 @@
   <data name="about_matrix" xml:space="preserve">
     <value>Матрична соба</value>
   </data>
+  <data name="about_no_new_updates" xml:space="preserve">
+    <value>Нема нови ажурирања</value>
+  </data>
+  <data name="about_open_link_message" xml:space="preserve">
+    <value>Да се отвори {0}?</value>
+  </data>
   <data name="about_privacy_policy" xml:space="preserve">
     <value>Политика за приватност</value>
   </data>
@@ -57,6 +66,9 @@
   </data>
   <data name="about_translators" xml:space="preserve">
     <value>Преведувачи</value>
+  </data>
+  <data name="about_update_check_eol" xml:space="preserve">
+    <value>Оваа верзија на Android повеќе не е поддржана</value>
   </data>
   <data name="accu_preference_day_values_0" xml:space="preserve">
     <value>1</value>
@@ -133,17 +145,35 @@
   <data name="action_about" xml:space="preserve">
     <value>За</value>
   </data>
+  <data name="action_add_as_location" xml:space="preserve">
+    <value>Додај како локација</value>
+  </data>
   <data name="action_add_current_location" xml:space="preserve">
     <value>Додадете моментална локација</value>
   </data>
   <data name="action_add_new_location" xml:space="preserve">
     <value>Додадете нова локација</value>
   </data>
+  <data name="action_allow" xml:space="preserve">
+    <value>Дозволи</value>
+  </data>
   <data name="action_back" xml:space="preserve">
     <value>Назад</value>
   </data>
+  <data name="action_change" xml:space="preserve">
+    <value>Промени</value>
+  </data>
   <data name="action_close" xml:space="preserve">
     <value>Затвори</value>
+  </data>
+  <data name="action_close_menu" xml:space="preserve">
+    <value>Затвори го менито</value>
+  </data>
+  <data name="action_configure_item" xml:space="preserve">
+    <value>Конфигурирај {0}</value>
+  </data>
+  <data name="action_confirm" xml:space="preserve">
+    <value>Потврди</value>
   </data>
   <data name="action_continue" xml:space="preserve">
     <value>Продолжи</value>
@@ -157,8 +187,20 @@
   <data name="action_done" xml:space="preserve">
     <value>Направено</value>
   </data>
+  <data name="action_download" xml:space="preserve">
+    <value>Преземи</value>
+  </data>
   <data name="action_edit" xml:space="preserve">
     <value>Уредување</value>
+  </data>
+  <data name="action_edit_location" xml:space="preserve">
+    <value>Уреди ја локацијава</value>
+  </data>
+  <data name="action_enable" xml:space="preserve">
+    <value>Овозможи</value>
+  </data>
+  <data name="action_grant_permission" xml:space="preserve">
+    <value>Допрете за да ја дадете дозволата.</value>
   </data>
   <data name="action_help" xml:space="preserve">
     <value>Помош</value>
@@ -175,11 +217,26 @@
   <data name="action_next" xml:space="preserve">
     <value>Следно</value>
   </data>
+  <data name="action_open_in_other_app" xml:space="preserve">
+    <value>Отвори во друга апликација</value>
+  </data>
+  <data name="action_open_in_other_app_description" xml:space="preserve">
+    <value>Отвори ја локацијава во друга апликација</value>
+  </data>
+  <data name="action_open_in_other_app_no_app" xml:space="preserve">
+    <value>Не е пронајдена апликација за карти</value>
+  </data>
   <data name="action_preview" xml:space="preserve">
     <value>Преглед</value>
   </data>
+  <data name="action_pull_down_to_refresh" xml:space="preserve">
+    <value>Повлечете надолу за освежување</value>
+  </data>
   <data name="action_refresh" xml:space="preserve">
     <value>Освежи</value>
+  </data>
+  <data name="action_reset_to_default" xml:space="preserve">
+    <value>Врати на стандардно</value>
   </data>
   <data name="action_restart" xml:space="preserve">
     <value>Рестарт</value>
@@ -199,8 +256,23 @@
   <data name="action_share" xml:space="preserve">
     <value>Споделете</value>
   </data>
+  <data name="action_share_no_app" xml:space="preserve">
+    <value>Не е пронајдена апликација за споделување</value>
+  </data>
+  <data name="action_show" xml:space="preserve">
+    <value>Прикажи</value>
+  </data>
   <data name="action_show_errors" xml:space="preserve">
     <value>Допрете за да видите детали</value>
+  </data>
+  <data name="action_toggle_data_type_menu" xml:space="preserve">
+    <value>Отвори или затвори го менито за избор на тип податоци</value>
+  </data>
+  <data name="action_translate" xml:space="preserve">
+    <value>Преведи</value>
+  </data>
+  <data name="action_translate_no_app" xml:space="preserve">
+    <value>Не е пронајдена апликација за преведување</value>
   </data>
   <data name="action_undo" xml:space="preserve">
     <value>Врати</value>
@@ -209,19 +281,49 @@
     <value>Квалитет на воздух</value>
   </data>
   <data name="air_quality_average" xml:space="preserve">
-    <value>Average</value>
+    <value>Просек</value>
+  </data>
+  <data name="air_quality_co_about" xml:space="preserve">
+    <value>За јаглерод моноксидот ({0})</value>
   </data>
   <data name="air_quality_co_full" xml:space="preserve">
     <value>Јаглерод моноксид ({0})</value>
   </data>
+  <data name="air_quality_co_index" xml:space="preserve">
+    <value>Скала на индексот на квалитет на воздухот за {0}</value>
+  </data>
+  <data name="air_quality_co_sources" xml:space="preserve">
+    <value>Обично настанува при нецелосно согорување на јаглеродни горива, како она во моторите на автомобилите и во термоелектраните.</value>
+  </data>
   <data name="air_quality_co_voice" xml:space="preserve">
     <value>Јаглерод моноксид</value>
+  </data>
+  <data name="air_quality_health_information" xml:space="preserve">
+    <value>Здравствени информации</value>
   </data>
   <data name="air_quality_index" xml:space="preserve">
     <value>Индекс на квалитет на воздух</value>
   </data>
+  <data name="air_quality_index_about" xml:space="preserve">
+    <value>За индексот на квалитет на воздухот</value>
+  </data>
+  <data name="air_quality_index_about_description_1" xml:space="preserve">
+    <value>Индексот на квалитет на воздухот (ИКВ) е скала што ви помага да разберете колку е загаден воздухот во одредено подрачје и какви се можните ризици за вашето здравје.</value>
+  </data>
+  <data name="air_quality_index_about_description_2" xml:space="preserve">
+    <value>Скалата во оваа апликација се заснова на препораките на Светската здравствена организација, а не на локалните прописи, за категориите да имаат смисла и полесно да се споредуваат нивоата на загаденост меѓу државите.</value>
+  </data>
   <data name="air_quality_index_description" xml:space="preserve">
-    <value>Description</value>
+    <value>Опис</value>
+  </data>
+  <data name="air_quality_index_harmless_exposure" xml:space="preserve">
+    <value>Безопасна изложеност</value>
+  </data>
+  <data name="air_quality_index_scale" xml:space="preserve">
+    <value>Скала на индексот на квалитет на воздухот</value>
+  </data>
+  <data name="air_quality_index_short" xml:space="preserve">
+    <value>ИКВ</value>
   </data>
   <data name="air_quality_level_1" xml:space="preserve">
     <value>Одлично</value>
@@ -229,11 +331,17 @@
   <data name="air_quality_level_1_description" xml:space="preserve">
     <value>Квалитетот на воздухот е идеален за повеќето лица; уживај во активностите на отворено.</value>
   </data>
+  <data name="air_quality_level_1_harmless_exposure" xml:space="preserve">
+    <value>&gt; 1 година</value>
+  </data>
   <data name="air_quality_level_2" xml:space="preserve">
     <value>Просечно</value>
   </data>
   <data name="air_quality_level_2_description" xml:space="preserve">
     <value>Квалитетот на воздухот е генерално прифатлив за повеќето лица. Меѓутоа, чувствителните групи може да имаат мали или умерени симптоми како последица на долгорочната изложеност.</value>
+  </data>
+  <data name="air_quality_level_2_harmless_exposure" xml:space="preserve">
+    <value>&lt; 1 година</value>
   </data>
   <data name="air_quality_level_3" xml:space="preserve">
     <value>Слабо</value>
@@ -241,11 +349,17 @@
   <data name="air_quality_level_3_description" xml:space="preserve">
     <value>Воздухот достигна високо ниво на загадување и е штетен за здравјето кај чуствителните групи. Намали го времето поминато надвор ако чувствуваш симптоми како што се отежнато дишење или иритација на грлото.</value>
   </data>
+  <data name="air_quality_level_3_harmless_exposure" xml:space="preserve">
+    <value>&lt; 1 ден</value>
+  </data>
   <data name="air_quality_level_4" xml:space="preserve">
     <value>Штетно за здравјето</value>
   </data>
   <data name="air_quality_level_4_description" xml:space="preserve">
     <value>Лицата од чувствителните групи може веднаш да ги осетат ефектите врз здравјето. Здравите лица може да имаат тешкотии при дишењето и иритација на грлото со продолженото изложување. Ограничи ги активностите во природа.</value>
+  </data>
+  <data name="air_quality_level_4_harmless_exposure" xml:space="preserve">
+    <value>&lt; 1 час</value>
   </data>
   <data name="air_quality_level_5" xml:space="preserve">
     <value>Особено штетно за здравјето</value>
@@ -253,11 +367,17 @@
   <data name="air_quality_level_5_description" xml:space="preserve">
     <value>Лицата од чувствителните групи може веднаш да ги осетат ефектите врз здравјето и треба да избегнуваат активности на отворено. Здравите лица веројатно ќе имаат тешкотии при дишењето и иритација на грлото; размисли да останеш во затворено и да ги презакажеш активностите во природа.</value>
   </data>
+  <data name="air_quality_level_5_harmless_exposure" xml:space="preserve">
+    <value>&lt; неколку минути</value>
+  </data>
   <data name="air_quality_level_6" xml:space="preserve">
     <value>Опасно</value>
   </data>
   <data name="air_quality_level_6_description" xml:space="preserve">
     <value>Секоја изложеност на воздух, дури и за неколку минути, може да има сериозни последици врз здравјето на секого. Ограничи ги активностите во природа.</value>
+  </data>
+  <data name="air_quality_level_6_harmless_exposure" xml:space="preserve">
+    <value>&lt; 1 минута</value>
   </data>
   <data name="air_quality_level_descriptions_0" xml:space="preserve">
     <value>Квалитетот на воздухот е идеален за повеќето лица; уживај во активностите на отворено.</value>
@@ -278,22 +398,22 @@
     <value>Секоја изложеност на воздух, дури и за неколку минути, може да има сериозни последици врз здравјето на секого. Ограничи ги активностите во природа.</value>
   </data>
   <data name="air_quality_level_harmless_exposures_0" xml:space="preserve">
-    <value>&gt; 1 year</value>
+    <value>&gt; 1 година</value>
   </data>
   <data name="air_quality_level_harmless_exposures_1" xml:space="preserve">
-    <value>&lt; 1 year</value>
+    <value>&lt; 1 година</value>
   </data>
   <data name="air_quality_level_harmless_exposures_2" xml:space="preserve">
-    <value>&lt; 1 day</value>
+    <value>&lt; 1 ден</value>
   </data>
   <data name="air_quality_level_harmless_exposures_3" xml:space="preserve">
-    <value>&lt; 1 hour</value>
+    <value>&lt; 1 час</value>
   </data>
   <data name="air_quality_level_harmless_exposures_4" xml:space="preserve">
-    <value>&lt; a few minutes</value>
+    <value>&lt; неколку минути</value>
   </data>
   <data name="air_quality_level_harmless_exposures_5" xml:space="preserve">
-    <value>&lt; 1 minute</value>
+    <value>&lt; 1 минута</value>
   </data>
   <data name="air_quality_levels_0" xml:space="preserve">
     <value>Одлично</value>
@@ -313,14 +433,32 @@
   <data name="air_quality_levels_5" xml:space="preserve">
     <value>Опасно</value>
   </data>
+  <data name="air_quality_no2_about" xml:space="preserve">
+    <value>За азот диоксидот ({0})</value>
+  </data>
   <data name="air_quality_no2_full" xml:space="preserve">
     <value>Азот диоксид ({0})</value>
+  </data>
+  <data name="air_quality_no2_index" xml:space="preserve">
+    <value>Скала на индексот на квалитет на воздухот за {0}</value>
+  </data>
+  <data name="air_quality_no2_sources" xml:space="preserve">
+    <value>Главни извори се процесите на согорување гориво, како оние во индустријата и сообраќајот.</value>
   </data>
   <data name="air_quality_no2_voice" xml:space="preserve">
     <value>Азот диоксид</value>
   </data>
+  <data name="air_quality_o3_about" xml:space="preserve">
+    <value>За приземниот озон ({0})</value>
+  </data>
   <data name="air_quality_o3_full" xml:space="preserve">
     <value>Приземен озон ({0})</value>
+  </data>
+  <data name="air_quality_o3_index" xml:space="preserve">
+    <value>Скала на индексот на квалитет на воздухот за {0}</value>
+  </data>
+  <data name="air_quality_o3_sources" xml:space="preserve">
+    <value>Озонот настанува со хемиска реакција меѓу кислородот во атмосферата, азотните оксиди, јаглерод моноксидот и органските соединенија, под влијание на сончевата светлина.</value>
   </data>
   <data name="air_quality_o3_voice" xml:space="preserve">
     <value>Озон</value>
@@ -328,17 +466,56 @@
   <data name="air_quality_pm10" xml:space="preserve">
     <value>PM10</value>
   </data>
+  <data name="air_quality_pm10_about" xml:space="preserve">
+    <value>За вдишливите честички ({0})</value>
+  </data>
+  <data name="air_quality_pm10_full" xml:space="preserve">
+    <value>Вдишливи честички (&lt; {0})</value>
+  </data>
+  <data name="air_quality_pm10_index" xml:space="preserve">
+    <value>Скала на индексот на квалитет на воздухот за {0}</value>
+  </data>
   <data name="air_quality_pm10_voice" xml:space="preserve">
     <value>ПМ десет</value>
   </data>
   <data name="air_quality_pm25" xml:space="preserve">
     <value>PM2.5</value>
   </data>
+  <data name="air_quality_pm25_about" xml:space="preserve">
+    <value>За фините честички ({0})</value>
+  </data>
+  <data name="air_quality_pm25_full" xml:space="preserve">
+    <value>Фини честички (&lt; {0})</value>
+  </data>
+  <data name="air_quality_pm25_index" xml:space="preserve">
+    <value>Скала на индексот на квалитет на воздухот за {0}</value>
+  </data>
   <data name="air_quality_pm25_voice" xml:space="preserve">
     <value>ПМ два и пол</value>
   </data>
+  <data name="air_quality_pm_sources" xml:space="preserve">
+    <value>Главни извори се процесите на согорување (на пр. термоелектрани, греење во домовите, издувни гасови од автомобили, шумски пожари), механичките процеси (на пр. градежништво, минерална прашина, земјоделство) и биолошките честички (на пр. полен, мувла, бактерии, вируси).</value>
+  </data>
+  <data name="air_quality_pollutant_details" xml:space="preserve">
+    <value>Детали за загадувачот</value>
+  </data>
+  <data name="air_quality_pollutant_primary" xml:space="preserve">
+    <value>Главен загадувач</value>
+  </data>
+  <data name="air_quality_short" xml:space="preserve">
+    <value>Воздух</value>
+  </data>
+  <data name="air_quality_so2_about" xml:space="preserve">
+    <value>За сулфур диоксидот ({0})</value>
+  </data>
   <data name="air_quality_so2_full" xml:space="preserve">
     <value>Сулфур диоксид ({0})</value>
+  </data>
+  <data name="air_quality_so2_index" xml:space="preserve">
+    <value>Скала на индексот на квалитет на воздухот за {0}</value>
+  </data>
+  <data name="air_quality_so2_sources" xml:space="preserve">
+    <value>Главни извори се процесите на согорување гориво што содржи сулфур во индустријата, сообраќајот и термоелектраните.</value>
   </data>
   <data name="air_quality_so2_voice" xml:space="preserve">
     <value>Сулфур диоксид</value>
@@ -430,20 +607,71 @@
   <data name="background_animation_values_2" xml:space="preserve">
     <value>disabled</value>
   </data>
+  <data name="broadcast_source_breezy_weather_update_notifier" xml:space="preserve">
+    <value>Известувач за ажурирање на локацијата на {0}</value>
+  </data>
   <data name="ceiling" xml:space="preserve">
     <value>Таванот</value>
   </data>
   <data name="ceiling_short" xml:space="preserve">
     <value>Таванот</value>
   </data>
+  <data name="chart_average" xml:space="preserve">
+    <value>Просек</value>
+  </data>
+  <data name="chart_maximum_value" xml:space="preserve">
+    <value>Максимална вредност</value>
+  </data>
+  <data name="chart_no_daily_data" xml:space="preserve">
+    <value>Нема податоци за овој ден.</value>
+  </data>
+  <data name="chart_no_hourly_data" xml:space="preserve">
+    <value>Нема податоци по часови.</value>
+  </data>
+  <data name="chart_not_enough_hourly_data" xml:space="preserve">
+    <value>Нема доволно податоци по часови за да се прикаже графикон за овој ден.</value>
+  </data>
+  <data name="clock" xml:space="preserve">
+    <value>Часовник</value>
+  </data>
   <data name="cloud_cover" xml:space="preserve">
     <value>Покривка на облаци</value>
+  </data>
+  <data name="cloud_cover_about" xml:space="preserve">
+    <value>За облачноста</value>
+  </data>
+  <data name="cloud_cover_about_description" xml:space="preserve">
+    <value>Облачноста е просечниот процент од небото покриен со облаци. Облачноста е поврзана со бројот на сончеви часови.</value>
+  </data>
+  <data name="cloud_cover_from_to_description" xml:space="preserve">
+    <value>{0} до {1}</value>
+  </data>
+  <data name="cloud_cover_from_to_number" xml:space="preserve">
+    <value>{0} до {1}</value>
+  </data>
+  <data name="cloud_cover_scale" xml:space="preserve">
+    <value>Скала на облачноста</value>
+  </data>
+  <data name="cloud_cover_short" xml:space="preserve">
+    <value>Облачност</value>
+  </data>
+  <data name="common_weather_text_blowing_snow" xml:space="preserve">
+    <value>Снежна виулица</value>
   </data>
   <data name="common_weather_text_clear_sky" xml:space="preserve">
     <value>Чисто небо</value>
   </data>
   <data name="common_weather_text_cloudy" xml:space="preserve">
     <value>Облачно</value>
+  </data>
+  <data name="common_weather_text_cold" xml:space="preserve">
+    <value>Студено</value>
+  </data>
+  <data name="common_weather_text_cool" xml:space="preserve">
+    <value>Свежо</value>
+  </data>
+  <data name="common_weather_text_drifting_snow" xml:space="preserve">
+    <value>Наноси од снег</value>
   </data>
   <data name="common_weather_text_drizzle" xml:space="preserve">
     <value>Ситен дожд</value>
@@ -466,11 +694,38 @@
   <data name="common_weather_text_drizzle_moderate" xml:space="preserve">
     <value>Умерен дожд</value>
   </data>
+  <data name="common_weather_text_dry" xml:space="preserve">
+    <value>Суво</value>
+  </data>
+  <data name="common_weather_text_dust" xml:space="preserve">
+    <value>Прашина</value>
+  </data>
+  <data name="common_weather_text_dust_storm" xml:space="preserve">
+    <value>Бура од прашина</value>
+  </data>
   <data name="common_weather_text_fog" xml:space="preserve">
     <value>Магла</value>
   </data>
+  <data name="common_weather_text_frost" xml:space="preserve">
+    <value>Слана</value>
+  </data>
+  <data name="common_weather_text_glaze" xml:space="preserve">
+    <value>Поледица</value>
+  </data>
+  <data name="common_weather_text_hot" xml:space="preserve">
+    <value>Жешко</value>
+  </data>
+  <data name="common_weather_text_humid" xml:space="preserve">
+    <value>Влажно</value>
+  </data>
+  <data name="common_weather_text_mist" xml:space="preserve">
+    <value>Измаглица</value>
+  </data>
   <data name="common_weather_text_mostly_clear" xml:space="preserve">
     <value>Главно јасно</value>
+  </data>
+  <data name="common_weather_text_mostly_cloudy" xml:space="preserve">
+    <value>Претежно облачно</value>
   </data>
   <data name="common_weather_text_overcast" xml:space="preserve">
     <value>Облачно</value>
@@ -529,6 +784,12 @@
   <data name="common_weather_text_rain_snow_mixed_showers_light" xml:space="preserve">
     <value>Помешани врнежи од слаб дожд и снег</value>
   </data>
+  <data name="common_weather_text_sand_storm" xml:space="preserve">
+    <value>Песочна бура</value>
+  </data>
+  <data name="common_weather_text_smoke" xml:space="preserve">
+    <value>Чад</value>
+  </data>
   <data name="common_weather_text_snow" xml:space="preserve">
     <value>Снег</value>
   </data>
@@ -553,17 +814,47 @@
   <data name="common_weather_text_snow_showers_light" xml:space="preserve">
     <value>Слаби врнежи од снег</value>
   </data>
+  <data name="common_weather_text_squall" xml:space="preserve">
+    <value>Силен налет на ветер</value>
+  </data>
+  <data name="common_weather_text_tornado" xml:space="preserve">
+    <value>Торнадо</value>
+  </data>
+  <data name="common_weather_text_warm" xml:space="preserve">
+    <value>Топло</value>
+  </data>
+  <data name="conditions" xml:space="preserve">
+    <value>Услови</value>
+  </data>
+  <data name="content_provider_permission_description" xml:space="preserve">
+    <value>добивање временски информации од Breezy Weather, вклучително и координатите на вашите локации, како тековната локација ако сте ја додале</value>
+  </data>
+  <data name="content_provider_permission_label" xml:space="preserve">
+    <value>Читање податоци од Breezy Weather</value>
+  </data>
   <data name="current_weather" xml:space="preserve">
     <value>Времето во моментов</value>
   </data>
   <data name="daily_forecast" xml:space="preserve">
     <value>Дневна прогноза</value>
   </data>
+  <data name="daily_summary" xml:space="preserve">
+    <value>Дневен преглед</value>
+  </data>
+  <data name="daily_today" xml:space="preserve">
+    <value>Денес</value>
+  </data>
   <data name="daily_today_short" xml:space="preserve">
     <value>Ден</value>
   </data>
+  <data name="daily_tomorrow" xml:space="preserve">
+    <value>Утре</value>
+  </data>
   <data name="daily_tomorrow_short" xml:space="preserve">
     <value>Утр</value>
+  </data>
+  <data name="daily_yesterday" xml:space="preserve">
+    <value>Вчера</value>
   </data>
   <data name="daily_yesterday_short" xml:space="preserve">
     <value>Вчр</value>
@@ -593,16 +884,43 @@
     <value>Темно</value>
   </data>
   <data name="dark_modes_location_0" xml:space="preserve">
-    <value>Follow day/night</value>
+    <value>Според денот и ноќта</value>
   </data>
   <data name="dark_modes_location_1" xml:space="preserve">
-    <value>Always dark when app is in dark mode</value>
+    <value>Секогаш темно кога апликацијата е во темен режим</value>
+  </data>
+  <data name="data_modified" xml:space="preserve">
+    <value>Овој материјал е изменет од оригиналот од страна на {0}, главно за пресметување или екстраполирање на податоците што недостасуваат.</value>
+  </data>
+  <data name="data_sources" xml:space="preserve">
+    <value>Извори на податоци</value>
   </data>
   <data name="daytime" xml:space="preserve">
     <value>Во текот на денот</value>
   </data>
+  <data name="daytime_short" xml:space="preserve">
+    <value>Ден</value>
+  </data>
   <data name="dew_point" xml:space="preserve">
     <value>Точка на роса</value>
+  </data>
+  <data name="dew_point_about" xml:space="preserve">
+    <value>За точката на роса</value>
+  </data>
+  <data name="dew_point_about_description" xml:space="preserve">
+    <value>Точката на роса е температурата до која треба да се олади воздухот за релативната влажност да достигне {0}.</value>
+  </data>
+  <data name="dew_point_from_to_number" xml:space="preserve">
+    <value>{0} до {1}</value>
+  </data>
+  <data name="dew_point_short" xml:space="preserve">
+    <value>Точка роса</value>
+  </data>
+  <data name="dialog_app_update_check_content" xml:space="preserve">
+    <value>Допрете тука за да ги вклучите известувањата за ажурирања на апликацијата.</value>
+  </data>
+  <data name="dialog_app_update_check_title" xml:space="preserve">
+    <value>Бидете во тек</value>
   </data>
   <data name="dialog_permissions_location_background_content" xml:space="preserve">
     <value>За да ѝ дозволиме на апликацијата пристап до информациите за локацијата во заднина, за да можеме да ги согледаме промените на локацијата и да ви обезбедиме валидни временски податоци, поставете го пристапот до локацијата како „Дозволи цело време“.</value>
@@ -622,8 +940,50 @@
   <data name="dialog_permissions_notification_title" xml:space="preserve">
     <value>Останете информирани</value>
   </data>
+  <data name="dialog_refresh_error_details_content" xml:space="preserve">
+    <value>Допрете на пораките за грешка со прашалник за да добиете дополнителна помош.</value>
+  </data>
+  <data name="dialog_refresh_error_details_title" xml:space="preserve">
+    <value>Грешки при освежување</value>
+  </data>
+  <data name="dialog_time_picker_input_time" xml:space="preserve">
+    <value>Внесете време</value>
+  </data>
+  <data name="dialog_time_picker_select_time" xml:space="preserve">
+    <value>Изберете време</value>
+  </data>
+  <data name="dialog_time_picker_toggle_text_input_voice" xml:space="preserve">
+    <value>Префрли на внес со текст</value>
+  </data>
+  <data name="dialog_time_picker_toggle_touch_input_voice" xml:space="preserve">
+    <value>Префрли на внес со допир</value>
+  </data>
   <data name="ephemeris" xml:space="preserve">
     <value>Сонце и месечина</value>
+  </data>
+  <data name="ephemeris_about" xml:space="preserve">
+    <value>За изгревот и заоѓањето</value>
+  </data>
+  <data name="ephemeris_about_dawn" xml:space="preserve">
+    <value>Зората е мигот кога пред изгрејсонце се појавува првата видлива светлина на денот.</value>
+  </data>
+  <data name="ephemeris_about_dusk" xml:space="preserve">
+    <value>Самракот е најтемната фаза од здрачувањето пред да исчезне последната видлива светлина.</value>
+  </data>
+  <data name="ephemeris_about_rise" xml:space="preserve">
+    <value>Изгревот е мигот кога сонцето или месечината целосно ќе се појави над хоризонтот.</value>
+  </data>
+  <data name="ephemeris_about_set" xml:space="preserve">
+    <value>Заоѓањето е мигот кога сонцето или месечината целосно ќе исчезне под хоризонтот.</value>
+  </data>
+  <data name="ephemeris_dawn_at" xml:space="preserve">
+    <value>Зора во {0}</value>
+  </data>
+  <data name="ephemeris_dusk_at" xml:space="preserve">
+    <value>Самрак во {0}</value>
+  </data>
+  <data name="ephemeris_moon" xml:space="preserve">
+    <value>Месечина</value>
   </data>
   <data name="ephemeris_moon_phase_first_quarter" xml:space="preserve">
     <value>Прва четвртина</value>
@@ -655,6 +1015,15 @@
   <data name="ephemeris_moonset_at" xml:space="preserve">
     <value>Заоѓање на месечината на {0}</value>
   </data>
+  <data name="ephemeris_polar_day" xml:space="preserve">
+    <value>Поларен ден</value>
+  </data>
+  <data name="ephemeris_polar_night" xml:space="preserve">
+    <value>Поларна ноќ</value>
+  </data>
+  <data name="ephemeris_sun" xml:space="preserve">
+    <value>Сонце</value>
+  </data>
   <data name="ephemeris_sunrise_at" xml:space="preserve">
     <value>Изгрејсонце во {0}</value>
   </data>
@@ -671,13 +1040,13 @@
     <value>Облачно</value>
   </data>
   <data name="hko_weather_text_cold" xml:space="preserve">
-    <value>Cold</value>
+    <value>Студено</value>
   </data>
   <data name="hko_weather_text_cool" xml:space="preserve">
-    <value>Cool</value>
+    <value>Свежо</value>
   </data>
   <data name="hko_weather_text_dry" xml:space="preserve">
-    <value>Dry</value>
+    <value>Суво</value>
   </data>
   <data name="hko_weather_text_fine" xml:space="preserve">
     <value>Чисто небо</value>
@@ -692,22 +1061,22 @@
     <value>Силен дожд</value>
   </data>
   <data name="hko_weather_text_hot" xml:space="preserve">
-    <value>Hot</value>
+    <value>Жешко</value>
   </data>
   <data name="hko_weather_text_humid" xml:space="preserve">
-    <value>Humid</value>
+    <value>Влажно</value>
   </data>
   <data name="hko_weather_text_light_rain" xml:space="preserve">
     <value>Слаб дожд</value>
   </data>
   <data name="hko_weather_text_mainly_cloudy" xml:space="preserve">
-    <value>Mostly cloudy</value>
+    <value>Претежно облачно</value>
   </data>
   <data name="hko_weather_text_mainly_fine" xml:space="preserve">
     <value>Главно јасно</value>
   </data>
   <data name="hko_weather_text_mist" xml:space="preserve">
-    <value>Mist</value>
+    <value>Измаглица</value>
   </data>
   <data name="hko_weather_text_overcast" xml:space="preserve">
     <value>Облачно</value>
@@ -722,7 +1091,7 @@
     <value>Невреме со грмотевици</value>
   </data>
   <data name="hko_weather_text_warm" xml:space="preserve">
-    <value>Warm</value>
+    <value>Топло</value>
   </data>
   <data name="hko_weather_text_windy" xml:space="preserve">
     <value>Ветер</value>
@@ -733,14 +1102,23 @@
   <data name="humidity" xml:space="preserve">
     <value>Влажност</value>
   </data>
+  <data name="humidity_about" xml:space="preserve">
+    <value>За релативната влажност</value>
+  </data>
+  <data name="humidity_about_description" xml:space="preserve">
+    <value>Релативната влажност, попозната само како влажност, е процентот на водена пареа во воздухот во однос на најголемото количество што воздухот може да го задржи на дадена температура.</value>
+  </data>
   <data name="humidity_dew_point" xml:space="preserve">
     <value>Влажност / Точка на росење</value>
+  </data>
+  <data name="humidity_from_to_number" xml:space="preserve">
+    <value>{0} до {1}</value>
   </data>
   <data name="humidity_short" xml:space="preserve">
     <value>Влажност</value>
   </data>
   <data name="knmi_weather_text_cloudy_with_sun" xml:space="preserve">
-    <value>Mostly cloudy</value>
+    <value>Претежно облачно</value>
   </data>
   <data name="knmi_weather_text_fog" xml:space="preserve">
     <value>Магла</value>
@@ -759,6 +1137,15 @@
   </data>
   <data name="knmi_weather_text_sunny" xml:space="preserve">
     <value>Чисто небо</value>
+  </data>
+  <data name="label_collapsed" xml:space="preserve">
+    <value>Собрано</value>
+  </data>
+  <data name="label_description" xml:space="preserve">
+    <value>Опис</value>
+  </data>
+  <data name="label_expanded" xml:space="preserve">
+    <value>Проширено</value>
   </data>
   <data name="live_wallpaper_day_night_type_values_0" xml:space="preserve">
     <value>auto</value>
@@ -862,11 +1249,29 @@
   <data name="location_current_not_found_yet" xml:space="preserve">
     <value>Тековната локација сè уште не е пронајдена…</value>
   </data>
+  <data name="location_custom_name" xml:space="preserve">
+    <value>Сопствено име</value>
+  </data>
+  <data name="location_delete_location_dialog_message" xml:space="preserve">
+    <value>Ќе ја избришете „{0}“ од списокот со зачувани локации.</value>
+  </data>
+  <data name="location_delete_location_dialog_message_no_name" xml:space="preserve">
+    <value>Ќе ја избришете оваа локација од списокот со зачувани локации.</value>
+  </data>
+  <data name="location_delete_location_dialog_title" xml:space="preserve">
+    <value>Да се избрише локацијата?</value>
+  </data>
   <data name="location_dialog_failed_to_locate_action_add_manually" xml:space="preserve">
     <value>Додајте локација рачно и избришете ја „{0}”</value>
   </data>
   <data name="location_dialog_failed_to_locate_action_select_source" xml:space="preserve">
     <value>Изберете услуга за локација</value>
+  </data>
+  <data name="location_has_active_alerts" xml:space="preserve">
+    <value>Активно предупредување</value>
+  </data>
+  <data name="location_last_updated_x" xml:space="preserve">
+    <value>Последно ажурирано {0}</value>
   </data>
   <data name="location_message_added" xml:space="preserve">
     <value>Додадена е локација</value>
@@ -882,6 +1287,9 @@
   </data>
   <data name="location_message_list_cannot_be_empty" xml:space="preserve">
     <value>Списокот со локации не може да биде празен</value>
+  </data>
+  <data name="location_message_location_access_off" xml:space="preserve">
+    <value>Пристапот до локацијата е исклучен</value>
   </data>
   <data name="location_message_permission_background_missing" xml:space="preserve">
     <value>Недостасува дозвола за пристап до локацијата во заднина</value>
@@ -900,6 +1308,9 @@
   </data>
   <data name="location_results_by" xml:space="preserve">
     <value>Резултати од локацијата за {0}</value>
+  </data>
+  <data name="location_reverse_geocoding" xml:space="preserve">
+    <value>Пребарување адреса</value>
   </data>
   <data name="location_search_change_source" xml:space="preserve">
     <value>Променете ја локацијата извор на пребарување</value>
@@ -925,8 +1336,23 @@
   <data name="locations" xml:space="preserve">
     <value>Локации</value>
   </data>
+  <data name="message_incompatible_times_content" xml:space="preserve">
+    <value>Променете го изворот за прогноза или за квалитет на воздухот за времињата да се совпаѓаат.</value>
+  </data>
+  <data name="message_incompatible_times_title" xml:space="preserve">
+    <value>Неусогласени времиња на прогнозата</value>
+  </data>
+  <data name="message_invalid_incomplete_data" xml:space="preserve">
+    <value>Од серверот се примени неважечки или нецелосни податоци</value>
+  </data>
+  <data name="message_multiple_refresh_errors" xml:space="preserve">
+    <value>Освежено со грешки</value>
+  </data>
   <data name="message_network_unavailable" xml:space="preserve">
     <value>Мрежата е недостапна</value>
+  </data>
+  <data name="message_outdated_server_data" xml:space="preserve">
+    <value>Од серверот се примени застарени податоци</value>
   </data>
   <data name="message_parsing_error_content" xml:space="preserve">
     <value>Проверете дали сте ја ажурирале на најновата верзија на апликацијата. Серверот можеби е привремено недостапен, во тој случај, обидете се повторно подоцна. Ако проблемот продолжи, ве молиме исфрлете го дневникот за падови од поставките за отстранување грешки и пријавете проблем на GitHub.</value>
@@ -934,8 +1360,29 @@
   <data name="message_parsing_error_title" xml:space="preserve">
     <value>Не успеа да се анализираат временските податоци</value>
   </data>
+  <data name="message_please_wait_refresh" xml:space="preserve">
+    <value>Почекајте да заврши освежувањето</value>
+  </data>
+  <data name="message_server_insecure_title" xml:space="preserve">
+    <value>Безбедното поврзување не успеа</value>
+  </data>
   <data name="message_server_timeout" xml:space="preserve">
     <value>Времето на барањето истече</value>
+  </data>
+  <data name="message_server_unavailable_content" xml:space="preserve">
+    <value>Ова обично е привремена грешка. Ако грешката продолжи, пријавете проблем на GitHub.</value>
+  </data>
+  <data name="message_server_unavailable_title" xml:space="preserve">
+    <value>Серверот е недостапен</value>
+  </data>
+  <data name="message_source_non_free_network_content" xml:space="preserve">
+    <value>Ја користите Freenet верзијата на апликацијата, која поддржува само извори хостирани на слободна мрежа. За да продолжите да го користите овој извор, вратете се на Standard верзијата. Инаку, изберете друг извор.</value>
+  </data>
+  <data name="message_source_non_free_network_title" xml:space="preserve">
+    <value>Овој извор бара Standard верзија на апликацијата</value>
+  </data>
+  <data name="message_source_not_installed_error_content" xml:space="preserve">
+    <value>Променете ги изворите за времето за оваа локација или избришете ја и повторно додајте ја.</value>
   </data>
   <data name="message_source_not_installed_error_title" xml:space="preserve">
     <value>Изворот повеќе не е достапен</value>
@@ -959,7 +1406,7 @@
     <value>Магла</value>
   </data>
   <data name="meteoam_weather_text_mainly_cloudy" xml:space="preserve">
-    <value>Mostly cloudy</value>
+    <value>Претежно облачно</value>
   </data>
   <data name="meteoam_weather_text_overcast" xml:space="preserve">
     <value>Облачно</value>
@@ -980,16 +1427,19 @@
     <value>Дожд и снег измешани</value>
   </data>
   <data name="meteoam_weather_text_sand_storm" xml:space="preserve">
-    <value>Sand storm</value>
+    <value>Песочна бура</value>
   </data>
   <data name="meteoam_weather_text_smoke" xml:space="preserve">
-    <value>Smoke</value>
+    <value>Чад</value>
   </data>
   <data name="meteoam_weather_text_snow" xml:space="preserve">
     <value>Снег</value>
   </data>
   <data name="meteoam_weather_text_thunderstorm" xml:space="preserve">
     <value>Невреме со грмотевици</value>
+  </data>
+  <data name="meteoam_weather_text_tornado_watersprout" xml:space="preserve">
+    <value>Торнадо или морска пијавица</value>
   </data>
   <data name="metno_weather_text_andthunder" xml:space="preserve">
     <value>{0} и гром</value>
@@ -1066,8 +1516,20 @@
   <data name="nighttime" xml:space="preserve">
     <value>Ноќно време</value>
   </data>
+  <data name="nighttime_details" xml:space="preserve">
+    <value>Почнува навечер и трае до зората наредниот ден</value>
+  </data>
+  <data name="nighttime_short" xml:space="preserve">
+    <value>Ноќ</value>
+  </data>
+  <data name="notification_app_update_available" xml:space="preserve">
+    <value>Достапна е нова верзија!</value>
+  </data>
   <data name="notification_channel_alerts" xml:space="preserve">
     <value>Известувања</value>
+  </data>
+  <data name="notification_channel_app_updates" xml:space="preserve">
+    <value>Ажурирања на апликацијата</value>
   </data>
   <data name="notification_channel_background_services" xml:space="preserve">
     <value>Услуги во позадина</value>
@@ -1153,6 +1615,12 @@
   <data name="notification_text_colors_2" xml:space="preserve">
     <value>Светлина</value>
   </data>
+  <data name="notification_update_error_one" xml:space="preserve">
+    <value>{0} ажурирање не успеа</value>
+  </data>
+  <data name="notification_update_error_other" xml:space="preserve">
+    <value>{0} ажурирања не успеаја</value>
+  </data>
   <data name="notification_updating_weather_data" xml:space="preserve">
     <value>Се ажурираат временските податоци ({0}/{1})</value>
   </data>
@@ -1166,154 +1634,157 @@
     <value>ECMWF IFS HRES 9 km</value>
   </data>
   <data name="open_meteo_weather_models_10" xml:space="preserve">
-    <value>NCEP NAM U.S. Conus</value>
-  </data>
-  <data name="open_meteo_weather_models_11" xml:space="preserve">
     <value>NCEP AIGFS 0.25°</value>
   </data>
-  <data name="open_meteo_weather_models_12" xml:space="preserve">
+  <data name="open_meteo_weather_models_11" xml:space="preserve">
     <value>NCEP HGEFS 0.25° Ensemble Mean</value>
   </data>
-  <data name="open_meteo_weather_models_13" xml:space="preserve">
+  <data name="open_meteo_weather_models_12" xml:space="preserve">
     <value>JMA Seamless</value>
   </data>
-  <data name="open_meteo_weather_models_14" xml:space="preserve">
+  <data name="open_meteo_weather_models_13" xml:space="preserve">
     <value>JMA MSM</value>
   </data>
-  <data name="open_meteo_weather_models_15" xml:space="preserve">
+  <data name="open_meteo_weather_models_14" xml:space="preserve">
     <value>JMA GSM</value>
   </data>
+  <data name="open_meteo_weather_models_15" xml:space="preserve">
+    <value>DWD ICON Seamless</value>
+  </data>
   <data name="open_meteo_weather_models_16" xml:space="preserve">
-    <value>KMA Seamless</value>
+    <value>DWD ICON Global</value>
   </data>
   <data name="open_meteo_weather_models_17" xml:space="preserve">
-    <value>KMA LDPS</value>
+    <value>DWD ICON Global Native</value>
   </data>
   <data name="open_meteo_weather_models_18" xml:space="preserve">
-    <value>KMA GDPS</value>
+    <value>DWD AICON Global Native</value>
   </data>
   <data name="open_meteo_weather_models_19" xml:space="preserve">
-    <value>DWD ICON Seamless</value>
+    <value>DWD ICON EU</value>
   </data>
   <data name="open_meteo_weather_models_2" xml:space="preserve">
     <value>ECMWF IFS 0.25°</value>
   </data>
   <data name="open_meteo_weather_models_20" xml:space="preserve">
-    <value>DWD ICON Global</value>
+    <value>DWD ICON EU Native</value>
   </data>
   <data name="open_meteo_weather_models_21" xml:space="preserve">
-    <value>DWD ICON EU</value>
-  </data>
-  <data name="open_meteo_weather_models_22" xml:space="preserve">
     <value>DWD ICON D2</value>
   </data>
+  <data name="open_meteo_weather_models_22" xml:space="preserve">
+    <value>DWD ICON D2 Native</value>
+  </data>
   <data name="open_meteo_weather_models_23" xml:space="preserve">
-    <value>GEM Seamless</value>
+    <value>DWD ICON D2 RUC Native</value>
   </data>
   <data name="open_meteo_weather_models_24" xml:space="preserve">
-    <value>GEM Global</value>
+    <value>GEM Seamless</value>
   </data>
   <data name="open_meteo_weather_models_25" xml:space="preserve">
-    <value>GEM Regional</value>
+    <value>GEM Global</value>
   </data>
   <data name="open_meteo_weather_models_26" xml:space="preserve">
-    <value>GEM HRDPS Continental</value>
+    <value>GEM Regional</value>
   </data>
   <data name="open_meteo_weather_models_27" xml:space="preserve">
-    <value>GEM HRDPS West</value>
+    <value>GEM HRDPS Continental</value>
   </data>
   <data name="open_meteo_weather_models_28" xml:space="preserve">
-    <value>Météo-France Seamless</value>
+    <value>GEM HRDPS West</value>
   </data>
   <data name="open_meteo_weather_models_29" xml:space="preserve">
-    <value>Météo-France ARPEGE World</value>
+    <value>Météo-France Seamless</value>
   </data>
   <data name="open_meteo_weather_models_3" xml:space="preserve">
     <value>ECMWF AIFS 0.25° Single</value>
   </data>
   <data name="open_meteo_weather_models_30" xml:space="preserve">
-    <value>Météo-France ARPEGE Europe</value>
+    <value>Météo-France ARPEGE World</value>
   </data>
   <data name="open_meteo_weather_models_31" xml:space="preserve">
-    <value>Météo-France AROME France</value>
+    <value>Météo-France ARPEGE Europe</value>
   </data>
   <data name="open_meteo_weather_models_32" xml:space="preserve">
-    <value>Météo-France AROME France HD</value>
+    <value>Météo-France AROME France</value>
   </data>
   <data name="open_meteo_weather_models_33" xml:space="preserve">
-    <value>ItaliaMeteo ARPAE ICON 2I</value>
+    <value>Météo-France AROME France HD</value>
   </data>
   <data name="open_meteo_weather_models_34" xml:space="preserve">
-    <value>MET Norway Nordic (with ECMWF) Seamless</value>
+    <value>ItaliaMeteo ARPAE ICON 2I</value>
   </data>
   <data name="open_meteo_weather_models_35" xml:space="preserve">
-    <value>MET Norway Nordic</value>
+    <value>MET Norway Nordic (with ECMWF) Seamless</value>
   </data>
   <data name="open_meteo_weather_models_36" xml:space="preserve">
-    <value>KNMI (with ECMWF) Seamless</value>
+    <value>MET Norway Nordic</value>
   </data>
   <data name="open_meteo_weather_models_37" xml:space="preserve">
-    <value>KNMI HARMONIE-AROME Europe</value>
+    <value>KNMI (with ECMWF) Seamless</value>
   </data>
   <data name="open_meteo_weather_models_38" xml:space="preserve">
-    <value>KNMI HARMONIE-AROME Netherlands</value>
+    <value>KNMI HARMONIE-AROME Europe</value>
   </data>
   <data name="open_meteo_weather_models_39" xml:space="preserve">
-    <value>DMI (with ECMWF) Seamless</value>
+    <value>KNMI HARMONIE-AROME Netherlands</value>
   </data>
   <data name="open_meteo_weather_models_4" xml:space="preserve">
     <value>CMA GRAPES Global</value>
   </data>
   <data name="open_meteo_weather_models_40" xml:space="preserve">
-    <value>DMI HARMONIE-AROME Europe</value>
+    <value>DMI (with ECMWF) Seamless</value>
   </data>
   <data name="open_meteo_weather_models_41" xml:space="preserve">
-    <value>UK Met Office Seamless</value>
+    <value>DMI HARMONIE-AROME Europe</value>
   </data>
   <data name="open_meteo_weather_models_42" xml:space="preserve">
-    <value>UK Met Office Global 10 km</value>
+    <value>UK Met Office Seamless</value>
   </data>
   <data name="open_meteo_weather_models_43" xml:space="preserve">
-    <value>UK Met Office UK 2 km</value>
+    <value>UK Met Office Global 10 km</value>
   </data>
   <data name="open_meteo_weather_models_44" xml:space="preserve">
-    <value>MeteoSwiss ICON Seamless</value>
+    <value>UK Met Office UK 2 km</value>
   </data>
   <data name="open_meteo_weather_models_45" xml:space="preserve">
-    <value>MeteoSwiss ICON CH1</value>
+    <value>MeteoSwiss ICON Seamless</value>
   </data>
   <data name="open_meteo_weather_models_46" xml:space="preserve">
-    <value>MeteoSwiss ICON CH2</value>
+    <value>MeteoSwiss ICON CH1</value>
   </data>
   <data name="open_meteo_weather_models_47" xml:space="preserve">
-    <value>GeoSphere (with ECMWF) Seamless</value>
+    <value>MeteoSwiss ICON CH2</value>
   </data>
   <data name="open_meteo_weather_models_48" xml:space="preserve">
-    <value>GeoSphere AROME Austria</value>
+    <value>GeoSphere (with ECMWF) Seamless</value>
   </data>
   <data name="open_meteo_weather_models_49" xml:space="preserve">
-    <value>CHMI Aladin Seamless</value>
+    <value>GeoSphere C-LAEF Austria</value>
   </data>
   <data name="open_meteo_weather_models_5" xml:space="preserve">
-    <value>BOM ACCESS Global</value>
+    <value>NCEP GFS Seamless</value>
   </data>
   <data name="open_meteo_weather_models_50" xml:space="preserve">
-    <value>CHMI Aladin Central Europe 2 km</value>
+    <value>CHMI Aladin Seamless</value>
   </data>
   <data name="open_meteo_weather_models_51" xml:space="preserve">
+    <value>CHMI Aladin Central Europe 2 km</value>
+  </data>
+  <data name="open_meteo_weather_models_52" xml:space="preserve">
     <value>CHMI Aladin CZ 1 km</value>
   </data>
   <data name="open_meteo_weather_models_6" xml:space="preserve">
-    <value>NCEP GFS Seamless</value>
-  </data>
-  <data name="open_meteo_weather_models_7" xml:space="preserve">
     <value>NCEP GFS Global 0.11° / 0.25°</value>
   </data>
+  <data name="open_meteo_weather_models_7" xml:space="preserve">
+    <value>NCEP RRFS North America</value>
+  </data>
   <data name="open_meteo_weather_models_8" xml:space="preserve">
-    <value>NCEP HRRR U.S. Conus</value>
+    <value>NCEP RRFS U.S. CONUS</value>
   </data>
   <data name="open_meteo_weather_models_9" xml:space="preserve">
-    <value>NCEP NBM U.S. Conus</value>
+    <value>NCEP NBM U.S. CONUS</value>
   </data>
   <data name="open_meteo_weather_models_values_0" xml:space="preserve">
     <value>best_match</value>
@@ -1322,151 +1793,154 @@
     <value>ecmwf_ifs</value>
   </data>
   <data name="open_meteo_weather_models_values_10" xml:space="preserve">
-    <value>ncep_nam_conus</value>
-  </data>
-  <data name="open_meteo_weather_models_values_11" xml:space="preserve">
     <value>ncep_aigfs025</value>
   </data>
-  <data name="open_meteo_weather_models_values_12" xml:space="preserve">
+  <data name="open_meteo_weather_models_values_11" xml:space="preserve">
     <value>ncep_hgefs025_ensemble_mean</value>
   </data>
-  <data name="open_meteo_weather_models_values_13" xml:space="preserve">
+  <data name="open_meteo_weather_models_values_12" xml:space="preserve">
     <value>jma_seamless</value>
   </data>
-  <data name="open_meteo_weather_models_values_14" xml:space="preserve">
+  <data name="open_meteo_weather_models_values_13" xml:space="preserve">
     <value>jma_msm</value>
   </data>
-  <data name="open_meteo_weather_models_values_15" xml:space="preserve">
+  <data name="open_meteo_weather_models_values_14" xml:space="preserve">
     <value>jma_gsm</value>
   </data>
+  <data name="open_meteo_weather_models_values_15" xml:space="preserve">
+    <value>dwd_icon_seamless</value>
+  </data>
   <data name="open_meteo_weather_models_values_16" xml:space="preserve">
-    <value>kma_seamless</value>
+    <value>dwd_icon_global</value>
   </data>
   <data name="open_meteo_weather_models_values_17" xml:space="preserve">
-    <value>kma_ldps</value>
+    <value>dwd_icon_global_native</value>
   </data>
   <data name="open_meteo_weather_models_values_18" xml:space="preserve">
-    <value>kma_gdps</value>
+    <value>dwd_aicon_global_native</value>
   </data>
   <data name="open_meteo_weather_models_values_19" xml:space="preserve">
-    <value>dwd_icon_seamless</value>
+    <value>dwd_icon_eu</value>
   </data>
   <data name="open_meteo_weather_models_values_2" xml:space="preserve">
     <value>ecmwf_ifs025</value>
   </data>
   <data name="open_meteo_weather_models_values_20" xml:space="preserve">
-    <value>dwd_icon_global</value>
+    <value>dwd_icon_eu_native</value>
   </data>
   <data name="open_meteo_weather_models_values_21" xml:space="preserve">
-    <value>dwd_icon_eu</value>
-  </data>
-  <data name="open_meteo_weather_models_values_22" xml:space="preserve">
     <value>dwd_icon_d2</value>
   </data>
+  <data name="open_meteo_weather_models_values_22" xml:space="preserve">
+    <value>dwd_icon_d2_native</value>
+  </data>
   <data name="open_meteo_weather_models_values_23" xml:space="preserve">
-    <value>cmc_gem_seamless</value>
+    <value>dwd_icon_d2_ruc_native</value>
   </data>
   <data name="open_meteo_weather_models_values_24" xml:space="preserve">
-    <value>cmc_gem_gdps</value>
+    <value>cmc_gem_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_25" xml:space="preserve">
-    <value>cmc_gem_rdps</value>
+    <value>cmc_gem_gdps</value>
   </data>
   <data name="open_meteo_weather_models_values_26" xml:space="preserve">
-    <value>cmc_gem_hrdps</value>
+    <value>cmc_gem_rdps</value>
   </data>
   <data name="open_meteo_weather_models_values_27" xml:space="preserve">
-    <value>cmc_gem_hrdps_west</value>
+    <value>cmc_gem_hrdps</value>
   </data>
   <data name="open_meteo_weather_models_values_28" xml:space="preserve">
-    <value>meteofrance_seamless</value>
+    <value>cmc_gem_hrdps_west</value>
   </data>
   <data name="open_meteo_weather_models_values_29" xml:space="preserve">
-    <value>meteofrance_arpege_world</value>
+    <value>meteofrance_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_3" xml:space="preserve">
     <value>ecmwf_aifs025_single</value>
   </data>
   <data name="open_meteo_weather_models_values_30" xml:space="preserve">
-    <value>meteofrance_arpege_europe</value>
+    <value>meteofrance_arpege_world</value>
   </data>
   <data name="open_meteo_weather_models_values_31" xml:space="preserve">
-    <value>meteofrance_arome_france</value>
+    <value>meteofrance_arpege_europe</value>
   </data>
   <data name="open_meteo_weather_models_values_32" xml:space="preserve">
-    <value>meteofrance_arome_france_hd</value>
+    <value>meteofrance_arome_france</value>
   </data>
   <data name="open_meteo_weather_models_values_33" xml:space="preserve">
-    <value>italia_meteo_arpae_icon_2i</value>
+    <value>meteofrance_arome_france_hd</value>
   </data>
   <data name="open_meteo_weather_models_values_34" xml:space="preserve">
-    <value>metno_seamless</value>
+    <value>italia_meteo_arpae_icon_2i</value>
   </data>
   <data name="open_meteo_weather_models_values_35" xml:space="preserve">
-    <value>metno_nordic</value>
+    <value>metno_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_36" xml:space="preserve">
-    <value>knmi_seamless</value>
+    <value>metno_nordic</value>
   </data>
   <data name="open_meteo_weather_models_values_37" xml:space="preserve">
-    <value>knmi_harmonie_arome_europe</value>
+    <value>knmi_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_38" xml:space="preserve">
-    <value>knmi_harmonie_arome_netherlands</value>
+    <value>knmi_harmonie_arome_europe</value>
   </data>
   <data name="open_meteo_weather_models_values_39" xml:space="preserve">
-    <value>dmi_seamless</value>
+    <value>knmi_harmonie_arome_netherlands</value>
   </data>
   <data name="open_meteo_weather_models_values_4" xml:space="preserve">
     <value>cma_grapes_global</value>
   </data>
   <data name="open_meteo_weather_models_values_40" xml:space="preserve">
-    <value>dmi_harmonie_arome_europe</value>
+    <value>dmi_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_41" xml:space="preserve">
-    <value>ukmo_seamless</value>
+    <value>dmi_harmonie_arome_europe</value>
   </data>
   <data name="open_meteo_weather_models_values_42" xml:space="preserve">
-    <value>ukmo_global_deterministic_10km</value>
+    <value>ukmo_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_43" xml:space="preserve">
-    <value>ukmo_uk_deterministic_2km</value>
+    <value>ukmo_global_deterministic_10km</value>
   </data>
   <data name="open_meteo_weather_models_values_44" xml:space="preserve">
-    <value>meteoswiss_icon_seamless</value>
+    <value>ukmo_uk_deterministic_2km</value>
   </data>
   <data name="open_meteo_weather_models_values_45" xml:space="preserve">
-    <value>meteoswiss_icon_ch1</value>
+    <value>meteoswiss_icon_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_46" xml:space="preserve">
-    <value>meteoswiss_icon_ch2</value>
+    <value>meteoswiss_icon_ch1</value>
   </data>
   <data name="open_meteo_weather_models_values_47" xml:space="preserve">
-    <value>geosphere_seamless</value>
+    <value>meteoswiss_icon_ch2</value>
   </data>
   <data name="open_meteo_weather_models_values_48" xml:space="preserve">
-    <value>geosphere_arome_austria</value>
+    <value>geosphere_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_49" xml:space="preserve">
-    <value>chmi_aladin_seamless</value>
+    <value>geosphere_claef_austria</value>
   </data>
   <data name="open_meteo_weather_models_values_5" xml:space="preserve">
-    <value>bom_access_global</value>
+    <value>ncep_gfs_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_50" xml:space="preserve">
-    <value>chmi_aladin_central_europe_2km</value>
+    <value>chmi_aladin_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_51" xml:space="preserve">
+    <value>chmi_aladin_central_europe_2km</value>
+  </data>
+  <data name="open_meteo_weather_models_values_52" xml:space="preserve">
     <value>chmi_aladin_cz_1km</value>
   </data>
   <data name="open_meteo_weather_models_values_6" xml:space="preserve">
-    <value>ncep_gfs_seamless</value>
-  </data>
-  <data name="open_meteo_weather_models_values_7" xml:space="preserve">
     <value>ncep_gfs_global</value>
   </data>
+  <data name="open_meteo_weather_models_values_7" xml:space="preserve">
+    <value>ncep_rrfs_north_america</value>
+  </data>
   <data name="open_meteo_weather_models_values_8" xml:space="preserve">
-    <value>ncep_hrrr_conus</value>
+    <value>ncep_rrfs_conus</value>
   </data>
   <data name="open_meteo_weather_models_values_9" xml:space="preserve">
     <value>ncep_nbm_conus</value>
@@ -1564,14 +2038,41 @@
   <data name="pollen_alnus" xml:space="preserve">
     <value>Алдер</value>
   </data>
+  <data name="pollen_alternaria" xml:space="preserve">
+    <value>Алтернарија</value>
+  </data>
   <data name="pollen_ambrosia" xml:space="preserve">
     <value>ајдучка трева</value>
   </data>
   <data name="pollen_artemisia" xml:space="preserve">
     <value>Мугворт</value>
   </data>
+  <data name="pollen_atriplex" xml:space="preserve">
+    <value>Лобода</value>
+  </data>
   <data name="pollen_betula" xml:space="preserve">
     <value>Бреза</value>
+  </data>
+  <data name="pollen_carpinus" xml:space="preserve">
+    <value>Габер</value>
+  </data>
+  <data name="pollen_castanea" xml:space="preserve">
+    <value>Костен</value>
+  </data>
+  <data name="pollen_corylus" xml:space="preserve">
+    <value>Леска</value>
+  </data>
+  <data name="pollen_cupressaceae_taxaceae" xml:space="preserve">
+    <value>Чемпрес</value>
+  </data>
+  <data name="pollen_details" xml:space="preserve">
+    <value>Детали за поленот</value>
+  </data>
+  <data name="pollen_fraxinus" xml:space="preserve">
+    <value>Јасен</value>
+  </data>
+  <data name="pollen_juniperus" xml:space="preserve">
+    <value>Смрека</value>
   </data>
   <data name="pollen_level_0" xml:space="preserve">
     <value>Никој</value>
@@ -1612,6 +2113,18 @@
   <data name="pollen_olea" xml:space="preserve">
     <value>Маслиново</value>
   </data>
+  <data name="pollen_picea" xml:space="preserve">
+    <value>Смрча</value>
+  </data>
+  <data name="pollen_pinus" xml:space="preserve">
+    <value>Бор</value>
+  </data>
+  <data name="pollen_plantaginaceae" xml:space="preserve">
+    <value>Тегавец</value>
+  </data>
+  <data name="pollen_platanus" xml:space="preserve">
+    <value>Платан</value>
+  </data>
   <data name="pollen_poaeceae" xml:space="preserve">
     <value>Трева</value>
   </data>
@@ -1630,8 +2143,32 @@
   <data name="pollen_polleninfo_levels_4" xml:space="preserve">
     <value>Многу високо</value>
   </data>
+  <data name="pollen_populus" xml:space="preserve">
+    <value>Топола</value>
+  </data>
+  <data name="pollen_primary" xml:space="preserve">
+    <value>Главен полен</value>
+  </data>
+  <data name="pollen_quercus" xml:space="preserve">
+    <value>Даб</value>
+  </data>
+  <data name="pollen_rumex" xml:space="preserve">
+    <value>Киселец</value>
+  </data>
+  <data name="pollen_salix" xml:space="preserve">
+    <value>Врба</value>
+  </data>
+  <data name="pollen_tilia" xml:space="preserve">
+    <value>Липа</value>
+  </data>
   <data name="pollen_tree" xml:space="preserve">
     <value>Дрво</value>
+  </data>
+  <data name="pollen_ulmus" xml:space="preserve">
+    <value>Брест</value>
+  </data>
+  <data name="pollen_urticaceae" xml:space="preserve">
+    <value>Коприва/Parietaria</value>
   </data>
   <data name="precipitation" xml:space="preserve">
     <value>Врнежите</value>
@@ -1666,20 +2203,59 @@
   <data name="precipitation_rain" xml:space="preserve">
     <value>Дожд</value>
   </data>
+  <data name="precipitation_rain_total_day" xml:space="preserve">
+    <value>Дневен дожд</value>
+  </data>
+  <data name="precipitation_rain_total_night" xml:space="preserve">
+    <value>Ноќен дожд</value>
+  </data>
   <data name="precipitation_snow" xml:space="preserve">
     <value>Снег</value>
+  </data>
+  <data name="precipitation_snow_total_day" xml:space="preserve">
+    <value>Дневен снег</value>
+  </data>
+  <data name="precipitation_snow_total_night" xml:space="preserve">
+    <value>Ноќен снег</value>
   </data>
   <data name="precipitation_thunderstorm" xml:space="preserve">
     <value>Грмотевици</value>
   </data>
+  <data name="precipitation_total_day" xml:space="preserve">
+    <value>Дневни врнежи</value>
+  </data>
+  <data name="precipitation_total_night" xml:space="preserve">
+    <value>Ноќни врнежи</value>
+  </data>
   <data name="pressure" xml:space="preserve">
     <value>Притисок</value>
   </data>
+  <data name="pressure_about" xml:space="preserve">
+    <value>За притисокот</value>
+  </data>
+  <data name="pressure_about_description1" xml:space="preserve">
+    <value>Атмосферскиот притисок е притисокот со кој атмосферата на Земјата притиска надолу. Оваа апликација го користи притисокот сведен на средно морско ниво за полесно да се спореди притисокот на места со различна надморска височина.</value>
+  </data>
+  <data name="pressure_about_description2" xml:space="preserve">
+    <value>Значајните и брзи промени на притисокот се користат за предвидување промени во времето. На пример, падот на притисокот може да значи дека доаѓа дожд или снег, а растот дека времето ќе се подобри. Невообичаениот атмосферски притисок може да предизвика главоболки, болки во зглобовите, замор и други тегоби.</value>
+  </data>
   <data name="pressure_average" xml:space="preserve">
-    <value>Average</value>
+    <value>Просек</value>
+  </data>
+  <data name="pressure_falling" xml:space="preserve">
+    <value>Опаѓа</value>
+  </data>
+  <data name="pressure_rising" xml:space="preserve">
+    <value>Расте</value>
   </data>
   <data name="pressure_short" xml:space="preserve">
     <value>Притисок</value>
+  </data>
+  <data name="pressure_standard" xml:space="preserve">
+    <value>Стандарден</value>
+  </data>
+  <data name="pressure_steady" xml:space="preserve">
+    <value>Стабилен</value>
   </data>
   <data name="setting_weather_source_accu_days" xml:space="preserve">
     <value>Денови</value>
@@ -1689,6 +2265,18 @@
   </data>
   <data name="settings_appearance" xml:space="preserve">
     <value>Изглед</value>
+  </data>
+  <data name="settings_appearance_calendar_title" xml:space="preserve">
+    <value>Алтернативен календар</value>
+  </data>
+  <data name="settings_appearance_dark_mode_custom" xml:space="preserve">
+    <value>Темен режим од {0} до {1}</value>
+  </data>
+  <data name="settings_appearance_dark_mode_locations_dark" xml:space="preserve">
+    <value>Секогаш темно кога апликацијата е во темен режим</value>
+  </data>
+  <data name="settings_appearance_dark_mode_locations_day_night" xml:space="preserve">
+    <value>Според денот и ноќта</value>
   </data>
   <data name="settings_appearance_dark_mode_locations_title" xml:space="preserve">
     <value>Ден/ноќен режим за локации</value>
@@ -1701,6 +2289,12 @@
   </data>
   <data name="settings_appearance_language_title" xml:space="preserve">
     <value>Јазик</value>
+  </data>
+  <data name="settings_appearance_section_regional" xml:space="preserve">
+    <value>Јазик и регион</value>
+  </data>
+  <data name="settings_appearance_section_theme" xml:space="preserve">
+    <value>Тема</value>
   </data>
   <data name="settings_appearance_summary" xml:space="preserve">
     <value>Јазик, темен режим, пакет со икони, единици</value>
@@ -1731,6 +2325,15 @@
   </data>
   <data name="settings_background_updates_refresh_never" xml:space="preserve">
     <value>Никогаш</value>
+  </data>
+  <data name="settings_background_updates_refresh_never_warning1" xml:space="preserve">
+    <value>Ако ги исклучите ажурирањата во заднина, повеќе нема да добивате известувања за тревоги или врнежи. Виџетите нема да се освежуваат додека не ја отворите апликацијата.</value>
+  </data>
+  <data name="settings_background_updates_refresh_never_warning2" xml:space="preserve">
+    <value>Ажурирањето во заднина е лесен процес: ја освежува само вашата прва локација според избраната честота, а другите локации само ако ви се потребни, еднаш дневно. Штедливо е со батеријата и не би требало да потроши повеќе од {0} MB податоци месечно.</value>
+  </data>
+  <data name="settings_background_updates_refresh_never_warning3" xml:space="preserve">
+    <value>Наместо да ги исклучите ажурирањата во заднина, размислете за поретко освежување. Ако сепак сакате да продолжите, допрете „Продолжи“.</value>
   </data>
   <data name="settings_background_updates_refresh_skip_when_battery_low" xml:space="preserve">
     <value>Игнорирајте кога батеријата е празна</value>
@@ -1792,6 +2395,9 @@
   <data name="settings_debug_dump_crash_logs_title" xml:space="preserve">
     <value>Споделете дневници за падови</value>
   </data>
+  <data name="settings_debug_notification_permission" xml:space="preserve">
+    <value>Потребна е за известувања за дневници од паѓања и неуспешни ажурирања на времето. {0}</value>
+  </data>
   <data name="settings_debug_summary" xml:space="preserve">
     <value>Дневници за падови</value>
   </data>
@@ -1803,6 +2409,9 @@
   </data>
   <data name="settings_follow_system" xml:space="preserve">
     <value>Следете го системот</value>
+  </data>
+  <data name="settings_global" xml:space="preserve">
+    <value>Општи поставки</value>
   </data>
   <data name="settings_icon_packs_check_details" xml:space="preserve">
     <value>Проверете ги деталите</value>
@@ -1824,6 +2433,9 @@
   </data>
   <data name="settings_icon_packs_weather_icon_light" xml:space="preserve">
     <value>Светлосна икона</value>
+  </data>
+  <data name="settings_invalid_syntax" xml:space="preserve">
+    <value>Неважечка синтакса</value>
   </data>
   <data name="settings_item_delete" xml:space="preserve">
     <value>Избришете ја оваа ставка</value>
@@ -1888,6 +2500,9 @@
   <data name="settings_main_background_animation_title" xml:space="preserve">
     <value>Анимација во заднина</value>
   </data>
+  <data name="settings_main_background_title" xml:space="preserve">
+    <value>Позадина според времето</value>
+  </data>
   <data name="settings_main_cards_fade_in_switch" xml:space="preserve">
     <value>Картичките бледнеат</value>
   </data>
@@ -1924,8 +2539,14 @@
   <data name="settings_modules" xml:space="preserve">
     <value>Виџети &amp; Позадина во живо</value>
   </data>
+  <data name="settings_modules_broadcast_send_data_summary_empty" xml:space="preserve">
+    <value>Не се пронајдени компатибилни пакети</value>
+  </data>
   <data name="settings_modules_broadcast_send_data_title" xml:space="preserve">
     <value>Испратете податоци за времето до {0}</value>
+  </data>
+  <data name="settings_modules_broadcast_title" xml:space="preserve">
+    <value>Споделување податоци</value>
   </data>
   <data name="settings_modules_configure_widget_summary" xml:space="preserve">
     <value>Конфигурирајте го овој додаток</value>
@@ -1944,6 +2565,9 @@
   </data>
   <data name="settings_modules_notification_feels_like_switch" xml:space="preserve">
     <value>Употреба Се чувствува како температура</value>
+  </data>
+  <data name="settings_modules_notification_permission_summary" xml:space="preserve">
+    <value>Потребна е за прикажување на виџетот за известувања. {0}</value>
   </data>
   <data name="settings_modules_notification_persistent_switch" xml:space="preserve">
     <value>Упорни</value>
@@ -1981,6 +2605,9 @@
   <data name="settings_notifications_alerts_title" xml:space="preserve">
     <value>Известувања за временски предупредувања</value>
   </data>
+  <data name="settings_notifications_app_updates_check" xml:space="preserve">
+    <value>Известувања за ажурирања на апликацијата</value>
+  </data>
   <data name="settings_notifications_forecast_time_today_title" xml:space="preserve">
     <value>Време на известување за прогнозата на денот</value>
   </data>
@@ -1992,6 +2619,12 @@
   </data>
   <data name="settings_notifications_forecast_tomorrow_title" xml:space="preserve">
     <value>Известување за прогноза за следниот ден</value>
+  </data>
+  <data name="settings_notifications_permission" xml:space="preserve">
+    <value>Потребна е дозвола за известувања</value>
+  </data>
+  <data name="settings_notifications_permission_summary" xml:space="preserve">
+    <value>Потребна е за известувања за тревоги, прогнози и ажурирања на апликацијата. {0}</value>
   </data>
   <data name="settings_notifications_precipitations_title" xml:space="preserve">
     <value>Известувања за врнежи</value>
@@ -2005,17 +2638,44 @@
   <data name="settings_notifications_summary" xml:space="preserve">
     <value>Временски сигнали, врнежи, прогноза</value>
   </data>
+  <data name="settings_per_location" xml:space="preserve">
+    <value>Поставки за локацијата</value>
+  </data>
+  <data name="settings_per_location_summary" xml:space="preserve">
+    <value>Дополнителни прилагодувања за оваа локација</value>
+  </data>
+  <data name="settings_per_location_theme" xml:space="preserve">
+    <value>Тема</value>
+  </data>
+  <data name="settings_regional_preference" xml:space="preserve">
+    <value>Регионални поставки</value>
+  </data>
   <data name="settings_section_general" xml:space="preserve">
     <value>Општо</value>
   </data>
   <data name="settings_source_api_key" xml:space="preserve">
     <value>API клуч</value>
   </data>
+  <data name="settings_source_api_key_invalid" xml:space="preserve">
+    <value>Вредноста не е во очекуваниот формат</value>
+  </data>
   <data name="settings_source_default_value" xml:space="preserve">
     <value>Стандардно (непроменето)</value>
   </data>
   <data name="settings_source_geonames_api_key" xml:space="preserve">
     <value>API клуч</value>
+  </data>
+  <data name="settings_source_instance" xml:space="preserve">
+    <value>Сервер</value>
+  </data>
+  <data name="settings_source_instance_geocoding" xml:space="preserve">
+    <value>Сервер за геокодирање</value>
+  </data>
+  <data name="settings_source_instance_invalid" xml:space="preserve">
+    <value>Мора да биде https URL што завршува со /</value>
+  </data>
+  <data name="settings_unavailable_no_animations" xml:space="preserve">
+    <value>Недостапно, прво вклучете ги анимациите во поставките на Android</value>
   </data>
   <data name="settings_unavailable_no_background_updates" xml:space="preserve">
     <value>Недостапно, прво овозможете ажурирања во заднина</value>
@@ -2048,10 +2708,10 @@
     <value>API клуч</value>
   </data>
   <data name="settings_weather_source_anam_bf_instance" xml:space="preserve">
-    <value>Instance</value>
+    <value>Сервер</value>
   </data>
   <data name="settings_weather_source_anamet_instance" xml:space="preserve">
-    <value>Instance</value>
+    <value>Сервер</value>
   </data>
   <data name="settings_weather_source_atmo_aura_api_key" xml:space="preserve">
     <value>API клуч</value>
@@ -2072,49 +2732,55 @@
     <value>API клуч</value>
   </data>
   <data name="settings_weather_source_bright_sky_instance" xml:space="preserve">
-    <value>Instance</value>
+    <value>Сервер</value>
+  </data>
+  <data name="settings_weather_source_current_position_disclaimer" xml:space="preserve">
+    <value>По првото освежување може да станат достапни повеќе извори за времето за вашата локација.</value>
   </data>
   <data name="settings_weather_source_cwa_api_key" xml:space="preserve">
     <value>API клуч</value>
   </data>
   <data name="settings_weather_source_dccms_instance" xml:space="preserve">
-    <value>Instance</value>
+    <value>Сервер</value>
   </data>
   <data name="settings_weather_source_dmn_ne_instance" xml:space="preserve">
-    <value>Instance</value>
+    <value>Сервер</value>
   </data>
   <data name="settings_weather_source_dwr_gm_instance" xml:space="preserve">
-    <value>Instance</value>
+    <value>Сервер</value>
   </data>
   <data name="settings_weather_source_eccc_api_key" xml:space="preserve">
     <value>API клуч</value>
   </data>
   <data name="settings_weather_source_ethiomet_instance" xml:space="preserve">
-    <value>Instance</value>
+    <value>Сервер</value>
   </data>
   <data name="settings_weather_source_fpas_instance" xml:space="preserve">
-    <value>Instance</value>
+    <value>Сервер</value>
+  </data>
+  <data name="settings_weather_source_freenet_disclaimer" xml:space="preserve">
+    <value>Ја користите Freenet верзијата на апликацијата. Префрлете се на Standard верзијата ако сакате да користите услуги на неслободни мрежи.</value>
   </data>
   <data name="settings_weather_source_gmet_instance" xml:space="preserve">
-    <value>Instance</value>
+    <value>Сервер</value>
   </data>
   <data name="settings_weather_source_here_api_key" xml:space="preserve">
     <value>API клуч</value>
   </data>
   <data name="settings_weather_source_igebu_instance" xml:space="preserve">
-    <value>Instance</value>
+    <value>Сервер</value>
   </data>
   <data name="settings_weather_source_imngb_instance" xml:space="preserve">
-    <value>Instance</value>
+    <value>Сервер</value>
   </data>
   <data name="settings_weather_source_infoplaza_api_key" xml:space="preserve">
     <value>API клуч</value>
   </data>
   <data name="settings_weather_source_knmi_instance" xml:space="preserve">
-    <value>Instance</value>
+    <value>Сервер</value>
   </data>
   <data name="settings_weather_source_mali_meteo_instance" xml:space="preserve">
-    <value>Instance</value>
+    <value>Сервер</value>
   </data>
   <data name="settings_weather_source_met_ie_api_key" xml:space="preserve">
     <value>API клуч</value>
@@ -2123,28 +2789,58 @@
     <value>API клуч</value>
   </data>
   <data name="settings_weather_source_meteo_benin_instance" xml:space="preserve">
-    <value>Instance</value>
+    <value>Сервер</value>
   </data>
   <data name="settings_weather_source_meteo_tchad_instance" xml:space="preserve">
-    <value>Instance</value>
+    <value>Сервер</value>
   </data>
   <data name="settings_weather_source_mettelsat_instance" xml:space="preserve">
-    <value>Instance</value>
+    <value>Сервер</value>
   </data>
   <data name="settings_weather_source_mf_api_key" xml:space="preserve">
     <value>API клуч</value>
   </data>
   <data name="settings_weather_source_msd_zw_instance" xml:space="preserve">
-    <value>Instance</value>
+    <value>Сервер</value>
+  </data>
+  <data name="settings_weather_source_no_longer_exists" xml:space="preserve">
+    <value>{0} (повеќе не постои)</value>
   </data>
   <data name="settings_weather_source_nominatim_instance" xml:space="preserve">
-    <value>Instance</value>
+    <value>Сервер</value>
+  </data>
+  <data name="settings_weather_source_non_freenet" xml:space="preserve">
+    <value>{0} (услуга на неслободна мрежа)</value>
   </data>
   <data name="settings_weather_source_none" xml:space="preserve">
     <value>Никој</value>
   </data>
+  <data name="settings_weather_source_not_configured" xml:space="preserve">
+    <value>{0} (не е конфигурирано)</value>
+  </data>
+  <data name="settings_weather_source_open_meteo_instance_air_quality" xml:space="preserve">
+    <value>Сервер за квалитет на воздухот</value>
+  </data>
+  <data name="settings_weather_source_open_meteo_instance_forecast" xml:space="preserve">
+    <value>Сервер за прогноза</value>
+  </data>
   <data name="settings_weather_source_open_meteo_instance_geocoding" xml:space="preserve">
-    <value>Geocoding instance</value>
+    <value>Сервер за геокодирање</value>
+  </data>
+  <data name="settings_weather_source_open_meteo_weather_models" xml:space="preserve">
+    <value>Временски модели</value>
+  </data>
+  <data name="settings_weather_source_open_meteo_weather_models_best_match" xml:space="preserve">
+    <value>Најдобро совпаѓање</value>
+  </data>
+  <data name="settings_weather_source_open_meteo_weather_models_best_match_description" xml:space="preserve">
+    <value>Ги комбинира најдобрите временски модели за оваа локација</value>
+  </data>
+  <data name="settings_weather_source_open_meteo_weather_models_seamless" xml:space="preserve">
+    <value>Обединето</value>
+  </data>
+  <data name="settings_weather_source_open_meteo_weather_models_seamless_description" xml:space="preserve">
+    <value>Ги комбинира сите временски модели од овој давател во една обединета прогноза</value>
   </data>
   <data name="settings_weather_source_open_weather_api_key" xml:space="preserve">
     <value>API клуч</value>
@@ -2153,7 +2849,7 @@
     <value>API клуч</value>
   </data>
   <data name="settings_weather_source_pirate_weather_instance" xml:space="preserve">
-    <value>Instance</value>
+    <value>Сервер</value>
   </data>
   <data name="settings_weather_source_polleninfo_api_key" xml:space="preserve">
     <value>API клуч</value>
@@ -2162,16 +2858,22 @@
     <value>Портал</value>
   </data>
   <data name="settings_weather_source_sma_sc_instance" xml:space="preserve">
-    <value>Instance</value>
+    <value>Сервер</value>
   </data>
   <data name="settings_weather_source_sma_su_instance" xml:space="preserve">
-    <value>Instance</value>
+    <value>Сервер</value>
   </data>
   <data name="settings_weather_source_ssms_instance" xml:space="preserve">
-    <value>Instance</value>
+    <value>Сервер</value>
+  </data>
+  <data name="settings_weather_source_unavailable" xml:space="preserve">
+    <value>{0} (недостапно)</value>
   </data>
   <data name="settings_weather_sources" xml:space="preserve">
     <value>Извори за времето</value>
+  </data>
+  <data name="settings_weather_sources_default_source" xml:space="preserve">
+    <value>Стандарден извор за нови локации</value>
   </data>
   <data name="settings_weather_sources_per_location_summary" xml:space="preserve">
     <value>Приспособете ги изворите на временските податоци за оваа локација</value>
@@ -2181,6 +2883,9 @@
   </data>
   <data name="settings_weather_sources_summary" xml:space="preserve">
     <value>Поставки за извори на временски податоци</value>
+  </data>
+  <data name="sunshine" xml:space="preserve">
+    <value>Осончување</value>
   </data>
   <data name="sunshine_duration" xml:space="preserve">
     <value>Сончеви часови</value>
@@ -2204,10 +2909,10 @@
     <value>Притисок</value>
   </data>
   <data name="tag_sunshine" xml:space="preserve">
-    <value>Sunshine</value>
+    <value>Осончување</value>
   </data>
   <data name="tag_temperature" xml:space="preserve">
-    <value>Conditions</value>
+    <value>Услови</value>
   </data>
   <data name="tag_uv" xml:space="preserve">
     <value>УВ индекс</value>
@@ -2233,11 +2938,20 @@
   <data name="temperature_degree_day_cooling" xml:space="preserve">
     <value>Степен ден за ладење</value>
   </data>
+  <data name="temperature_degree_day_cooling_explanation" xml:space="preserve">
+    <value>Разлика меѓу надворешната температура и референтна пријатна температура, што се користи за проценка на потребната енергија за ладење</value>
+  </data>
   <data name="temperature_degree_day_heating" xml:space="preserve">
     <value>Степен ден за греење</value>
   </data>
+  <data name="temperature_degree_day_heating_explanation" xml:space="preserve">
+    <value>Разлика меѓу надворешната температура и референтна пријатна температура, што се користи за проценка на потребната енергија за греење</value>
+  </data>
   <data name="temperature_feels_like" xml:space="preserve">
     <value>Се чувствува како</value>
+  </data>
+  <data name="temperature_feels_like_details" xml:space="preserve">
+    <value>Температурата што ја чувствуваме под влијание на влажноста, ветерот и/или сончевата светлина.</value>
   </data>
   <data name="temperature_feels_like_with_unit" xml:space="preserve">
     <value>Се чувствува како {0}</value>
@@ -2247,6 +2961,21 @@
   </data>
   <data name="temperature_normals" xml:space="preserve">
     <value>Нормали на температура</value>
+  </data>
+  <data name="temperature_normals_deviation" xml:space="preserve">
+    <value>Отстапување</value>
+  </data>
+  <data name="temperature_normals_deviation_explanation_maximum" xml:space="preserve">
+    <value>Отстапување од просечната максимална температура за {0} на оваа локација</value>
+  </data>
+  <data name="temperature_normals_deviation_explanation_minimum" xml:space="preserve">
+    <value>Отстапување од просечната минимална температура за {0} на оваа локација</value>
+  </data>
+  <data name="temperature_real" xml:space="preserve">
+    <value>Вистинска</value>
+  </data>
+  <data name="temperature_real_details" xml:space="preserve">
+    <value>Вистинската температура.</value>
   </data>
   <data name="temperature_wind_chill" xml:space="preserve">
     <value>Заладување на ветерот</value>
@@ -2272,20 +3001,68 @@
   <data name="uv_index_8_10" xml:space="preserve">
     <value>Многу висок</value>
   </data>
+  <data name="uv_index_about" xml:space="preserve">
+    <value>За УВ индексот</value>
+  </data>
+  <data name="uv_index_about_description" xml:space="preserve">
+    <value>УВ индексот ја мери јачината на ултравиолетовото зрачење од сонцето. Колку е повисок, толку побрзо и посилно може да предизвика изгореници, рак на кожата и оштетување на очите.</value>
+  </data>
   <data name="uv_index_description" xml:space="preserve">
-    <value>Description</value>
+    <value>Опис</value>
   </data>
   <data name="uv_index_maximum_value" xml:space="preserve">
-    <value>Maximum value</value>
+    <value>Максимална вредност</value>
+  </data>
+  <data name="uv_index_scale" xml:space="preserve">
+    <value>Скала на УВ индексот</value>
   </data>
   <data name="uv_index_short" xml:space="preserve">
     <value>УВ индекс</value>
   </data>
+  <data name="uv_index_time_to_burn" xml:space="preserve">
+    <value>Време до изгорување</value>
+  </data>
+  <data name="uv_index_time_to_burn_explanations" xml:space="preserve">
+    <value>Точното време до изгорување зависи од надморската височина, од тоа дали има површина што ја одбива светлината, како вода или снег, од типот на кожата и од употребата на крема за сончање.</value>
+  </data>
   <data name="visibility" xml:space="preserve">
     <value>Видливост</value>
   </data>
+  <data name="visibility_about" xml:space="preserve">
+    <value>За видливоста</value>
+  </data>
+  <data name="visibility_about_description" xml:space="preserve">
+    <value>Видливоста покажува од колку далеку можете јасно да ги видите предметите, како згради и ридови. На видливоста можат да влијаат врнежите, маглата, прашината, чадот или измаглицата.</value>
+  </data>
+  <data name="visibility_clear" xml:space="preserve">
+    <value>Јасна</value>
+  </data>
+  <data name="visibility_from_to_description" xml:space="preserve">
+    <value>{0} до {1}</value>
+  </data>
+  <data name="visibility_from_to_number" xml:space="preserve">
+    <value>{0} до {1}</value>
+  </data>
+  <data name="visibility_good" xml:space="preserve">
+    <value>Добра</value>
+  </data>
+  <data name="visibility_moderate" xml:space="preserve">
+    <value>Умерена</value>
+  </data>
+  <data name="visibility_perfectly_clear" xml:space="preserve">
+    <value>Совршено јасна</value>
+  </data>
+  <data name="visibility_poor" xml:space="preserve">
+    <value>Слаба</value>
+  </data>
+  <data name="visibility_scale" xml:space="preserve">
+    <value>Скала на видливоста</value>
+  </data>
   <data name="visibility_short" xml:space="preserve">
     <value>Видливост</value>
+  </data>
+  <data name="visibility_very_poor" xml:space="preserve">
+    <value>Многу слаба</value>
   </data>
   <data name="weather_api_key_required_missing_content" xml:space="preserve">
     <value>За да го користите овој извор, треба да обезбедите клуч API.</value>
@@ -2347,6 +3124,9 @@
   <data name="weather_message_invalid_location" xml:space="preserve">
     <value>Неважечка локација, избришете ја и повторно додајте</value>
   </data>
+  <data name="weather_message_too_frequent_refreshes" xml:space="preserve">
+    <value>Почекајте неколку секунди пред да се обидете повторно…</value>
+  </data>
   <data name="weather_message_unsupported_feature" xml:space="preserve">
     <value>Изворот не поддржува една од бараните функции</value>
   </data>
@@ -2379,6 +3159,30 @@
   </data>
   <data name="weather_source_accu_preference_hours_72" xml:space="preserve">
     <value>72 часа</value>
+  </data>
+  <data name="weather_source_continent_africa" xml:space="preserve">
+    <value>Африка</value>
+  </data>
+  <data name="weather_source_continent_asia" xml:space="preserve">
+    <value>Азија</value>
+  </data>
+  <data name="weather_source_continent_europe" xml:space="preserve">
+    <value>Европа</value>
+  </data>
+  <data name="weather_source_continent_north_america" xml:space="preserve">
+    <value>Северна Америка</value>
+  </data>
+  <data name="weather_source_continent_oceania" xml:space="preserve">
+    <value>Океанија</value>
+  </data>
+  <data name="weather_source_continent_south_america" xml:space="preserve">
+    <value>Јужна Америка</value>
+  </data>
+  <data name="weather_source_continent_worldwide" xml:space="preserve">
+    <value>Цел свет</value>
+  </data>
+  <data name="weather_source_recommended" xml:space="preserve">
+    <value>Препорачано</value>
   </data>
   <data name="week_icon_mode_values_0" xml:space="preserve">
     <value>auto</value>
@@ -2470,10 +3274,16 @@
   <data name="widget_clock_fonts_3" xml:space="preserve">
     <value>Аналогни</value>
   </data>
+  <data name="widget_custom_subtitle_alert_box_title" xml:space="preserve">
+    <value>Помош за сопствен поднаслов</value>
+  </data>
   <data name="widget_custom_subtitle_explanation" xml:space="preserve">
     <value>Можете да внесете што било, но ве молиме внимавајте на должината на текстот. Ако сакате да цитирате податоци за времето, ве молиме користете $ за да го повикате соодветниот клучен збор. 
  
 На пример, „Тековното време е: $cw$.” ќе се прикаже како „Тековното време е: Ведро ден.“.</value>
+  </data>
+  <data name="widget_custom_subtitle_help_content_description" xml:space="preserve">
+    <value>Прикажи помош за клучните зборови на сопствениот поднаслов</value>
   </data>
   <data name="widget_custom_subtitle_keyword_al_description" xml:space="preserve">
     <value>Известувања</value>
@@ -2486,6 +3296,9 @@
   </data>
   <data name="widget_custom_subtitle_keyword_atd_description" xml:space="preserve">
     <value>Привидна температура (°)</value>
+  </data>
+  <data name="widget_custom_subtitle_keyword_caqi_description" xml:space="preserve">
+    <value>Тековен индекс на квалитет на воздухот</value>
   </data>
   <data name="widget_custom_subtitle_keyword_cdp_description" xml:space="preserve">
     <value>Тековна Точка на роса</value>
@@ -2533,7 +3346,7 @@
     <value>Географска ширина</value>
   </data>
   <data name="widget_custom_subtitle_keyword_lc_description" xml:space="preserve">
-    <value>Alternate calendar</value>
+    <value>Алтернативен календар</value>
   </data>
   <data name="widget_custom_subtitle_keyword_lon_description" xml:space="preserve">
     <value>Географска должина</value>
@@ -2546,6 +3359,9 @@
   </data>
   <data name="widget_custom_subtitle_keyword_ws_description" xml:space="preserve">
     <value>Недела (кратка)</value>
+  </data>
+  <data name="widget_custom_subtitle_keyword_xaqi_description" xml:space="preserve">
+    <value>Индекс на квалитет на воздухот денес, утре, …, 4 дена подоцна</value>
   </data>
   <data name="widget_custom_subtitle_keyword_xdp_description" xml:space="preserve">
     <value>Дневни врнежи од денес, утре, …, 4 дена подоцна (%)</value>
@@ -2586,6 +3402,9 @@
   <data name="widget_custom_subtitle_keyword_xnwd_description" xml:space="preserve">
     <value>Ноќен ветер од денес, утре, …, 4 дена подоцна</value>
   </data>
+  <data name="widget_custom_subtitle_keyword_xpis_description" xml:space="preserve">
+    <value>Преглед на поленскиот индекс денес, утре, …, 4 дена подоцна</value>
+  </data>
   <data name="widget_custom_subtitle_keyword_xsr_description" xml:space="preserve">
     <value>Изгрејсонце од денес, утре, …, 4 дена подоцна</value>
   </data>
@@ -2607,11 +3426,20 @@
   <data name="widget_label_clock_font" xml:space="preserve">
     <value>Фонт на часовникот</value>
   </data>
+  <data name="widget_label_hide_alternate_calendar" xml:space="preserve">
+    <value>Сокриј го алтернативниот календар</value>
+  </data>
+  <data name="widget_label_hide_header" xml:space="preserve">
+    <value>Сокриј го заглавјето</value>
+  </data>
   <data name="widget_label_hide_subtitle" xml:space="preserve">
     <value>Сокриј го титлот</value>
   </data>
   <data name="widget_label_show_widget_card" xml:space="preserve">
     <value>Боја на позадина</value>
+  </data>
+  <data name="widget_label_show_widget_card_alpha" xml:space="preserve">
+    <value>Непроѕирност</value>
   </data>
   <data name="widget_label_subtitle_data" xml:space="preserve">
     <value>Податоци за титлови</value>
@@ -2624,6 +3452,15 @@
   </data>
   <data name="widget_label_view_style" xml:space="preserve">
     <value>Погледнете го стилот</value>
+  </data>
+  <data name="widget_live_wallpaper_animations_enable_dangerous" xml:space="preserve">
+    <value>ОПАСНО</value>
+  </data>
+  <data name="widget_live_wallpaper_animations_enable_warning1" xml:space="preserve">
+    <value>Познато е дека анимациите на позадината предизвикуваат, меѓу другото: голема потрошувачка на батеријата; прегревање на батеријата; голема потрошувачка на меморија; побавен одзив на системот; паѓање на системот Android.</value>
+  </data>
+  <data name="widget_live_wallpaper_animations_enable_warning2" xml:space="preserve">
+    <value>Ако одлучите да ги вклучите, преземате целосна одговорност за секој проблем што може да се појави и нема да добиете поддршка.</value>
   </data>
   <data name="widget_live_wallpaper_day_night_type" xml:space="preserve">
     <value>Време</value>
@@ -2737,13 +3574,13 @@
     <value>Се чувствува како температура</value>
   </data>
   <data name="widget_subtitle_data_4" xml:space="preserve">
-    <value>Alternate calendar</value>
+    <value>Алтернативен календар</value>
   </data>
   <data name="widget_subtitle_data_5" xml:space="preserve">
     <value>Прилагодено</value>
   </data>
   <data name="widget_subtitle_data_alternate_calendar" xml:space="preserve">
-    <value>Alternate calendar</value>
+    <value>Алтернативен календар</value>
   </data>
   <data name="widget_subtitle_data_aqi" xml:space="preserve">
     <value>Квалитет на воздухот</value>
@@ -2829,11 +3666,23 @@
   <data name="wind" xml:space="preserve">
     <value>Ветер</value>
   </data>
+  <data name="wind_direction_E" xml:space="preserve">
+    <value>Исток</value>
+  </data>
   <data name="wind_direction_E_short" xml:space="preserve">
     <value>И</value>
   </data>
+  <data name="wind_direction_N" xml:space="preserve">
+    <value>Север</value>
+  </data>
+  <data name="wind_direction_NE" xml:space="preserve">
+    <value>Североисток</value>
+  </data>
   <data name="wind_direction_NE_short" xml:space="preserve">
     <value>СИ</value>
+  </data>
+  <data name="wind_direction_NW" xml:space="preserve">
+    <value>Северозапад</value>
   </data>
   <data name="wind_direction_NW_short" xml:space="preserve">
     <value>СЗ</value>
@@ -2841,8 +3690,17 @@
   <data name="wind_direction_N_short" xml:space="preserve">
     <value>С</value>
   </data>
+  <data name="wind_direction_S" xml:space="preserve">
+    <value>Југ</value>
+  </data>
+  <data name="wind_direction_SE" xml:space="preserve">
+    <value>Југоисток</value>
+  </data>
   <data name="wind_direction_SE_short" xml:space="preserve">
     <value>ЈИ</value>
+  </data>
+  <data name="wind_direction_SW" xml:space="preserve">
+    <value>Југозапад</value>
   </data>
   <data name="wind_direction_SW_short" xml:space="preserve">
     <value>ЈЗ</value>
@@ -2850,11 +3708,26 @@
   <data name="wind_direction_S_short" xml:space="preserve">
     <value>Ј</value>
   </data>
+  <data name="wind_direction_W" xml:space="preserve">
+    <value>Запад</value>
+  </data>
   <data name="wind_direction_W_short" xml:space="preserve">
     <value>З</value>
   </data>
   <data name="wind_direction_variable" xml:space="preserve">
     <value>Променливо</value>
+  </data>
+  <data name="wind_gusts_short" xml:space="preserve">
+    <value>Налети</value>
+  </data>
+  <data name="wind_origin" xml:space="preserve">
+    <value>Од {0}</value>
+  </data>
+  <data name="wind_speed_about" xml:space="preserve">
+    <value>За брзината и налетите на ветерот</value>
+  </data>
+  <data name="wind_speed_about_description" xml:space="preserve">
+    <value>Брзината на ветерот се мери како просек од брзините на ветерот во одреден период. Налетите се ненадејни удари на ветер што обично траат помалку од 20 секунди.</value>
   </data>
   <data name="wind_strength_0" xml:space="preserve">
     <value>Мирно</value>
@@ -2934,7 +3807,10 @@
   <data name="wind_strength_descriptions_9" xml:space="preserve">
     <value>Силна луња</value>
   </data>
+  <data name="wind_strength_scale" xml:space="preserve">
+    <value>Бофорова скала</value>
+  </data>
   <data name="wind_strength_scale_description" xml:space="preserve">
-    <value>Description</value>
+    <value>Опис</value>
   </data>
 </root>

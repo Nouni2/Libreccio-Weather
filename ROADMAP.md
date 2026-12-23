@@ -38,10 +38,10 @@ Each item names the part of Breezy Weather it ports. An item is ticked once ever
     - [x] Day or night for each hour from the Sun's altitude, with the source's flag when Seasonal++ cannot be loaded
     - [x] Moonrise, moonset and moon phase (commons-suncalc)
 - [ ] Current location, reverse geocoding and time zone lookup (`RefreshHelper`)
-- [ ] Database
+- [x] Database
   - [x] Saved locations and the parameters of their sources (`LocationRepository`)
   - [x] Weather (`WeatherRepository`): current conditions, daily and hourly forecasts, minutely precipitation, alerts and normals
-  - [ ] Migration of empty current-weather sources for saved Open-Meteo locations (`Migrations`)
+  - [x] Migration of empty current-weather sources for saved Open-Meteo locations (`Migrations`)
 - [x] Settings (`SettingsManager`)
   - [x] Settings stored in a JSON file with Breezy Weather's keys and defaults: units, refresh interval, notifications, dark mode, cards and charts, animations, forecast times and the ongoing notification's options for Mistray
   - [x] Language setting, which marks saved weather as outdated when it changes
@@ -62,39 +62,39 @@ Each item names the part of Breezy Weather it ports. An item is ticked once ever
 
 ### Sources
 
-- [ ] Open-Meteo (`OpenMeteoService`)
+- [x] Open-Meteo (`OpenMeteoService`)
   - [x] Forecast, current conditions and 15-minute precipitation
   - [x] Air quality, and pollen in Europe
   - [x] Weather texts and forecast model identifiers
   - [x] Location search
-  - [ ] Model names and per-location model settings
+  - [x] Model names and per-location model settings
   - [x] Custom server addresses, set in the weather sources settings
-- [ ] Choosing a source for each feature (`SourceManager`)
-  - [ ] Source list, the sources giving a feature at a location, and the recommended and default source for each feature
-  - [ ] Every source in a location's source choices, grouped as recommended, worldwide and by continent
-  - [ ] Recommended sources for new locations from the search, or the default forecast source when one is set
-  - [ ] Credits, data sources and privacy policies of every source a location uses
+- [x] Choosing a source for each feature (`SourceManager`)
+  - [x] Source list, the sources giving a feature at a location, and the recommended and default source for each feature
+  - [x] Every source in a location's source choices, grouped as recommended, worldwide and by continent
+  - [x] Recommended sources for new locations from the search, or the default forecast source when one is set
+  - [x] Credits, data sources and privacy policies of every source a location uses
 - [ ] Other weather sources
-  - [ ] Bright Sky (DWD) for Germany: forecast, current conditions, minutely precipitation and alerts, with its server address in the weather sources settings
-  - [ ] Météo-France (`MfService`)
-    - [ ] Forecast, current observations, rain nowcasts and monthly temperature normals
-    - [ ] Metropolitan and overseas alerts
-    - [ ] Source key settings and alert-domain parameters
-    - [ ] Nearest-location addresses, territory codes and French department names
+  - [x] Bright Sky (DWD) for Germany: forecast, current conditions, minutely precipitation and alerts, with its server address in the weather sources settings
+  - [x] Météo-France (`MfService`)
+    - [x] Forecast, current observations, rain nowcasts and monthly temperature normals
+    - [x] Metropolitan and overseas alerts
+    - [x] Source key settings and alert-domain parameters
+    - [x] Nearest-location addresses, territory codes and French department names
   - [ ] AccuWeather (`AccuService`)
   - [ ] FPAS (`FpasService`)
   - [ ] Infoplaza (`InfoplazaService`)
-  - [ ] MET Norway (`MetNoService`)
-    - [ ] Worldwide forecasts
-    - [ ] Nordic current conditions and nowcasts
-    - [ ] Norwegian air quality and regional alerts
-  - [ ] NCEI (`NceiService`)
+  - [x] MET Norway (`MetNoService`)
+    - [x] Worldwide forecasts
+    - [x] Nordic current conditions and nowcasts
+    - [x] Norwegian air quality and regional alerts
+  - [x] NCEI (`NceiService`)
   - [ ] OpenWeather (`OpenWeatherService`)
   - [ ] Pirate Weather (`PirateWeatherService`)
   - [ ] WMO Severe Weather (`WmoSevereWeatherService`)
   - [ ] AEMET (`AemetService`)
-  - [ ] ANAM Burkina Faso (`AnamBfService`)
-  - [ ] ANAMET (`AnametService`)
+  - [x] ANAM Burkina Faso (`AnamBfService`)
+  - [x] ANAMET (`AnametService`)
   - [ ] Atmo Auvergne-Rhône-Alpes (`AtmoAuraService`)
   - [ ] Atmo France (`AtmoFranceService`)
   - [ ] Atmo Grand Est (`AtmoGrandEstService`)
@@ -104,59 +104,60 @@ Each item names the part of Breezy Weather it ports. An item is ticked once ever
   - [ ] BMKG (`BmkgService`)
   - [ ] China (`ChinaService`)
   - [ ] CWA (`CwaService`)
-  - [ ] DCCMS (`DccmsService`)
+  - [ ] Cyprus Department of Meteorology (`CyDoMService`)
+  - [x] DCCMS (`DccmsService`)
   - [ ] DMI (`DmiService`)
-  - [ ] DMN Niger (`DmnNeService`)
-  - [ ] DWR Gambia (`DwrGmService`)
+  - [x] DMN Niger (`DmnNeService`)
+  - [x] DWR Gambia (`DwrGmService`)
   - [ ] ECCC (`EcccService`)
   - [ ] EKUK (`EkukService`)
   - [ ] EPD Hong Kong (`EpdHkService`)
-  - [ ] Ethio Met (`EthioMetService`)
+  - [x] Ethio Met (`EthioMetService`)
   - [ ] FMI (`FmiService`)
   - [ ] GeoSphere Austria (`GeoSphereAtService`)
-  - [ ] GMet (`GMetService`)
+  - [x] GMet (`GMetService`)
   - [ ] HKO (`HkoService`)
-  - [ ] IGEBU (`IgebuService`)
+  - [x] IGEBU (`IgebuService`)
   - [ ] Ilmateenistus (`IlmateenistusService`)
   - [ ] IMD (`ImdService`)
   - [ ] IMS (`ImsService`)
-  - [ ] INM Guinea-Bissau (`InmgbService`)
+  - [x] INM Guinea-Bissau (`InmgbService`)
   - [ ] IPMA (`IpmaService`)
   - [ ] JMA (`JmaService`)
   - [ ] KNMI (`KnmiService`)
   - [ ] LHMT (`LhmtService`)
   - [ ] LVGMC (`LvgmcService`)
-  - [ ] Mali Météo (`MaliMeteoService`)
+  - [x] Mali Météo (`MaliMeteoService`)
   - [ ] MeteoAM (`MeteoAmService`)
-  - [ ] Météo Bénin (`MeteoBeninService`)
+  - [x] Météo Bénin (`MeteoBeninService`)
   - [ ] MeteoLux (`MeteoLuxService`)
-  - [ ] Météo Tchad (`MeteoTchadService`)
+  - [x] Météo Tchad (`MeteoTchadService`)
   - [ ] Met Éireann (`MetIeService`)
   - [ ] Met Office (`MetOfficeService`)
-  - [ ] METTELSAT (`MettelsatService`)
+  - [x] METTELSAT (`MettelsatService`)
   - [ ] MGM (`MgmService`)
-  - [ ] MSD Zimbabwe (`MsdZwService`)
+  - [x] MSD Zimbabwe (`MsdZwService`)
   - [ ] NAMEM (`NamemService`)
   - [ ] NCDR (`NcdrService`)
   - [ ] NLSC (`NlscService`)
-  - [ ] NWS (`NwsService`)
-    - [ ] Grid forecasts, daily periods and station observations
-    - [ ] Active alerts, event colors and source text
-    - [ ] Grid and station parameters, and nearest-location addresses
-    - [ ] Whole-hour duration conversion and elapsed hours across clock changes
+  - [x] NWS (`NwsService`)
+    - [x] Grid forecasts, daily periods and station observations
+    - [x] Active alerts, event colors and source text
+    - [x] Grid and station parameters, and nearest-location addresses
+    - [x] Whole-hour duration conversion and elapsed hours across clock changes
   - [ ] Polleninfo (`PollenInfoService`)
   - [ ] PAGASA (`PagasaService`)
   - [ ] Recosanté (`RecosanteService`)
-  - [ ] SMA Seychelles (`SmaScService`)
-  - [ ] SMA Sudan (`SmaSuService`)
+  - [x] SMA Seychelles (`SmaScService`)
+  - [x] SMA Sudan (`SmaSuService`)
   - [ ] SMG (`SmgService`)
   - [ ] SMHI (`SmhiService`)
-  - [ ] SSMS (`SsmsService`)
-  - [ ] ClimWeb alerts and normals (`ClimWebService`)
-    - [ ] Geographic alert filtering and source text
-    - [ ] Monthly normals and nearest-city parameters
-    - [ ] Per-source server addresses
-    - [ ] Lenient alert-date parsing through ICU
+  - [x] SSMS (`SsmsService`)
+  - [x] ClimWeb alerts and normals (`ClimWebService`)
+    - [x] Geographic alert filtering and source text
+    - [x] Monthly normals and nearest-city parameters
+    - [x] Per-source server addresses
+    - [x] Lenient alert-date parsing through ICU
   - [ ] Icelandic Met Office (`VedurIsService`)
 
 ### Translations
@@ -171,23 +172,23 @@ Each item names the part of Breezy Weather it ports. An item is ticked once ever
   - [x] String arrays in the importer
   - [x] Libreccio Weather's own English and French interface text in resource files
 - [ ] Every language Breezy Weather is translated into
-  - [ ] Generated strings for each language
-  - [ ] Languages listed under their own names, sorted by name
-  - [ ] Plural rules from Windows' ICU, with each language's CLDR rules without it
-  - [ ] Regional variants such as Brazilian Portuguese and Traditional Chinese, with Windows' regional languages matched to the closest one
-  - [ ] Right-to-left layout for Arabic, Persian, Hebrew, Urdu and Central Kurdish
+  - [x] Generated strings for each language
+  - [x] Languages listed under their own names, sorted by name
+  - [x] Plural rules from Windows' ICU, with each language's CLDR rules without it
+  - [x] Regional variants such as Brazilian Portuguese and Traditional Chinese, with Windows' regional languages matched to the closest one
+  - [x] Right-to-left layout for Arabic, Persian, Hebrew, Urdu and Central Kurdish
   - [ ] Libreccio Weather's own interface text in each language
 
 ### Main window
 
-- [ ] Main screen top bar (`HomeFragment`)
+- [x] Main screen top bar (`HomeFragment`)
   - [x] Location list button and place name
   - [x] Edit location: weather sources, custom name, global settings and deleting the location
-  - [ ] "Open in another app"
-  - [ ] Pull to refresh (`SwipeRefreshLayout`), with a mouse drag at the top of the screen
-  - [ ] Refresh button and F5 in both interface modes
-  - [ ] Refresh error messages: each error's message with its help, or the list of every error when there are several
-- [ ] Main screen header (`HeaderViewHolder`)
+  - [x] "Open in another app"
+  - [x] Pull to refresh (`SwipeRefreshLayout`), with a mouse drag at the top of the screen
+  - [x] Refresh button and F5 in both interface modes
+  - [x] Refresh error messages: each error's message with its help, or the list of every error when there are several
+- [x] Main screen header (`HeaderViewHolder`)
   - [x] Condition, temperature with its unit and feels-like temperature
   - [x] Temperatures of the next day and night halves, which depend on the time of day
   - [x] Time since the last refresh
@@ -198,9 +199,9 @@ Each item names the part of Breezy Weather it ports. An item is ticked once ever
       - [x] Background animation setting: follow Windows' animation effects, always or never
   - [x] Header fade sharing the card-entry delay queue
   - [x] Temperature counting up from the previous value, following the element animations setting
-  - [ ] Descriptions read by screen readers
+  - [x] Descriptions read by screen readers
 - [x] Vertical scrolling of the header and forecast cards
-- [ ] Cards
+- [x] Cards
   - [x] Daily and hourly temperature plots with weather icons and precipitation probability
   - [x] Daily and hourly chart tabs
     - [x] Temperature and feels-like selection following the saved chart order and available data
@@ -214,8 +215,8 @@ Each item names the part of Breezy Weather it ports. An item is ticked once ever
     - [x] Daily sunshine duration, scaled against available day lengths or forecast sunshine
   - [x] Normal-temperature reference lines controlled by the horizontal-lines setting
   - [x] Chart label shadows, device-pixel histogram sizing and full forecast accessibility descriptions
-  - [ ] Daily and hourly detail navigation from each chart column
-  - [ ] Current-weather cards
+  - [x] Daily and hourly detail navigation from each chart column
+  - [x] Current-weather cards
     - [x] Half-day precipitation totals with rain and snow labels
     - [x] Wind speed, direction and stronger gusts
     - [x] Air-quality index and risk gauge, with today's data as a fallback
@@ -230,25 +231,26 @@ Each item names the part of Breezy Weather it ports. An item is ticked once ever
     - [x] Sun and moon cards with rise and set arcs, polar-day and polar-night labels, moon phase and detail navigation
     - [x] Sun and moon path, rotation and phase animations following the element-animation setting
     - [x] Sun and moon card typography and icon alignment, elevation, compact spacing and physical-pixel measurements
-    - [ ] Precipitation nowcast, alerts, clock and footer
-      - [ ] Precipitation nowcast
-      - [ ] Alerts: the alerts in force with their color and dates, or a line announcing alerts to come
-      - [ ] Clock
-      - [ ] Footer with the forecast source's credit and the data sources dialog
+    - [x] Precipitation nowcast, alerts, clock and footer
+      - [x] Precipitation nowcast
+      - [x] Alerts: the alerts in force with their color and dates, or a line announcing alerts to come
+      - [x] Clock
+      - [x] Footer with the forecast source's credit and the data sources dialog
 - [ ] Daily and hourly detail screens (`DetailsActivity`)
   - [x] Updated weather reaches open detail screens and screens kept in navigation history, preserving the selected date and page
   - [x] Current wind appears when daily wind summaries are missing
-  - [ ] A tab for each day and a page menu of the available kinds of data
-  - [ ] Conditions with real and feels-like temperatures, normals, daily summary, degree days and precipitation probability
-  - [ ] Precipitation amounts, types, probability and duration
-  - [ ] Wind with gusts, direction arrows and the Beaufort scale
-  - [ ] Air quality with its index or each pollutant, pollutant details and scales
-  - [ ] Pollen with the primary pollen and every measured pollen
-  - [ ] UV, humidity with dew point, pressure with its trend, cloud cover with sunshine duration, and visibility, each with its scale or explanation
+  - [x] A tab for each day and a page menu of the available kinds of data
+  - [x] Conditions with real and feels-like temperatures, normals, daily summary, degree days and precipitation probability
+  - [ ] Weather text in a tooltip on the Conditions page
+  - [x] Precipitation amounts, types, probability and duration
+  - [x] Wind with gusts, direction arrows and the Beaufort scale
+  - [x] Air quality with its index or each pollutant, pollutant details and scales
+  - [x] Pollen with the primary pollen and every measured pollen
+  - [x] UV, humidity with dew point, pressure with its trend, cloud cover with sunshine duration, and visibility, each with its scale or explanation
   - [x] Sun, twilight and moon times
   - [x] Sun and moon altitude chart and moon phase
-  - [ ] Swiping between days
-- [ ] Alerts screen (`AlertActivity`): each alert with its color, dates, description, instruction and source, opened at the chosen alert
+  - [x] Swiping between days
+- [x] Alerts screen (`AlertActivity`): each alert with its color, dates, description, instruction and source, opened at the chosen alert
 - [ ] Location search (`SearchActivity`)
   - [x] Search by name, with each result's region and country
   - [x] Attribution, and the no-results and failure messages
@@ -273,6 +275,7 @@ Each item names the part of Breezy Weather it ports. An item is ticked once ever
   - [x] Settings home, with every category
   - [x] Background updates: refresh interval with the warning before turning it off, battery saver switch and last run
   - [x] Appearance: language, applied at once, and units
+  - [ ] Appearance: date format, following the language or chosen from six numeric formats
   - [x] Units: temperature, precipitation, speed, distance and pressure
   - [x] External modules: Notification widget, Persistent, Style, Temperature as status bar icon and Use feels like temperature
   - [x] Appearance: theme and calendar
@@ -287,16 +290,16 @@ Each item names the part of Breezy Weather it ports. An item is ticked once ever
     - [x] App updates switch, with a switch for pre-releases
     - [x] Alerts and precipitation switches, unavailable without background updates
     - [x] Today's and tomorrow's forecast switches and times, chosen by typing the time
-  - [ ] Weather sources
-    - [ ] Default source, automatic or a worldwide forecast provider
+  - [x] Weather sources
+    - [x] Default source, automatic or a worldwide forecast provider
     - [x] Open-Meteo's forecast, air quality and geocoding server addresses
-    - [ ] Provider key settings for configurable sources
+    - [x] Provider key settings for configurable sources
   - [ ] Location settings
-  - [ ] Debug
-    - [ ] Share crash logs: the log's errors with the app and system versions, saved to a file that opens from the message
-    - [ ] Debug-build tools: force weather update, NumberFormatter and MeasureFormat switches, and a trigger for each refresh error with its help dialog
-    - [ ] Debug weather source and "Add debug location" in the location list (`DebugService`), with a test city for each weather condition and nowcast case
-    - [ ] Further test cities: a full forecast, each alert severity and upcoming alerts, air quality levels, pollen, day and night, polar day and night
+  - [x] Debug
+    - [x] Share crash logs: the log's errors with the app and system versions, saved to a file that opens from the message
+    - [x] Debug-build tools: force weather update, NumberFormatter and MeasureFormat switches, and a trigger for each refresh error with its help dialog
+    - [x] Debug weather source and "Add debug location" in the location list (`DebugService`), with a test city for each weather condition and nowcast case
+    - [x] Further test cities: a full forecast, each alert severity and upcoming alerts, air quality levels, pollen, day and night, polar day and night
   - [x] About screen
     - [x] Libreccio Weather's name, icon and version, update check and source code link
     - [x] Breezy Weather's contributors and translators of the selected language
@@ -306,29 +309,29 @@ Each item names the part of Breezy Weather it ports. An item is ticked once ever
   - [x] Newest release or pre-release found once a day after refreshes and background updates when enabled
   - [x] Semantic Versioning comparison of pre-releases
   - [x] Offer to enable update checks on the location list
-- [ ] Breezy Weather's colors and light theme
+- [x] Breezy Weather's colors and light theme
   - [x] Material 3's palettes for settings and Breezy Weather's for the main screen, location cards and order editors, light and dark
   - [x] Setting and location cards tinted by their elevation
   - [x] App theme from the dark mode setting or Windows' app mode, applied at once
   - [x] Main screen light during the day and dark at night, following the day/night setting for locations
-  - [ ] Colors built from Windows' accent color, as Android 12 and later build them from the wallpaper, with a switch in Appearance's interface settings
-- [ ] Single instance
+  - [x] Colors built from Windows' accent color, as Android 12 and later build them from the wallpaper, with a switch in Appearance's interface settings
+- [x] Single instance
   - [x] One process per Windows user, enforced before settings and database access
-  - [ ] Separate Debug and Release instances, settings, source preferences and databases
+  - [x] Separate Debug and Release instances, settings, source preferences and databases
   - [x] A second launch restores the existing window, including from the tray or a minimized state
 - [x] Closing the window to the tray, restoring it and exiting through the tray menu
 - [x] Mouse back and forward buttons moving through the screens
 - [x] Middle-button autoscroll
 - [x] Thin scrollbars in both interface modes
-- [ ] Title bar drawn by the app
-  - [ ] Window icon and title, with Windows' minimize, maximize and close buttons
-  - [ ] Snap layouts over the maximize button, dragging, double-click to maximize and the system menu
-  - [ ] Main screen top bar and time since the last refresh in the title bar
+- [x] Title bar drawn by the app
+  - [x] Window icon and title, with Windows' minimize, maximize and close buttons
+  - [x] Snap layouts over the maximize button, dragging, double-click to maximize and the system menu
+  - [x] Main screen top bar and time since the last refresh in the title bar
 - [x] Sharp rendering at each monitor's display scale, including when it changes or the window moves between monitors
 - [x] Animations at the refresh rate of the monitor the window is on
 - [x] Setting to keep animations at 60 frames per second on slower computers
 - [x] Main window icon of the current season at the location on screen, reversed in the southern hemisphere
-- [ ] Setting to use the seasonal icon or the app's usual icon
+- [x] Setting to use the seasonal icon or the app's usual icon
 
 ### Experimental desktop interface
 
@@ -378,7 +381,7 @@ Each item names the part of Breezy Weather it ports. An item is ticked once ever
   - [x] Quantity conversion limits, large exact integers and values immediately below half-rounding boundaries
   - [x] Negative duration components and number formatting above the .NET decimal range
   - [x] Windows instance-gate lifetime and repeated activation through named pipes
-  - [ ] Detail chart top-label saturation and hours skipped by a daylight saving change
+  - [x] Detail chart top-label saturation and hours skipped by a daylight saving change
   - [x] Seasonal++'s reference days, the choice of a solar day for a local date, and the altitude at sunrise and sunset
   - [x] Solar date selection at the .NET minimum date and beyond the native date range
   - [x] commons-suncalc's moonrise, moonset, phase and altitude references

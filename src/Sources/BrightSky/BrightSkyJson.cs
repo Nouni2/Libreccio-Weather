@@ -65,7 +65,7 @@ internal sealed record BrightSkyWeather
     [JsonPropertyName("relative_humidity")]
     public int? RelativeHumidity { get; init; }
 
-    [JsonPropertyName("pressure")]
+    [JsonPropertyName("pressure_msl")]
     public double? Pressure { get; init; }
 
     [JsonPropertyName("visibility")]

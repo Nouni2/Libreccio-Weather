@@ -22,11 +22,7 @@ public static class DateFormatting
 {
     public static string GetFormattedFullDayAndMonth(DateTimeOffset date, TimeZoneInfo timeZone)
     {
-        string formatted = Icu.SupportsRelativeTimes
-            ? Icu.FormatDate(date, "MMMMd", timeZone, Strings.Culture)
-                ?? TimeZoneInfo.ConvertTime(date, timeZone).ToString("M", Strings.Culture)
-            : TimeZoneInfo.ConvertTime(date, timeZone).ToString("M", Strings.Culture);
-        return Capitalize(formatted);
+        return Capitalize(FormatInChosenOrder(date, timeZone, "MMMMd") ?? FormatBestPattern(date, timeZone, "MMMMd", "M"));
     }
 
     /// <summary>
@@ -34,7 +30,7 @@ public static class DateFormatting
     /// </summary>
     public static string GetFormattedMediumDayAndMonth(DateTimeOffset date, TimeZoneInfo timeZone)
     {
-        return Capitalize(FormatBestPattern(date, timeZone, "dMMM", "d MMM"));
+        return Capitalize(FormatInChosenOrder(date, timeZone, "dMMM") ?? FormatBestPattern(date, timeZone, "dMMM", "d MMM"));
     }
 
     public static string GetWeek(DateTimeOffset date, TimeZoneInfo timeZone, bool full = false)
@@ -87,8 +83,23 @@ public static class DateFormatting
         return TimeZoneInfo.ConvertTime(date, timeZone).ToString(pattern, Strings.Culture);
     }
 
+    /// <summary>
+    /// The numeric date with its year, in a chosen format or in the selected language's own.
+    /// </summary>
+    public static string GetFormattedNumericDate(DateTimeOffset date, TimeZoneInfo timeZone, DateFormat? format)
+    {
+        return format is null
+            ? FormatBestPattern(date, timeZone, "yMMdd", "d")
+            : FormatPattern(date, timeZone, format.Pattern, format.Pattern);
+    }
+
     public static string GetFormattedShortDayAndMonth(DateTimeOffset date, TimeZoneInfo timeZone)
     {
+        if (FormatterSettings.DateFormat is { } format)
+        {
+            return FormatPattern(date, timeZone, format.ShortPattern, format.ShortPattern);
+        }
+
         if (Icu.SupportsRelativeTimes
             && Icu.FormatDate(date, "MMdd", timeZone, Strings.Culture) is { } formatted)
         {
@@ -120,7 +131,8 @@ public static class DateFormatting
         DateTimeOffset now = DateTimeOffset.UtcNow;
         if (date > now.AddDays(6))
         {
-            return Capitalize(FormatBestPattern(date, timeZone, "EEEEdMMMM", "dddd d MMMM"));
+            return Capitalize(FormatInChosenOrder(date, timeZone, "EEEEdMMMM")
+                ?? FormatBestPattern(date, timeZone, "EEEEdMMMM", "dddd d MMMM"));
         }
 
         DateTime current = TimeZoneInfo.ConvertTime(now, timeZone).DateTime;
@@ -143,6 +155,47 @@ public static class DateFormatting
         }
 
         return GetWeek(date, timeZone, full: true);
+    }
+
+    /// <summary>
+    /// A date with its month's name, day and month in the order of the chosen date format. Null when no format is
+    /// chosen or when the language's own pattern already has that order, which also keeps its words and punctuation.
+    /// </summary>
+    internal static string? FormatInChosenOrder(DateTimeOffset date, TimeZoneInfo timeZone, string skeleton)
+    {
+        if (FormatterSettings.DateFormat is not { } format)
+        {
+            return null;
+        }
+
+        string ownPattern = (Icu.SupportsRelativeTimes ? Icu.GetBestPattern(skeleton, Strings.Culture) : null)
+            ?? Strings.Culture.DateTimeFormat.MonthDayPattern;
+        if (DateFormat.PutsMonthFirst(ownPattern) == format.IsMonthFirst)
+        {
+            return null;
+        }
+
+        (string dayFirst, string monthFirst) = skeleton switch
+        {
+            "dMMM" => ("d MMM", "MMM d"),
+            "MMMMd" => ("d MMMM", "MMMM d"),
+            "EEEEdMMMM" => ("EEEE d MMMM", "EEEE, MMMM d"),
+            "yMMMMd" => ("d MMMM yyyy", "MMMM d, yyyy"),
+            _ => throw new ArgumentOutOfRangeException(nameof(skeleton), skeleton, null),
+        };
+        string pattern = format.IsMonthFirst ? monthFirst : dayFirst;
+        return FormatPattern(date, timeZone, pattern, pattern.Replace("EEEE", "dddd", StringComparison.Ordinal));
+    }
+
+    private static string FormatPattern(DateTimeOffset date, TimeZoneInfo timeZone, string pattern, string fallbackPattern)
+    {
+        if (Icu.SupportsRelativeTimes
+            && Icu.FormatDate(date, pattern, pattern, timeZone, Icu.GetLocaleId(Strings.Culture)) is { } formatted)
+        {
+            return formatted;
+        }
+
+        return TimeZoneInfo.ConvertTime(date, timeZone).ToString(fallbackPattern, Strings.Culture);
     }
 
     // The ICU best pattern for a skeleton in the selected language, or the closest .NET pattern without ICU.

@@ -107,64 +107,166 @@
     <value>Ka maikaʻi o ka ea</value>
   </data>
   <data name="air_quality_average" xml:space="preserve">
-    <value>Average</value>
+    <value>Awelika</value>
+  </data>
+  <data name="air_quality_health_information" xml:space="preserve">
+    <value>ʻIke olakino</value>
+  </data>
+  <data name="air_quality_index" xml:space="preserve">
+    <value>Papa kuhikuhi maikaʻi o ka ea</value>
+  </data>
+  <data name="air_quality_index_about" xml:space="preserve">
+    <value>E pili ana i ka helu maikaʻi o ka ea</value>
+  </data>
+  <data name="air_quality_index_about_description_1" xml:space="preserve">
+    <value>He ana ka Air Quality Index (AQI) i hoʻolālā ʻia e kōkua iā ʻoe e hoʻomaopopo i ke kiʻekiʻe o ka haumia o ka ea ma kekahi wahi, a me nā pōʻino paha i kou olakino.</value>
+  </data>
+  <data name="air_quality_index_about_description_2" xml:space="preserve">
+    <value>Ua hoʻokumu ʻia ke ana i hoʻohana ʻia ma kēia polokalamu ma nā ʻōlelo aʻoaʻo a ka World Health Organization, ma mua o nā lula kūloko, i mea e loaʻa ai nā māhele koʻikoʻi, a e maʻalahi ai ka hoʻohālikelike ʻana i nā pae haumia ma waena o nā ʻāina.</value>
   </data>
   <data name="air_quality_index_description" xml:space="preserve">
     <value>Description</value>
   </data>
+  <data name="air_quality_index_harmless_exposure" xml:space="preserve">
+    <value>Ka ʻike ʻia ʻana me ka pōʻino ʻole</value>
+  </data>
+  <data name="air_quality_index_scale" xml:space="preserve">
+    <value>Pālākiō kuhikuhi maikaʻi o ka ea</value>
+  </data>
+  <data name="air_quality_index_short" xml:space="preserve">
+    <value>Hōʻailona Maikaʻi o ka Ea</value>
+  </data>
+  <data name="air_quality_level_1" xml:space="preserve">
+    <value>Maikaʻi loa</value>
+  </data>
+  <data name="air_quality_level_1_description" xml:space="preserve">
+    <value>He maikaʻi loa ke kūlana o ka ea no ka hapanui o nā kānaka; e hana e like me ka maʻamau i nā hana ma waho.</value>
+  </data>
+  <data name="air_quality_level_1_harmless_exposure" xml:space="preserve">
+    <value>&gt; Hoʻokahi makahiki</value>
+  </data>
+  <data name="air_quality_level_2" xml:space="preserve">
+    <value>Maika‘i lawa</value>
+  </data>
+  <data name="air_quality_level_2_description" xml:space="preserve">
+    <value>ʻAe ʻia ka maikaʻi o ka ea no ka hapa nui o nā kānaka. Eia nō naʻe, hiki i nā hui koʻikoʻi ke ʻike i nā hōʻailona liʻiliʻi a kaulike paha mai ka hoʻopili ʻana i ka wā lōʻihi.</value>
+  </data>
+  <data name="air_quality_level_2_harmless_exposure" xml:space="preserve">
+    <value>&lt; 1 makahiki</value>
+  </data>
+  <data name="air_quality_level_3" xml:space="preserve">
+    <value>Maika‘i ‘ole</value>
+  </data>
+  <data name="air_quality_level_3_description" xml:space="preserve">
+    <value>Ua piʻi ka ea i kahi kiʻekiʻe o ka haumia a he mea maikaʻi ʻole ia no nā hui koʻikoʻi. E hōʻemi i ka manawa i waho inā ʻike ʻoe i nā hōʻailona e like me ka paʻakikī o ka hanu ʻana a i ʻole ka huhū o ka puʻu.</value>
+  </data>
+  <data name="air_quality_level_3_harmless_exposure" xml:space="preserve">
+    <value>&lt; 1 lā</value>
+  </data>
+  <data name="air_quality_level_4" xml:space="preserve">
+    <value>ʻAʻole olakino</value>
+  </data>
+  <data name="air_quality_level_4_description" xml:space="preserve">
+    <value>Hiki i nā hui kanaka i maʻalahi i ka maʻi ke ʻike koke i nā hopena i ke olakino. Hiki i nā kānaka olakino ke pilikia i ka hanu ʻana a me ka ʻeha o ka puʻu inā e noho lōʻihi ma waho. E kaupalena i nā hana ma waho.</value>
+  </data>
+  <data name="air_quality_level_4_harmless_exposure" xml:space="preserve">
+    <value>&lt; 1 hola</value>
+  </data>
+  <data name="air_quality_level_5" xml:space="preserve">
+    <value>ʻAʻole maikaʻi loa ke olakino</value>
+  </data>
+  <data name="air_quality_level_5_description" xml:space="preserve">
+    <value>E ʻike koke ʻia nā hopena olakino e nā hui koʻikoʻi a pono e pale i ka hana waho. ʻO ka poʻe olakino e pilikia paha i ka hanu ʻana a me ka huhū o ka puʻu; e noʻonoʻo e noho i loko o ka hale a hoʻonohonoho hou i nā hana waho.</value>
+  </data>
+  <data name="air_quality_level_5_harmless_exposure" xml:space="preserve">
+    <value>&lt; kekahi mau minuke</value>
+  </data>
+  <data name="air_quality_level_6" xml:space="preserve">
+    <value>Weliweli</value>
+  </data>
+  <data name="air_quality_level_6_description" xml:space="preserve">
+    <value>ʻO ka ʻike ʻia ʻana i ka ea—ʻoiai no kekahi mau minuke wale nō—hiki ke hoʻopilikia koʻikoʻi i ke olakino o nā kānaka a pau. E hōʻalo i nā hana ma waho.</value>
+  </data>
+  <data name="air_quality_level_6_harmless_exposure" xml:space="preserve">
+    <value>&lt; 1 minuke</value>
+  </data>
   <data name="air_quality_level_descriptions_0" xml:space="preserve">
-    <value>The air quality is ideal for most individuals; enjoy your normal outdoor activities.</value>
+    <value>He maikaʻi loa ke kūlana o ka ea no ka hapanui o nā kānaka; e hana e like me ka maʻamau i nā hana ma waho.</value>
   </data>
   <data name="air_quality_level_descriptions_1" xml:space="preserve">
-    <value>The air quality is generally acceptable for most individuals. However, sensitive groups may experience minor to moderate symptoms from long-term exposure.</value>
+    <value>ʻAe ʻia ka maikaʻi o ka ea no ka hapa nui o nā kānaka. Eia nō naʻe, hiki i nā hui koʻikoʻi ke ʻike i nā hōʻailona liʻiliʻi a kaulike paha mai ka hoʻopili ʻana i ka wā lōʻihi.</value>
   </data>
   <data name="air_quality_level_descriptions_2" xml:space="preserve">
-    <value>The air has reached a high level of pollution and is unhealthy for sensitive groups. Reduce time spent outside if you are feeling symptoms such as difficulty breathing or throat irritation.</value>
+    <value>Ua piʻi ka ea i kahi kiʻekiʻe o ka haumia a he mea maikaʻi ʻole ia no nā hui koʻikoʻi. E hōʻemi i ka manawa i waho inā ʻike ʻoe i nā hōʻailona e like me ka paʻakikī o ka hanu ʻana a i ʻole ka huhū o ka puʻu.</value>
   </data>
   <data name="air_quality_level_descriptions_3" xml:space="preserve">
-    <value>Health effects can be immediately felt by sensitive groups. Healthy individuals may experience difficulty breathing and throat irritation with prolonged exposure. Limit outdoor activity.</value>
+    <value>Hiki i nā hui kanaka i maʻalahi i ka maʻi ke ʻike koke i nā hopena i ke olakino. Hiki i nā kānaka olakino ke pilikia i ka hanu ʻana a me ka ʻeha o ka puʻu inā e noho lōʻihi ma waho. E kaupalena i nā hana ma waho.</value>
   </data>
   <data name="air_quality_level_descriptions_4" xml:space="preserve">
-    <value>Health effects will be immediately felt by sensitive groups and should avoid outdoor activity. Healthy individuals are likely to experience difficulty breathing and throat irritation; consider staying indoors and rescheduling outdoor activities.</value>
+    <value>E ʻike koke ʻia nā hopena olakino e nā hui koʻikoʻi a pono e pale i ka hana waho. ʻO ka poʻe olakino e pilikia paha i ka hanu ʻana a me ka huhū o ka puʻu; e noʻonoʻo e noho i loko o ka hale a hoʻonohonoho hou i nā hana waho.</value>
   </data>
   <data name="air_quality_level_descriptions_5" xml:space="preserve">
-    <value>Any exposure to the air, even for a few minutes, can lead to serious health effects on everybody. Avoid outdoor activities.</value>
+    <value>ʻO ka ʻike ʻia ʻana i ka ea—ʻoiai no kekahi mau minuke wale nō—hiki ke hoʻopilikia koʻikoʻi i ke olakino o nā kānaka a pau. E hōʻalo i nā hana ma waho.</value>
   </data>
   <data name="air_quality_level_harmless_exposures_0" xml:space="preserve">
-    <value>&gt; 1 year</value>
+    <value>&gt; Hoʻokahi makahiki</value>
   </data>
   <data name="air_quality_level_harmless_exposures_1" xml:space="preserve">
-    <value>&lt; 1 year</value>
+    <value>&lt; 1 makahiki</value>
   </data>
   <data name="air_quality_level_harmless_exposures_2" xml:space="preserve">
-    <value>&lt; 1 day</value>
+    <value>&lt; 1 lā</value>
   </data>
   <data name="air_quality_level_harmless_exposures_3" xml:space="preserve">
-    <value>&lt; 1 hour</value>
+    <value>&lt; 1 hola</value>
   </data>
   <data name="air_quality_level_harmless_exposures_4" xml:space="preserve">
-    <value>&lt; a few minutes</value>
+    <value>&lt; kekahi mau minuke</value>
   </data>
   <data name="air_quality_level_harmless_exposures_5" xml:space="preserve">
-    <value>&lt; 1 minute</value>
+    <value>&lt; 1 minuke</value>
   </data>
   <data name="air_quality_levels_0" xml:space="preserve">
-    <value>Excellent</value>
+    <value>Maikaʻi loa</value>
   </data>
   <data name="air_quality_levels_1" xml:space="preserve">
-    <value>Fair</value>
+    <value>Maika‘i lawa</value>
   </data>
   <data name="air_quality_levels_2" xml:space="preserve">
-    <value>Poor</value>
+    <value>Maika‘i ‘ole</value>
   </data>
   <data name="air_quality_levels_3" xml:space="preserve">
-    <value>Unhealthy</value>
+    <value>ʻAʻole olakino</value>
   </data>
   <data name="air_quality_levels_4" xml:space="preserve">
-    <value>Very unhealthy</value>
+    <value>ʻAʻole maikaʻi loa ke olakino</value>
   </data>
   <data name="air_quality_levels_5" xml:space="preserve">
-    <value>Dangerous</value>
+    <value>Weliweli</value>
+  </data>
+  <data name="air_quality_pm10" xml:space="preserve">
+    <value>PM10</value>
+  </data>
+  <data name="air_quality_pm25" xml:space="preserve">
+    <value>PM2.5</value>
+  </data>
+  <data name="air_quality_pm25_about" xml:space="preserve">
+    <value>E pili ana i nā huna liʻiliʻi ({0})</value>
+  </data>
+  <data name="air_quality_pm25_full" xml:space="preserve">
+    <value>Nā huna liʻiliʻi (&lt; {0})</value>
+  </data>
+  <data name="air_quality_pm25_index" xml:space="preserve">
+    <value>Pālākiō kuhikuhi maikaʻi o ka ea no {0}</value>
+  </data>
+  <data name="air_quality_pm25_voice" xml:space="preserve">
+    <value>PM ʻelua kiko ʻelima</value>
+  </data>
+  <data name="air_quality_pollutant_details" xml:space="preserve">
+    <value>Nā kikoʻī e pili ana i nā mea hoʻohaumia</value>
+  </data>
+  <data name="air_quality_pollutant_primary" xml:space="preserve">
+    <value>Mea hoʻohaumia mua</value>
   </data>
   <data name="air_quality_short" xml:space="preserve">
     <value>Maikaʻi o ka ea</value>
@@ -256,14 +358,35 @@
   <data name="background_animation_values_2" xml:space="preserve">
     <value>disabled</value>
   </data>
+  <data name="chart_average" xml:space="preserve">
+    <value>Awelika</value>
+  </data>
+  <data name="chart_maximum_value" xml:space="preserve">
+    <value>Waiwai kiʻekiʻe loa</value>
+  </data>
+  <data name="chart_no_daily_data" xml:space="preserve">
+    <value>ʻAʻohe ʻikepili no kēia lā.</value>
+  </data>
+  <data name="chart_no_hourly_data" xml:space="preserve">
+    <value>ʻAʻohe ʻikepili no kēlā me kēia hola.</value>
+  </data>
+  <data name="chart_not_enough_hourly_data" xml:space="preserve">
+    <value>ʻAʻole lawa ka ʻikepili o kēlā me kēia hola no ka hōʻike ʻana i kekahi pakuhi no kēia lā.</value>
+  </data>
   <data name="clock" xml:space="preserve">
     <value>Uaki</value>
+  </data>
+  <data name="conditions" xml:space="preserve">
+    <value>Nā Kūlana</value>
   </data>
   <data name="current_weather" xml:space="preserve">
     <value>Ke aniau o kēia manawa</value>
   </data>
   <data name="daily_forecast" xml:space="preserve">
     <value>Wānana i kēlā me kēia lā</value>
+  </data>
+  <data name="daily_summary" xml:space="preserve">
+    <value>Hōʻuluʻulu o ka lā</value>
   </data>
   <data name="daily_today" xml:space="preserve">
     <value>I kēia lā</value>
@@ -272,6 +395,9 @@
     <value>I kēia lā</value>
   </data>
   <data name="daily_tomorrow" xml:space="preserve">
+    <value>ʻĀpōpō</value>
+  </data>
+  <data name="daily_tomorrow_short" xml:space="preserve">
     <value>ʻĀpōpō</value>
   </data>
   <data name="daily_yesterday" xml:space="preserve">
@@ -692,154 +818,157 @@
     <value>ECMWF IFS HRES 9 km</value>
   </data>
   <data name="open_meteo_weather_models_10" xml:space="preserve">
-    <value>NCEP NAM U.S. Conus</value>
-  </data>
-  <data name="open_meteo_weather_models_11" xml:space="preserve">
     <value>NCEP AIGFS 0.25°</value>
   </data>
-  <data name="open_meteo_weather_models_12" xml:space="preserve">
+  <data name="open_meteo_weather_models_11" xml:space="preserve">
     <value>NCEP HGEFS 0.25° Ensemble Mean</value>
   </data>
-  <data name="open_meteo_weather_models_13" xml:space="preserve">
+  <data name="open_meteo_weather_models_12" xml:space="preserve">
     <value>JMA Seamless</value>
   </data>
-  <data name="open_meteo_weather_models_14" xml:space="preserve">
+  <data name="open_meteo_weather_models_13" xml:space="preserve">
     <value>JMA MSM</value>
   </data>
-  <data name="open_meteo_weather_models_15" xml:space="preserve">
+  <data name="open_meteo_weather_models_14" xml:space="preserve">
     <value>JMA GSM</value>
   </data>
+  <data name="open_meteo_weather_models_15" xml:space="preserve">
+    <value>DWD ICON Seamless</value>
+  </data>
   <data name="open_meteo_weather_models_16" xml:space="preserve">
-    <value>KMA Seamless</value>
+    <value>DWD ICON Global</value>
   </data>
   <data name="open_meteo_weather_models_17" xml:space="preserve">
-    <value>KMA LDPS</value>
+    <value>DWD ICON Global Native</value>
   </data>
   <data name="open_meteo_weather_models_18" xml:space="preserve">
-    <value>KMA GDPS</value>
+    <value>DWD AICON Global Native</value>
   </data>
   <data name="open_meteo_weather_models_19" xml:space="preserve">
-    <value>DWD ICON Seamless</value>
+    <value>DWD ICON EU</value>
   </data>
   <data name="open_meteo_weather_models_2" xml:space="preserve">
     <value>ECMWF IFS 0.25°</value>
   </data>
   <data name="open_meteo_weather_models_20" xml:space="preserve">
-    <value>DWD ICON Global</value>
+    <value>DWD ICON EU Native</value>
   </data>
   <data name="open_meteo_weather_models_21" xml:space="preserve">
-    <value>DWD ICON EU</value>
-  </data>
-  <data name="open_meteo_weather_models_22" xml:space="preserve">
     <value>DWD ICON D2</value>
   </data>
+  <data name="open_meteo_weather_models_22" xml:space="preserve">
+    <value>DWD ICON D2 Native</value>
+  </data>
   <data name="open_meteo_weather_models_23" xml:space="preserve">
-    <value>GEM Seamless</value>
+    <value>DWD ICON D2 RUC Native</value>
   </data>
   <data name="open_meteo_weather_models_24" xml:space="preserve">
-    <value>GEM Global</value>
+    <value>GEM Seamless</value>
   </data>
   <data name="open_meteo_weather_models_25" xml:space="preserve">
-    <value>GEM Regional</value>
+    <value>GEM Global</value>
   </data>
   <data name="open_meteo_weather_models_26" xml:space="preserve">
-    <value>GEM HRDPS Continental</value>
+    <value>GEM Regional</value>
   </data>
   <data name="open_meteo_weather_models_27" xml:space="preserve">
-    <value>GEM HRDPS West</value>
+    <value>GEM HRDPS Continental</value>
   </data>
   <data name="open_meteo_weather_models_28" xml:space="preserve">
-    <value>Météo-France Seamless</value>
+    <value>GEM HRDPS West</value>
   </data>
   <data name="open_meteo_weather_models_29" xml:space="preserve">
-    <value>Météo-France ARPEGE World</value>
+    <value>Météo-France Seamless</value>
   </data>
   <data name="open_meteo_weather_models_3" xml:space="preserve">
     <value>ECMWF AIFS 0.25° Single</value>
   </data>
   <data name="open_meteo_weather_models_30" xml:space="preserve">
-    <value>Météo-France ARPEGE Europe</value>
+    <value>Météo-France ARPEGE World</value>
   </data>
   <data name="open_meteo_weather_models_31" xml:space="preserve">
-    <value>Météo-France AROME France</value>
+    <value>Météo-France ARPEGE Europe</value>
   </data>
   <data name="open_meteo_weather_models_32" xml:space="preserve">
-    <value>Météo-France AROME France HD</value>
+    <value>Météo-France AROME France</value>
   </data>
   <data name="open_meteo_weather_models_33" xml:space="preserve">
-    <value>ItaliaMeteo ARPAE ICON 2I</value>
+    <value>Météo-France AROME France HD</value>
   </data>
   <data name="open_meteo_weather_models_34" xml:space="preserve">
-    <value>MET Norway Nordic (with ECMWF) Seamless</value>
+    <value>ItaliaMeteo ARPAE ICON 2I</value>
   </data>
   <data name="open_meteo_weather_models_35" xml:space="preserve">
-    <value>MET Norway Nordic</value>
+    <value>MET Norway Nordic (with ECMWF) Seamless</value>
   </data>
   <data name="open_meteo_weather_models_36" xml:space="preserve">
-    <value>KNMI (with ECMWF) Seamless</value>
+    <value>MET Norway Nordic</value>
   </data>
   <data name="open_meteo_weather_models_37" xml:space="preserve">
-    <value>KNMI HARMONIE-AROME Europe</value>
+    <value>KNMI (with ECMWF) Seamless</value>
   </data>
   <data name="open_meteo_weather_models_38" xml:space="preserve">
-    <value>KNMI HARMONIE-AROME Netherlands</value>
+    <value>KNMI HARMONIE-AROME Europe</value>
   </data>
   <data name="open_meteo_weather_models_39" xml:space="preserve">
-    <value>DMI (with ECMWF) Seamless</value>
+    <value>KNMI HARMONIE-AROME Netherlands</value>
   </data>
   <data name="open_meteo_weather_models_4" xml:space="preserve">
     <value>CMA GRAPES Global</value>
   </data>
   <data name="open_meteo_weather_models_40" xml:space="preserve">
-    <value>DMI HARMONIE-AROME Europe</value>
+    <value>DMI (with ECMWF) Seamless</value>
   </data>
   <data name="open_meteo_weather_models_41" xml:space="preserve">
-    <value>UK Met Office Seamless</value>
+    <value>DMI HARMONIE-AROME Europe</value>
   </data>
   <data name="open_meteo_weather_models_42" xml:space="preserve">
-    <value>UK Met Office Global 10 km</value>
+    <value>UK Met Office Seamless</value>
   </data>
   <data name="open_meteo_weather_models_43" xml:space="preserve">
-    <value>UK Met Office UK 2 km</value>
+    <value>UK Met Office Global 10 km</value>
   </data>
   <data name="open_meteo_weather_models_44" xml:space="preserve">
-    <value>MeteoSwiss ICON Seamless</value>
+    <value>UK Met Office UK 2 km</value>
   </data>
   <data name="open_meteo_weather_models_45" xml:space="preserve">
-    <value>MeteoSwiss ICON CH1</value>
+    <value>MeteoSwiss ICON Seamless</value>
   </data>
   <data name="open_meteo_weather_models_46" xml:space="preserve">
-    <value>MeteoSwiss ICON CH2</value>
+    <value>MeteoSwiss ICON CH1</value>
   </data>
   <data name="open_meteo_weather_models_47" xml:space="preserve">
-    <value>GeoSphere (with ECMWF) Seamless</value>
+    <value>MeteoSwiss ICON CH2</value>
   </data>
   <data name="open_meteo_weather_models_48" xml:space="preserve">
-    <value>GeoSphere AROME Austria</value>
+    <value>GeoSphere (with ECMWF) Seamless</value>
   </data>
   <data name="open_meteo_weather_models_49" xml:space="preserve">
-    <value>CHMI Aladin Seamless</value>
+    <value>GeoSphere C-LAEF Austria</value>
   </data>
   <data name="open_meteo_weather_models_5" xml:space="preserve">
-    <value>BOM ACCESS Global</value>
+    <value>NCEP GFS Seamless</value>
   </data>
   <data name="open_meteo_weather_models_50" xml:space="preserve">
-    <value>CHMI Aladin Central Europe 2 km</value>
+    <value>CHMI Aladin Seamless</value>
   </data>
   <data name="open_meteo_weather_models_51" xml:space="preserve">
+    <value>CHMI Aladin Central Europe 2 km</value>
+  </data>
+  <data name="open_meteo_weather_models_52" xml:space="preserve">
     <value>CHMI Aladin CZ 1 km</value>
   </data>
   <data name="open_meteo_weather_models_6" xml:space="preserve">
-    <value>NCEP GFS Seamless</value>
-  </data>
-  <data name="open_meteo_weather_models_7" xml:space="preserve">
     <value>NCEP GFS Global 0.11° / 0.25°</value>
   </data>
+  <data name="open_meteo_weather_models_7" xml:space="preserve">
+    <value>NCEP RRFS North America</value>
+  </data>
   <data name="open_meteo_weather_models_8" xml:space="preserve">
-    <value>NCEP HRRR U.S. Conus</value>
+    <value>NCEP RRFS U.S. CONUS</value>
   </data>
   <data name="open_meteo_weather_models_9" xml:space="preserve">
-    <value>NCEP NBM U.S. Conus</value>
+    <value>NCEP NBM U.S. CONUS</value>
   </data>
   <data name="open_meteo_weather_models_values_0" xml:space="preserve">
     <value>best_match</value>
@@ -848,151 +977,154 @@
     <value>ecmwf_ifs</value>
   </data>
   <data name="open_meteo_weather_models_values_10" xml:space="preserve">
-    <value>ncep_nam_conus</value>
-  </data>
-  <data name="open_meteo_weather_models_values_11" xml:space="preserve">
     <value>ncep_aigfs025</value>
   </data>
-  <data name="open_meteo_weather_models_values_12" xml:space="preserve">
+  <data name="open_meteo_weather_models_values_11" xml:space="preserve">
     <value>ncep_hgefs025_ensemble_mean</value>
   </data>
-  <data name="open_meteo_weather_models_values_13" xml:space="preserve">
+  <data name="open_meteo_weather_models_values_12" xml:space="preserve">
     <value>jma_seamless</value>
   </data>
-  <data name="open_meteo_weather_models_values_14" xml:space="preserve">
+  <data name="open_meteo_weather_models_values_13" xml:space="preserve">
     <value>jma_msm</value>
   </data>
-  <data name="open_meteo_weather_models_values_15" xml:space="preserve">
+  <data name="open_meteo_weather_models_values_14" xml:space="preserve">
     <value>jma_gsm</value>
   </data>
+  <data name="open_meteo_weather_models_values_15" xml:space="preserve">
+    <value>dwd_icon_seamless</value>
+  </data>
   <data name="open_meteo_weather_models_values_16" xml:space="preserve">
-    <value>kma_seamless</value>
+    <value>dwd_icon_global</value>
   </data>
   <data name="open_meteo_weather_models_values_17" xml:space="preserve">
-    <value>kma_ldps</value>
+    <value>dwd_icon_global_native</value>
   </data>
   <data name="open_meteo_weather_models_values_18" xml:space="preserve">
-    <value>kma_gdps</value>
+    <value>dwd_aicon_global_native</value>
   </data>
   <data name="open_meteo_weather_models_values_19" xml:space="preserve">
-    <value>dwd_icon_seamless</value>
+    <value>dwd_icon_eu</value>
   </data>
   <data name="open_meteo_weather_models_values_2" xml:space="preserve">
     <value>ecmwf_ifs025</value>
   </data>
   <data name="open_meteo_weather_models_values_20" xml:space="preserve">
-    <value>dwd_icon_global</value>
+    <value>dwd_icon_eu_native</value>
   </data>
   <data name="open_meteo_weather_models_values_21" xml:space="preserve">
-    <value>dwd_icon_eu</value>
-  </data>
-  <data name="open_meteo_weather_models_values_22" xml:space="preserve">
     <value>dwd_icon_d2</value>
   </data>
+  <data name="open_meteo_weather_models_values_22" xml:space="preserve">
+    <value>dwd_icon_d2_native</value>
+  </data>
   <data name="open_meteo_weather_models_values_23" xml:space="preserve">
-    <value>cmc_gem_seamless</value>
+    <value>dwd_icon_d2_ruc_native</value>
   </data>
   <data name="open_meteo_weather_models_values_24" xml:space="preserve">
-    <value>cmc_gem_gdps</value>
+    <value>cmc_gem_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_25" xml:space="preserve">
-    <value>cmc_gem_rdps</value>
+    <value>cmc_gem_gdps</value>
   </data>
   <data name="open_meteo_weather_models_values_26" xml:space="preserve">
-    <value>cmc_gem_hrdps</value>
+    <value>cmc_gem_rdps</value>
   </data>
   <data name="open_meteo_weather_models_values_27" xml:space="preserve">
-    <value>cmc_gem_hrdps_west</value>
+    <value>cmc_gem_hrdps</value>
   </data>
   <data name="open_meteo_weather_models_values_28" xml:space="preserve">
-    <value>meteofrance_seamless</value>
+    <value>cmc_gem_hrdps_west</value>
   </data>
   <data name="open_meteo_weather_models_values_29" xml:space="preserve">
-    <value>meteofrance_arpege_world</value>
+    <value>meteofrance_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_3" xml:space="preserve">
     <value>ecmwf_aifs025_single</value>
   </data>
   <data name="open_meteo_weather_models_values_30" xml:space="preserve">
-    <value>meteofrance_arpege_europe</value>
+    <value>meteofrance_arpege_world</value>
   </data>
   <data name="open_meteo_weather_models_values_31" xml:space="preserve">
-    <value>meteofrance_arome_france</value>
+    <value>meteofrance_arpege_europe</value>
   </data>
   <data name="open_meteo_weather_models_values_32" xml:space="preserve">
-    <value>meteofrance_arome_france_hd</value>
+    <value>meteofrance_arome_france</value>
   </data>
   <data name="open_meteo_weather_models_values_33" xml:space="preserve">
-    <value>italia_meteo_arpae_icon_2i</value>
+    <value>meteofrance_arome_france_hd</value>
   </data>
   <data name="open_meteo_weather_models_values_34" xml:space="preserve">
-    <value>metno_seamless</value>
+    <value>italia_meteo_arpae_icon_2i</value>
   </data>
   <data name="open_meteo_weather_models_values_35" xml:space="preserve">
-    <value>metno_nordic</value>
+    <value>metno_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_36" xml:space="preserve">
-    <value>knmi_seamless</value>
+    <value>metno_nordic</value>
   </data>
   <data name="open_meteo_weather_models_values_37" xml:space="preserve">
-    <value>knmi_harmonie_arome_europe</value>
+    <value>knmi_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_38" xml:space="preserve">
-    <value>knmi_harmonie_arome_netherlands</value>
+    <value>knmi_harmonie_arome_europe</value>
   </data>
   <data name="open_meteo_weather_models_values_39" xml:space="preserve">
-    <value>dmi_seamless</value>
+    <value>knmi_harmonie_arome_netherlands</value>
   </data>
   <data name="open_meteo_weather_models_values_4" xml:space="preserve">
     <value>cma_grapes_global</value>
   </data>
   <data name="open_meteo_weather_models_values_40" xml:space="preserve">
-    <value>dmi_harmonie_arome_europe</value>
+    <value>dmi_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_41" xml:space="preserve">
-    <value>ukmo_seamless</value>
+    <value>dmi_harmonie_arome_europe</value>
   </data>
   <data name="open_meteo_weather_models_values_42" xml:space="preserve">
-    <value>ukmo_global_deterministic_10km</value>
+    <value>ukmo_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_43" xml:space="preserve">
-    <value>ukmo_uk_deterministic_2km</value>
+    <value>ukmo_global_deterministic_10km</value>
   </data>
   <data name="open_meteo_weather_models_values_44" xml:space="preserve">
-    <value>meteoswiss_icon_seamless</value>
+    <value>ukmo_uk_deterministic_2km</value>
   </data>
   <data name="open_meteo_weather_models_values_45" xml:space="preserve">
-    <value>meteoswiss_icon_ch1</value>
+    <value>meteoswiss_icon_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_46" xml:space="preserve">
-    <value>meteoswiss_icon_ch2</value>
+    <value>meteoswiss_icon_ch1</value>
   </data>
   <data name="open_meteo_weather_models_values_47" xml:space="preserve">
-    <value>geosphere_seamless</value>
+    <value>meteoswiss_icon_ch2</value>
   </data>
   <data name="open_meteo_weather_models_values_48" xml:space="preserve">
-    <value>geosphere_arome_austria</value>
+    <value>geosphere_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_49" xml:space="preserve">
-    <value>chmi_aladin_seamless</value>
+    <value>geosphere_claef_austria</value>
   </data>
   <data name="open_meteo_weather_models_values_5" xml:space="preserve">
-    <value>bom_access_global</value>
+    <value>ncep_gfs_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_50" xml:space="preserve">
-    <value>chmi_aladin_central_europe_2km</value>
+    <value>chmi_aladin_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_51" xml:space="preserve">
+    <value>chmi_aladin_central_europe_2km</value>
+  </data>
+  <data name="open_meteo_weather_models_values_52" xml:space="preserve">
     <value>chmi_aladin_cz_1km</value>
   </data>
   <data name="open_meteo_weather_models_values_6" xml:space="preserve">
-    <value>ncep_gfs_seamless</value>
-  </data>
-  <data name="open_meteo_weather_models_values_7" xml:space="preserve">
     <value>ncep_gfs_global</value>
   </data>
+  <data name="open_meteo_weather_models_values_7" xml:space="preserve">
+    <value>ncep_rrfs_north_america</value>
+  </data>
   <data name="open_meteo_weather_models_values_8" xml:space="preserve">
-    <value>ncep_hrrr_conus</value>
+    <value>ncep_rrfs_conus</value>
   </data>
   <data name="open_meteo_weather_models_values_9" xml:space="preserve">
     <value>ncep_nbm_conus</value>
@@ -1102,11 +1234,65 @@
   <data name="pollen_polleninfo_levels_4" xml:space="preserve">
     <value>Very high</value>
   </data>
+  <data name="precipitation" xml:space="preserve">
+    <value>Ua</value>
+  </data>
+  <data name="precipitation_between_time" xml:space="preserve">
+    <value>Ka ua mai ka {0} a i ka {1}</value>
+  </data>
+  <data name="precipitation_duration" xml:space="preserve">
+    <value>Ka lōʻihi o ka ua</value>
+  </data>
+  <data name="precipitation_ice" xml:space="preserve">
+    <value>Hau</value>
+  </data>
+  <data name="precipitation_intensity_heavy" xml:space="preserve">
+    <value>Ikaika</value>
+  </data>
+  <data name="precipitation_intensity_light" xml:space="preserve">
+    <value>Lohi</value>
+  </data>
+  <data name="precipitation_intensity_medium" xml:space="preserve">
+    <value>Mālie waena</value>
+  </data>
+  <data name="precipitation_none" xml:space="preserve">
+    <value>ʻAʻohe ua</value>
+  </data>
   <data name="precipitation_nowcasting" xml:space="preserve">
     <value>Ke hoʻolei nei i ka ua</value>
   </data>
+  <data name="precipitation_probability" xml:space="preserve">
+    <value>Ka likelihood o ka ua a me nā ʻano ua ʻē aʻe</value>
+  </data>
+  <data name="precipitation_rain" xml:space="preserve">
+    <value>Ua</value>
+  </data>
+  <data name="precipitation_rain_total_day" xml:space="preserve">
+    <value>Ua i ke ao</value>
+  </data>
+  <data name="precipitation_rain_total_night" xml:space="preserve">
+    <value>Ua o ka pō</value>
+  </data>
+  <data name="precipitation_snow" xml:space="preserve">
+    <value>Hau</value>
+  </data>
+  <data name="precipitation_snow_total_day" xml:space="preserve">
+    <value>Hau i ke ao</value>
+  </data>
+  <data name="precipitation_snow_total_night" xml:space="preserve">
+    <value>Hau hāʻule i ka pō</value>
+  </data>
+  <data name="precipitation_thunderstorm" xml:space="preserve">
+    <value>ʻIno me ka hekili</value>
+  </data>
+  <data name="precipitation_total_day" xml:space="preserve">
+    <value>Ka ua i ke ao</value>
+  </data>
+  <data name="precipitation_total_night" xml:space="preserve">
+    <value>Ka ua i ka pō</value>
+  </data>
   <data name="pressure_average" xml:space="preserve">
-    <value>Average</value>
+    <value>Awelika</value>
   </data>
   <data name="settings_background_updates_section_general" xml:space="preserve">
     <value>General</value>
@@ -1259,13 +1445,13 @@
     <value>Cloud cover</value>
   </data>
   <data name="tag_feels_like" xml:space="preserve">
-    <value>Feels like</value>
+    <value>Me he mea lā</value>
   </data>
   <data name="tag_humidity_dew_point" xml:space="preserve">
     <value>Humidity / Dew point</value>
   </data>
   <data name="tag_precipitation" xml:space="preserve">
-    <value>Precipitation</value>
+    <value>Ua</value>
   </data>
   <data name="tag_pressure" xml:space="preserve">
     <value>Pressure</value>
@@ -1274,22 +1460,118 @@
     <value>Sunshine</value>
   </data>
   <data name="tag_temperature" xml:space="preserve">
-    <value>Conditions</value>
+    <value>Nā Kūlana</value>
   </data>
   <data name="tag_uv" xml:space="preserve">
-    <value>UV index</value>
+    <value>Helu UV</value>
   </data>
   <data name="tag_visibility" xml:space="preserve">
     <value>Visibility</value>
   </data>
   <data name="tag_wind" xml:space="preserve">
-    <value>Wind</value>
+    <value>Makani</value>
+  </data>
+  <data name="temperature" xml:space="preserve">
+    <value>Mahana</value>
+  </data>
+  <data name="temperature_apparent" xml:space="preserve">
+    <value>ʻIke maopopo ʻia</value>
+  </data>
+  <data name="temperature_average_short" xml:space="preserve">
+    <value>Waena</value>
+  </data>
+  <data name="temperature_degree_day" xml:space="preserve">
+    <value>Lā kekelē</value>
+  </data>
+  <data name="temperature_degree_day_cooling" xml:space="preserve">
+    <value>Lā kekelē hoʻoluʻu</value>
+  </data>
+  <data name="temperature_degree_day_cooling_explanation" xml:space="preserve">
+    <value>ʻO ka ʻokoʻa ma waena o ka mahana o waho a me kahi mahana ʻoluʻolu i hoʻohana ʻia e kuhi i nā koi ikehu hoʻoluʻu</value>
+  </data>
+  <data name="temperature_degree_day_heating" xml:space="preserve">
+    <value>Lā kekelē hoʻomehana</value>
+  </data>
+  <data name="temperature_degree_day_heating_explanation" xml:space="preserve">
+    <value>ʻO ka ʻokoʻa ma waena o ka mahana ma waho a me kekahi mahana kūpono i koho ʻia no ka helu ʻana i ka nui o ka ikehu e pono ai no ka hoʻomehana ʻana</value>
+  </data>
+  <data name="temperature_feels_like" xml:space="preserve">
+    <value>Me he mea lā</value>
+  </data>
+  <data name="temperature_feels_like_details" xml:space="preserve">
+    <value>Ke ʻano o ka mahana i ʻike ʻia, ma muli o ka haʻahaʻa o ka lewa, ka makani, a/a i ʻole ka lā.</value>
+  </data>
+  <data name="temperature_feels_like_with_unit" xml:space="preserve">
+    <value>Me he {0} lā</value>
+  </data>
+  <data name="temperature_normal_short" xml:space="preserve">
+    <value>Maʻamau</value>
+  </data>
+  <data name="temperature_normals" xml:space="preserve">
+    <value>Nā mahana maʻamau</value>
+  </data>
+  <data name="temperature_normals_deviation" xml:space="preserve">
+    <value>Kaʻaleʻa</value>
+  </data>
+  <data name="temperature_normals_deviation_explanation_maximum" xml:space="preserve">
+    <value>Ka ʻokoʻa mai ka awelika o ka mahana kiʻekiʻe loa {0} no kēia wahi</value>
+  </data>
+  <data name="temperature_normals_deviation_explanation_minimum" xml:space="preserve">
+    <value>Ka ʻokoʻa mai ka awelika o ka mahana haʻahaʻa loa ma {0} no kēia wahi</value>
+  </data>
+  <data name="temperature_real" xml:space="preserve">
+    <value>Maoli</value>
+  </data>
+  <data name="temperature_real_details" xml:space="preserve">
+    <value>Ka mahana maoli.</value>
+  </data>
+  <data name="temperature_wind_chill" xml:space="preserve">
+    <value>Ka anuanu ma muli o ka makani</value>
+  </data>
+  <data name="uv_alert_level" xml:space="preserve">
+    <value>Hōʻailona makaʻala</value>
+  </data>
+  <data name="uv_index" xml:space="preserve">
+    <value>Helu UV</value>
+  </data>
+  <data name="uv_index_0_2" xml:space="preserve">
+    <value>Haʻahaʻa</value>
+  </data>
+  <data name="uv_index_11" xml:space="preserve">
+    <value>ʻOi loa</value>
+  </data>
+  <data name="uv_index_3_5" xml:space="preserve">
+    <value>Kaulike</value>
+  </data>
+  <data name="uv_index_6_7" xml:space="preserve">
+    <value>Kiʻekiʻe</value>
+  </data>
+  <data name="uv_index_8_10" xml:space="preserve">
+    <value>Kiʻekiʻe loa</value>
+  </data>
+  <data name="uv_index_about" xml:space="preserve">
+    <value>E pili ana i ka helu UV</value>
+  </data>
+  <data name="uv_index_about_description" xml:space="preserve">
+    <value>Ana ke ana UV i ka ikaika o nā kukui ultraviolet mai ka lā mai. I ka piʻi ʻana o kēia ana, ʻoi aku ka nui a me ka wikiwiki o ka hiki ke hoʻopōʻino ʻia ka ʻili e ka lā, ka loaʻa ʻana o ka maʻi ʻaʻai ʻili, a me ka pōʻino o nā maka.</value>
   </data>
   <data name="uv_index_description" xml:space="preserve">
     <value>Description</value>
   </data>
   <data name="uv_index_maximum_value" xml:space="preserve">
-    <value>Maximum value</value>
+    <value>Waiwai kiʻekiʻe loa</value>
+  </data>
+  <data name="uv_index_scale" xml:space="preserve">
+    <value>Pālākiō kuhikuhi UV</value>
+  </data>
+  <data name="uv_index_short" xml:space="preserve">
+    <value>Helu UV</value>
+  </data>
+  <data name="uv_index_time_to_burn" xml:space="preserve">
+    <value>Manawa e puhi ai</value>
+  </data>
+  <data name="uv_index_time_to_burn_explanations" xml:space="preserve">
+    <value>ʻO ka manawa kūpono e puhi ai ma muli o ke kiʻekiʻe, ke alo o ka ʻāina e ʻā ana e like me ka wai a i ʻole ka hau, kou ʻano ʻili, a me ka hoʻohana ʻana i ka pale lā.</value>
   </data>
   <data name="weather_kind_clear" xml:space="preserve">
     <value>Clear sky</value>
@@ -1504,44 +1786,152 @@
   <data name="widget_week_styles_1" xml:space="preserve">
     <value>3 days</value>
   </data>
+  <data name="wind" xml:space="preserve">
+    <value>Makani</value>
+  </data>
+  <data name="wind_direction_E" xml:space="preserve">
+    <value>Ka hikina</value>
+  </data>
+  <data name="wind_direction_E_short" xml:space="preserve">
+    <value>Hi</value>
+  </data>
+  <data name="wind_direction_N" xml:space="preserve">
+    <value>Ke akau</value>
+  </data>
+  <data name="wind_direction_NE" xml:space="preserve">
+    <value>Hikina ʻĀkau</value>
+  </data>
+  <data name="wind_direction_NE_short" xml:space="preserve">
+    <value>HiA</value>
+  </data>
+  <data name="wind_direction_NW" xml:space="preserve">
+    <value>Komohana ʻĀkau</value>
+  </data>
+  <data name="wind_direction_NW_short" xml:space="preserve">
+    <value>KA</value>
+  </data>
+  <data name="wind_direction_N_short" xml:space="preserve">
+    <value>A</value>
+  </data>
+  <data name="wind_direction_S" xml:space="preserve">
+    <value>Ka hema</value>
+  </data>
+  <data name="wind_direction_SE" xml:space="preserve">
+    <value>Hikina Hema</value>
+  </data>
+  <data name="wind_direction_SE_short" xml:space="preserve">
+    <value>HiHe</value>
+  </data>
+  <data name="wind_direction_SW" xml:space="preserve">
+    <value>Komohana Hema</value>
+  </data>
+  <data name="wind_direction_SW_short" xml:space="preserve">
+    <value>KHe</value>
+  </data>
+  <data name="wind_direction_S_short" xml:space="preserve">
+    <value>He</value>
+  </data>
+  <data name="wind_direction_W" xml:space="preserve">
+    <value>Komohana</value>
+  </data>
+  <data name="wind_direction_W_short" xml:space="preserve">
+    <value>K</value>
+  </data>
+  <data name="wind_direction_variable" xml:space="preserve">
+    <value>Mea hiki ke loli</value>
+  </data>
+  <data name="wind_gusts_short" xml:space="preserve">
+    <value>Nā makani ikaika koke</value>
+  </data>
+  <data name="wind_origin" xml:space="preserve">
+    <value>Mai {0} mai</value>
+  </data>
+  <data name="wind_speed_about" xml:space="preserve">
+    <value>E pili ana i ka māmā holo o ka makani a me nā puʻe makani</value>
+  </data>
+  <data name="wind_speed_about_description" xml:space="preserve">
+    <value>Ana ʻia ka māmā holo o ka makani ma o ka helu ʻana i ka awelika o nā māmā holo makani i loko o kekahi wā. ʻO nā pā makani ikaika koke, he mau puka koke mai ia o ka makani, a maʻa mau, ʻaʻole ia e ʻoi aku ma mua o 20 kekona ka lōʻihi.</value>
+  </data>
+  <data name="wind_strength_0" xml:space="preserve">
+    <value>Mālie</value>
+  </data>
+  <data name="wind_strength_1" xml:space="preserve">
+    <value>Makani māmā</value>
+  </data>
+  <data name="wind_strength_10" xml:space="preserve">
+    <value>ʻIno</value>
+  </data>
+  <data name="wind_strength_11" xml:space="preserve">
+    <value>ʻIno ikaika</value>
+  </data>
+  <data name="wind_strength_12" xml:space="preserve">
+    <value>I ka ikaika o ka makani ʻino</value>
+  </data>
+  <data name="wind_strength_2" xml:space="preserve">
+    <value>Makani māmā</value>
+  </data>
+  <data name="wind_strength_3" xml:space="preserve">
+    <value>Makani mālie</value>
+  </data>
+  <data name="wind_strength_4" xml:space="preserve">
+    <value>Makani maʻamau</value>
+  </data>
+  <data name="wind_strength_5" xml:space="preserve">
+    <value>Makani hou</value>
+  </data>
+  <data name="wind_strength_6" xml:space="preserve">
+    <value>Makani ikaika</value>
+  </data>
+  <data name="wind_strength_7" xml:space="preserve">
+    <value>Makani ikaika waena</value>
+  </data>
+  <data name="wind_strength_8" xml:space="preserve">
+    <value>Makani ikaika</value>
+  </data>
+  <data name="wind_strength_9" xml:space="preserve">
+    <value>Makani ikaika loa</value>
+  </data>
   <data name="wind_strength_descriptions_0" xml:space="preserve">
-    <value>Calm</value>
+    <value>Mālie</value>
   </data>
   <data name="wind_strength_descriptions_1" xml:space="preserve">
-    <value>Light air</value>
+    <value>Makani māmā</value>
   </data>
   <data name="wind_strength_descriptions_10" xml:space="preserve">
-    <value>Storm</value>
+    <value>ʻIno</value>
   </data>
   <data name="wind_strength_descriptions_11" xml:space="preserve">
-    <value>Violent storm</value>
+    <value>ʻIno ikaika</value>
   </data>
   <data name="wind_strength_descriptions_12" xml:space="preserve">
-    <value>Hurricane-force</value>
+    <value>I ka ikaika o ka makani ʻino</value>
   </data>
   <data name="wind_strength_descriptions_2" xml:space="preserve">
-    <value>Light breeze</value>
+    <value>Makani māmā</value>
   </data>
   <data name="wind_strength_descriptions_3" xml:space="preserve">
-    <value>Gentle breeze</value>
+    <value>Makani mālie</value>
   </data>
   <data name="wind_strength_descriptions_4" xml:space="preserve">
-    <value>Moderate breeze</value>
+    <value>Makani maʻamau</value>
   </data>
   <data name="wind_strength_descriptions_5" xml:space="preserve">
-    <value>Fresh breeze</value>
+    <value>Makani hou</value>
   </data>
   <data name="wind_strength_descriptions_6" xml:space="preserve">
-    <value>Strong breeze</value>
+    <value>Makani ikaika</value>
   </data>
   <data name="wind_strength_descriptions_7" xml:space="preserve">
-    <value>Moderate gale</value>
+    <value>Makani ikaika waena</value>
   </data>
   <data name="wind_strength_descriptions_8" xml:space="preserve">
-    <value>Gale</value>
+    <value>Makani ikaika</value>
   </data>
   <data name="wind_strength_descriptions_9" xml:space="preserve">
-    <value>Strong gale</value>
+    <value>Makani ikaika loa</value>
+  </data>
+  <data name="wind_strength_scale" xml:space="preserve">
+    <value>Pāine Beaufort</value>
   </data>
   <data name="wind_strength_scale_description" xml:space="preserve">
     <value>Description</value>

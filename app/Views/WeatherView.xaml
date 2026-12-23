@@ -44,15 +44,17 @@
                     <Grid.RowDefinitions>
                         <RowDefinition Height="Auto" />
                         <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
                     </Grid.RowDefinitions>
                     <StackPanel Margin="20,20,20,0" Orientation="Horizontal">
                         <ContentControl Style="{StaticResource Icon960}" Tag="{StaticResource IconUmbrella}" Foreground="{DynamicResource OnSurfaceVariantBrush}" />
                         <TextBlock Margin="8,0,0,0" VerticalAlignment="Center" FontSize="14" FontWeight="Medium"
                                    Foreground="{DynamicResource InverseSurfaceBrush}" Text="{Binding Title}" />
                     </StackPanel>
-                    <TextBlock Grid.Row="1" Margin="20,2,20,0" VerticalAlignment="Top" FontSize="14" TextWrapping="Wrap"
+                    <TextBlock Grid.Row="1" Margin="24,2,24,0" FontSize="14" TextWrapping="Wrap"
                                Foreground="{DynamicResource BodyTextBrush}" Text="{Binding Subtitle}" />
-                    <cards:NowcastChartView Grid.Row="1" Margin="4,2,4,0" VerticalAlignment="Top" Data="{Binding Chart}"
+                    <!-- The top of the chart is only used by the marker while pressed, so it runs under the subtitle. -->
+                    <cards:NowcastChartView Grid.Row="2" Margin="4,-20,4,0" VerticalAlignment="Top" Data="{Binding Chart}"
                                             AutomationProperties.Name="{Binding Description}" />
                 </Grid>
             </Border>

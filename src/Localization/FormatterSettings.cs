@@ -17,7 +17,7 @@
 namespace LibreccioWeather.Core.Localization;
 
 /// <summary>
-/// Which formatters the unit, percent and duration formatting may use, as chosen in the debug settings. The app keeps
+/// Which formatters the unit, percent and duration formatting may use, and how dates are written. The app keeps
 /// these in step with the settings, so formatting does not read the settings file for every value.
 /// </summary>
 public static class FormatterSettings
@@ -39,6 +39,11 @@ public static class FormatterSettings
     /// older. Windows' rules are also those every other time in the app follows.
     /// </summary>
     public static bool UseWindowsTimeZones { get; set; } = true;
+
+    /// <summary>
+    /// The chosen date format, or null for the selected language's own.
+    /// </summary>
+    public static DateFormat? DateFormat { get; set; }
 
     /// <summary>
     /// Whether Windows' ICU has the number formatter, without which the first switch has no effect.

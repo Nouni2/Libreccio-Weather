@@ -292,14 +292,15 @@
             </Grid>
         </DataTemplate>
 
-        <!-- The weather icon and its text, on up to two lines. -->
+        <!-- The weather icon and its text, on up to two lines, with the whole text in a tooltip opened by a click. -->
         <DataTemplate x:Key="WeatherCondition" DataType="{x:Type d:DetailsHeaderItem}">
-            <StackPanel Orientation="Horizontal">
-                <Image Width="42" Height="42" Margin="0,0,8,0" Source="{Binding WeatherIcon}" />
-                <TextBlock VerticalAlignment="Center" MaxHeight="48" FontSize="16" FontWeight="Bold" LineHeight="24"
+            <DockPanel>
+                <Image DockPanel.Dock="Left" Width="42" Height="42" Margin="0,0,8,0" Source="{Binding WeatherIcon}" />
+                <TextBlock HorizontalAlignment="Left" VerticalAlignment="Center" MaxHeight="48" FontSize="16" FontWeight="Bold" LineHeight="24"
                            LineStackingStrategy="BlockLineHeight" TextWrapping="Wrap" TextTrimming="CharacterEllipsis"
-                           Foreground="{DynamicResource OnSurfaceBrush}" Text="{Binding WeatherText}" />
-            </StackPanel>
+                           Foreground="{DynamicResource OnSurfaceBrush}" Text="{Binding WeatherText}"
+                           Background="Transparent" MouseLeftButtonUp="OnHelpClick" ToolTip="{Binding WeatherText}" />
+            </DockPanel>
         </DataTemplate>
 
         <DataTemplate DataType="{x:Type d:DetailsChartData}">

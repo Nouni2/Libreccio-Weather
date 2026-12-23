@@ -29,10 +29,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="about_app" xml:space="preserve">
-    <value>Acerca da aplicación</value>
+    <value>En canto á aplicación</value>
   </data>
   <data name="about_check_for_app_updates" xml:space="preserve">
-    <value>Buscar actualizacións da aplicación</value>
+    <value>Procurar actualizacións da aplicación</value>
   </data>
   <data name="about_contact" xml:space="preserve">
     <value>Contacto</value>
@@ -143,7 +143,7 @@
     <value>enterprise</value>
   </data>
   <data name="action_about" xml:space="preserve">
-    <value>Acerca de</value>
+    <value>En canto a</value>
   </data>
   <data name="action_add_as_location" xml:space="preserve">
     <value>Engadir como localización</value>
@@ -200,7 +200,7 @@
     <value>Activar</value>
   </data>
   <data name="action_grant_permission" xml:space="preserve">
-    <value>Toca para conceder o permiso.</value>
+    <value>Preme para conceder o permiso.</value>
   </data>
   <data name="action_help" xml:space="preserve">
     <value>Axuda</value>
@@ -245,7 +245,7 @@
     <value>Gardar</value>
   </data>
   <data name="action_search" xml:space="preserve">
-    <value>Buscar</value>
+    <value>Procurar</value>
   </data>
   <data name="action_set" xml:space="preserve">
     <value>Establecer</value>
@@ -263,7 +263,7 @@
     <value>Amosar</value>
   </data>
   <data name="action_show_errors" xml:space="preserve">
-    <value>Toca para ver os detalles</value>
+    <value>Preme para ver os detalles</value>
   </data>
   <data name="action_toggle_data_type_menu" xml:space="preserve">
     <value>Amosar/ocultar o menú de selección de tipo de datos</value>
@@ -278,19 +278,19 @@
     <value>Desfacer</value>
   </data>
   <data name="air_quality" xml:space="preserve">
-    <value>Calidade do aire</value>
+    <value>Calidade do ar</value>
   </data>
   <data name="air_quality_average" xml:space="preserve">
     <value>Promedio</value>
   </data>
   <data name="air_quality_co_about" xml:space="preserve">
-    <value>Sobre o monóxido de carbono ({0})</value>
+    <value>En canto ao monóxido de carbono ({0})</value>
   </data>
   <data name="air_quality_co_full" xml:space="preserve">
     <value>Monóxido de carbono ({0})</value>
   </data>
   <data name="air_quality_co_index" xml:space="preserve">
-    <value>Escala do índice de calidade do aire para {0}</value>
+    <value>Escala do índice de calidade do ar para {0}</value>
   </data>
   <data name="air_quality_co_sources" xml:space="preserve">
     <value>Normalmente orixínase da combustión incompleta de combustibles carbonosos, como a que ocorre nos motores dos coches e nas centrais eléctricas.</value>
@@ -302,13 +302,13 @@
     <value>Información sobre a saúde</value>
   </data>
   <data name="air_quality_index" xml:space="preserve">
-    <value>Índice da calidade do aire</value>
+    <value>Índice da calidade do ar</value>
   </data>
   <data name="air_quality_index_about" xml:space="preserve">
-    <value>Sobre o índice da calidade do aire</value>
+    <value>En canto ao índice da calidade do ar</value>
   </data>
   <data name="air_quality_index_about_description_1" xml:space="preserve">
-    <value>O índice de calidade do aire (ICA) é unha escala deseñada para axudarche a comprender o contaminado que está o aire nunha área determinada, e os riscos potenciais para a túa saúde.</value>
+    <value>O índice de calidade do ar (ICA) é unha escala deseñada para axudarche a comprender o contaminado que está o ar nunha área determinada, e os riscos potenciais para a túa saúde.</value>
   </data>
   <data name="air_quality_index_about_description_2" xml:space="preserve">
     <value>A escala empregada nesta aplicación baséase nas recomendacións da Organización Mundial da Saúde, no canto de nas normativas locais, para ter categorías significativas e facilitar a comparación dos niveis de contaminación entre países.</value>
@@ -320,7 +320,7 @@
     <value>Exposición inofensiva</value>
   </data>
   <data name="air_quality_index_scale" xml:space="preserve">
-    <value>Escala do índice de calidade do aire</value>
+    <value>Escala do índice de calidade do ar</value>
   </data>
   <data name="air_quality_index_short" xml:space="preserve">
     <value>ICA</value>
@@ -329,7 +329,7 @@
     <value>Excelente</value>
   </data>
   <data name="air_quality_level_1_description" xml:space="preserve">
-    <value>A calidade do aire é ideal para a maioría de xente; goce das súas actividades normais ao aire libre.</value>
+    <value>A calidade do ar é ideal para a maioría de xente; goce das súas actividades normais ao ar libre.</value>
   </data>
   <data name="air_quality_level_1_harmless_exposure" xml:space="preserve">
     <value>&gt; 1 ano</value>
@@ -338,7 +338,7 @@
     <value>Bo</value>
   </data>
   <data name="air_quality_level_2_description" xml:space="preserve">
-    <value>A calidade do aire é aceptable para a maioría de persoas. Porén, os grupos sensibles poden experimentar síntomas dende leves a moderados ante unha exposición prolongada.</value>
+    <value>A calidade do ar é aceptable para a maioría das persoas. Porén, os grupos sensibles poderán experimentar síntomas dende leves a moderados ante unha exposición prolongada.</value>
   </data>
   <data name="air_quality_level_2_harmless_exposure" xml:space="preserve">
     <value>&lt; 1 ano</value>
@@ -347,7 +347,7 @@
     <value>Pobre</value>
   </data>
   <data name="air_quality_level_3_description" xml:space="preserve">
-    <value>O aire acadou un elevado nivel de contaminación e é insalubre para os grupos sensibles. Reduza o tempo que pasa ao aire libre si sinte síntomas como dificultade para respirar ou irritación de gorxa.</value>
+    <value>O ar acadou un elevado nivel de contaminación e é insalubre para os grupos sensibles. Reduza o tempo que pasa ao ar libre se sinte síntomas como dificultade para respirar ou irritación de gorxa.</value>
   </data>
   <data name="air_quality_level_3_harmless_exposure" xml:space="preserve">
     <value>&lt; 1 día</value>
@@ -356,7 +356,7 @@
     <value>Pouco saudable</value>
   </data>
   <data name="air_quality_level_4_description" xml:space="preserve">
-    <value>Os grupos sensibles poden sentir inmediatamente efectos prexudiciais sobre a súa saúde. As persoas sanas poden experimentar dificultade para respirar e irritación da gorxa ante unha exposición prolongada. Limite a actividade ao aire libre.</value>
+    <value>Os grupos sensibles poden sentir de xeito inmediato efectos prexudiciais sobre a súa saúde. As persoas sas poden experimentar dificultade para respirar e irritación da gorxa ante unha exposición prolongada. Limite a actividade ao ar libre.</value>
   </data>
   <data name="air_quality_level_4_harmless_exposure" xml:space="preserve">
     <value>&lt; 1 hora</value>
@@ -365,7 +365,7 @@
     <value>Moi insalubre</value>
   </data>
   <data name="air_quality_level_5_description" xml:space="preserve">
-    <value>Os grupos sensibles sentirán efectos prexudiciais sobre a súa saúde inmediatamente. É probable que as persoas sas experimenten dificultade para respirar e irritación da garganta; considere permanecer dentro e reprogramar as actividades ao aire libre.</value>
+    <value>Os grupos sensibles sentirán efectos prexudiciais sobre a súa saúde inmediatamente. É probable que as persoas sas experimenten dificultade para respirar e irritación da gorxa; considere quedar dentro e reprogramar as actividades ao ar libre.</value>
   </data>
   <data name="air_quality_level_5_harmless_exposure" xml:space="preserve">
     <value>&lt; duns poucos minutos</value>
@@ -374,28 +374,28 @@
     <value>Perigoso</value>
   </data>
   <data name="air_quality_level_6_description" xml:space="preserve">
-    <value>A exposición ao aire, aínda que sexa por uns poucos minutos, pode provocar graves efectos na saúde de todos. Evite as actividades ao aire libre.</value>
+    <value>A exposición ao ar, aínda que sexa por uns poucos minutos, pode provocar graves efectos na saúde de todos. Evite as actividades ao ar libre.</value>
   </data>
   <data name="air_quality_level_6_harmless_exposure" xml:space="preserve">
     <value>&lt; 1 minuto</value>
   </data>
   <data name="air_quality_level_descriptions_0" xml:space="preserve">
-    <value>A calidade do aire é ideal para a maioría de xente; goce das súas actividades normais ao aire libre.</value>
+    <value>A calidade do ar é ideal para a maioría de xente; goce das súas actividades normais ao ar libre.</value>
   </data>
   <data name="air_quality_level_descriptions_1" xml:space="preserve">
-    <value>A calidade do aire é aceptable para a maioría de persoas. Porén, os grupos sensibles poden experimentar síntomas dende leves a moderados ante unha exposición prolongada.</value>
+    <value>A calidade do ar é aceptable para a maioría das persoas. Porén, os grupos sensibles poderán experimentar síntomas dende leves a moderados ante unha exposición prolongada.</value>
   </data>
   <data name="air_quality_level_descriptions_2" xml:space="preserve">
-    <value>O aire acadou un elevado nivel de contaminación e é insalubre para os grupos sensibles. Reduza o tempo que pasa ao aire libre si sinte síntomas como dificultade para respirar ou irritación de gorxa.</value>
+    <value>O ar acadou un elevado nivel de contaminación e é insalubre para os grupos sensibles. Reduza o tempo que pasa ao ar libre se sinte síntomas como dificultade para respirar ou irritación de gorxa.</value>
   </data>
   <data name="air_quality_level_descriptions_3" xml:space="preserve">
-    <value>Os grupos sensibles poden sentir inmediatamente efectos prexudiciais sobre a súa saúde. As persoas sanas poden experimentar dificultade para respirar e irritación da gorxa ante unha exposición prolongada. Limite a actividade ao aire libre.</value>
+    <value>Os grupos sensibles poden sentir de xeito inmediato efectos prexudiciais sobre a súa saúde. As persoas sas poden experimentar dificultade para respirar e irritación da gorxa ante unha exposición prolongada. Limite a actividade ao ar libre.</value>
   </data>
   <data name="air_quality_level_descriptions_4" xml:space="preserve">
-    <value>Os grupos sensibles sentirán efectos prexudiciais sobre a súa saúde inmediatamente. É probable que as persoas sas experimenten dificultade para respirar e irritación da garganta; considere permanecer dentro e reprogramar as actividades ao aire libre.</value>
+    <value>Os grupos sensibles sentirán efectos prexudiciais sobre a súa saúde inmediatamente. É probable que as persoas sas experimenten dificultade para respirar e irritación da gorxa; considere quedar dentro e reprogramar as actividades ao ar libre.</value>
   </data>
   <data name="air_quality_level_descriptions_5" xml:space="preserve">
-    <value>A exposición ao aire, aínda que sexa por uns poucos minutos, pode provocar graves efectos na saúde de todos. Evite as actividades ao aire libre.</value>
+    <value>A exposición ao ar, aínda que sexa por uns poucos minutos, pode provocar graves efectos na saúde de todos. Evite as actividades ao ar libre.</value>
   </data>
   <data name="air_quality_level_harmless_exposures_0" xml:space="preserve">
     <value>&gt; 1 ano</value>
@@ -434,13 +434,13 @@
     <value>Perigoso</value>
   </data>
   <data name="air_quality_no2_about" xml:space="preserve">
-    <value>Sobre o dióxido de nitróxeno ({0})</value>
+    <value>En canto ao dióxido de nitróxeno ({0})</value>
   </data>
   <data name="air_quality_no2_full" xml:space="preserve">
     <value>Dióxido de nitróxeno ({0})</value>
   </data>
   <data name="air_quality_no2_index" xml:space="preserve">
-    <value>Escala do índice de calidade do aire para {0}</value>
+    <value>Escala do índice de calidade do ar para {0}</value>
   </data>
   <data name="air_quality_no2_sources" xml:space="preserve">
     <value>As principais fontes son os procesos de queima de combustible, como os empregados na industria e no transporte.</value>
@@ -449,13 +449,13 @@
     <value>Dióxido de nitróxeno</value>
   </data>
   <data name="air_quality_o3_about" xml:space="preserve">
-    <value>Sobre o ozono a nivel do chan ({0})</value>
+    <value>En canto ao ozono a nivel do chan ({0})</value>
   </data>
   <data name="air_quality_o3_full" xml:space="preserve">
     <value>Ozono troposférico ({0})</value>
   </data>
   <data name="air_quality_o3_index" xml:space="preserve">
-    <value>Escala do índice de calidade do aire para {0}</value>
+    <value>Escala do índice de calidade do ar para {0}</value>
   </data>
   <data name="air_quality_o3_sources" xml:space="preserve">
     <value>O ozono créase nunha reacción química entre os osíxeno atmosférico, os óxidos de nitróxeno, o monóxido de carbono e os compostos orgánicos, na presenza da luz solar.</value>
@@ -467,13 +467,13 @@
     <value>PM10</value>
   </data>
   <data name="air_quality_pm10_about" xml:space="preserve">
-    <value>Sobre as partículas inhalables en suspensión ({0})</value>
+    <value>En canto ás partículas inhalables en suspensión ({0})</value>
   </data>
   <data name="air_quality_pm10_full" xml:space="preserve">
     <value>Partículas inhalables en suspensión (&lt; {0})</value>
   </data>
   <data name="air_quality_pm10_index" xml:space="preserve">
-    <value>Escala do índice da calidade do aire para {0}</value>
+    <value>Escala do índice da calidade do ar para {0}</value>
   </data>
   <data name="air_quality_pm10_voice" xml:space="preserve">
     <value>PM dez</value>
@@ -482,13 +482,13 @@
     <value>PM2.5</value>
   </data>
   <data name="air_quality_pm25_about" xml:space="preserve">
-    <value>Sobre as partículas finas en suspensión ({0})</value>
+    <value>En canto ás partículas finas en suspensión ({0})</value>
   </data>
   <data name="air_quality_pm25_full" xml:space="preserve">
     <value>Partículas finas en suspensión (&lt; {0})</value>
   </data>
   <data name="air_quality_pm25_index" xml:space="preserve">
-    <value>Escala do índice de calidade do aire para {0}</value>
+    <value>Escala do índice de calidade do ar para {0}</value>
   </data>
   <data name="air_quality_pm25_voice" xml:space="preserve">
     <value>PM dous punto cinco</value>
@@ -503,16 +503,16 @@
     <value>Contaminante primario</value>
   </data>
   <data name="air_quality_short" xml:space="preserve">
-    <value>Cal. do aire</value>
+    <value>Cal. do ar</value>
   </data>
   <data name="air_quality_so2_about" xml:space="preserve">
-    <value>Sobre o dióxido de xofre ({0})</value>
+    <value>En canto ao dióxido de xofre ({0})</value>
   </data>
   <data name="air_quality_so2_full" xml:space="preserve">
     <value>Dióxido de xofre ({0})</value>
   </data>
   <data name="air_quality_so2_index" xml:space="preserve">
-    <value>Escala do índice de calidade do aire para {0}</value>
+    <value>Escala do índice de calidade do ar para {0}</value>
   </data>
   <data name="air_quality_so2_sources" xml:space="preserve">
     <value>As principais fontes son os procesos de queima de combustible que contén xofre na industria, no transporte e nas centrais eléctricas.</value>
@@ -533,7 +533,7 @@
     <value>Próximas alertas, prema aquí para velas.</value>
   </data>
   <data name="app_name" xml:space="preserve">
-    <value>Tempo</value>
+    <value>O Tempo</value>
   </data>
   <data name="automatic_refresh_rate_values_0" xml:space="preserve">
     <value>never</value>
@@ -590,7 +590,7 @@
     <value>24 hr</value>
   </data>
   <data name="background_animation_0" xml:space="preserve">
-    <value>Seguir o sistema</value>
+    <value>Seguir ao sistema</value>
   </data>
   <data name="background_animation_1" xml:space="preserve">
     <value>Activado</value>
@@ -638,7 +638,7 @@
     <value>Nubeiro</value>
   </data>
   <data name="cloud_cover_about" xml:space="preserve">
-    <value>Sobre a nebulosidade</value>
+    <value>En canto á nebulosidade</value>
   </data>
   <data name="cloud_cover_about_description" xml:space="preserve">
     <value>A nebulosidade refírese á porcentaxe media do ceo que está cuberto por nubes. A nebulosidade está correlacionada coa duración da luz solar.</value>
@@ -719,7 +719,7 @@
     <value>Húmido</value>
   </data>
   <data name="common_weather_text_mist" xml:space="preserve">
-    <value>Bruna</value>
+    <value>Brétema</value>
   </data>
   <data name="common_weather_text_mostly_clear" xml:space="preserve">
     <value>Principalmente despexado</value>
@@ -827,7 +827,7 @@
     <value>Condicións</value>
   </data>
   <data name="content_provider_permission_description" xml:space="preserve">
-    <value>obter información meteorolóxica de Breezy Weather, incluídas as coordenadas das túas localizacións, como a túa localización actual se a engadiches</value>
+    <value>Obter información meteorolóxica de Breezy Weather, incluídas as coordenadas das túas localizacións, como a túa localización actual se a engadiches</value>
   </data>
   <data name="content_provider_permission_label" xml:space="preserve">
     <value>Ler datos de Breezy Weather</value>
@@ -875,7 +875,7 @@
     <value>dark</value>
   </data>
   <data name="dark_modes_0" xml:space="preserve">
-    <value>Seguir o sistema</value>
+    <value>Seguir ao sistema</value>
   </data>
   <data name="dark_modes_1" xml:space="preserve">
     <value>Claro</value>
@@ -896,7 +896,7 @@
     <value>Fontes de datos</value>
   </data>
   <data name="daytime" xml:space="preserve">
-    <value>De día</value>
+    <value>Polo día</value>
   </data>
   <data name="daytime_short" xml:space="preserve">
     <value>Día</value>
@@ -905,10 +905,10 @@
     <value>Punto de resío</value>
   </data>
   <data name="dew_point_about" xml:space="preserve">
-    <value>Sobre o punto de resío</value>
+    <value>En canto ao punto de resío</value>
   </data>
   <data name="dew_point_about_description" xml:space="preserve">
-    <value>O punto de resío é a temperatura á que terías que arrefriar o aire para que a humidade relativa chegue ao {0}.</value>
+    <value>O punto de resío é a temperatura á que terías que arrefriar o ar para que a humidade relativa chegue ao {0}.</value>
   </data>
   <data name="dew_point_from_to_number" xml:space="preserve">
     <value>{0} a {1}</value>
@@ -917,7 +917,7 @@
     <value>Punto de resío</value>
   </data>
   <data name="dialog_app_update_check_content" xml:space="preserve">
-    <value>Toca aquí para activar as notificacións sobre actualizacións da app.</value>
+    <value>Preme aquí para activar as notificacións sobre actualizacións da app.</value>
   </data>
   <data name="dialog_app_update_check_title" xml:space="preserve">
     <value>Mantente ao día</value>
@@ -935,13 +935,13 @@
     <value>Acceder á información de localización</value>
   </data>
   <data name="dialog_permissions_notification_content" xml:space="preserve">
-    <value>Toca aquí para activar as notificacións de alertas meteorolóxicas ou decide máis tarde nos Axustes.</value>
+    <value>Preme aquí para activar as notificacións de alertas meteorolóxicas ou decide máis tarde nos Axustes.</value>
   </data>
   <data name="dialog_permissions_notification_title" xml:space="preserve">
     <value>Mantente informado</value>
   </data>
   <data name="dialog_refresh_error_details_content" xml:space="preserve">
-    <value>Toca nas mensaxes de erro co símbolo de interrogación para obter máis axuda.</value>
+    <value>Preme nas mensaxes de erro co símbolo de interrogación para obter máis axuda.</value>
   </data>
   <data name="dialog_refresh_error_details_title" xml:space="preserve">
     <value>Erros de actualización</value>
@@ -962,7 +962,7 @@
     <value>Sol e lúa</value>
   </data>
   <data name="ephemeris_about" xml:space="preserve">
-    <value>Sobre as horas de saída e posta</value>
+    <value>En canto ás horas de saída e posta</value>
   </data>
   <data name="ephemeris_about_dawn" xml:space="preserve">
     <value>O amencer é cando aparece a primeira luz do día antes de que saia o sol.</value>
@@ -1076,7 +1076,7 @@
     <value>Principalmente despexado</value>
   </data>
   <data name="hko_weather_text_mist" xml:space="preserve">
-    <value>Bruna</value>
+    <value>Brétema</value>
   </data>
   <data name="hko_weather_text_overcast" xml:space="preserve">
     <value>Nubrado</value>
@@ -1103,10 +1103,10 @@
     <value>Humidade</value>
   </data>
   <data name="humidity_about" xml:space="preserve">
-    <value>Sobre a humidade relativa</value>
+    <value>En canto á humidade relativa</value>
   </data>
   <data name="humidity_about_description" xml:space="preserve">
-    <value>A humidade relativa, máis coñecida simplemente como humidade, é a porcentaxe de vapor de auga presente no aire en comparación coa cantidade máxima co aire pode reter a unha temperatura determinada.</value>
+    <value>A humidade relativa, máis coñecida como humidade, é a porcentaxe de vapor de auga presente no ar en comparación coa cantidade máxima do que o ar pode reter a unha temperatura determinada.</value>
   </data>
   <data name="humidity_dew_point" xml:space="preserve">
     <value>Humidade / Punto de orballo</value>
@@ -1301,7 +1301,7 @@
     <value>A fonte meteorolóxica non puido atopar unha localización coincidente</value>
   </data>
   <data name="location_message_search_failed" xml:space="preserve">
-    <value>Fallou a busca de localización</value>
+    <value>Errou a busca de localización</value>
   </data>
   <data name="location_message_updated" xml:space="preserve">
     <value>Localización actualizada</value>
@@ -1322,7 +1322,7 @@
     <value>Asegúrate de que a busca está ben escrita e non é demasiado específica. Tamén podes probar outra fonte de busca de localización, que pode ofrecer resultados diferentes.</value>
   </data>
   <data name="location_search_placeholder" xml:space="preserve">
-    <value>Buscar unha localización…</value>
+    <value>Procurar unha localización…</value>
   </data>
   <data name="location_search_source" xml:space="preserve">
     <value>Fonte de busca de localización</value>
@@ -1337,7 +1337,7 @@
     <value>Ubicacións</value>
   </data>
   <data name="message_incompatible_times_content" xml:space="preserve">
-    <value>Cambia a fonte de previsión ou de calidade do aire para cos tempos coincidan.</value>
+    <value>Cambia a fonte de previsión ou de calidade do ar para que coincidan os tempos.</value>
   </data>
   <data name="message_incompatible_times_title" xml:space="preserve">
     <value>Tempos de previsión incompatibles</value>
@@ -1355,22 +1355,22 @@
     <value>Recibíronse datos desactualizados do servidor</value>
   </data>
   <data name="message_parsing_error_content" xml:space="preserve">
-    <value>Asegúrate de actualizar a aplicación á última versión. O servidor pode non estar dispoñible temporalmente; nese caso, téntao de novo máis tarde. Se o problema persiste, extrae un rexistro de fallos desde a configuración de depuración e informa do problema en GitHub.</value>
+    <value>Asegúrate de actualizar a aplicación á última versión. O servidor pode non estar dispoñible temporalmente; nese caso, téntao de novo máis tarde. Se o problema persiste, extrae un rexistro de erros dende a configuración de depuración e informa do problema en GitHub.</value>
   </data>
   <data name="message_parsing_error_title" xml:space="preserve">
-    <value>Error ao analizar os datos meteorolóxicos</value>
+    <value>Erro ao analizar os datos meteorolóxicos</value>
   </data>
   <data name="message_please_wait_refresh" xml:space="preserve">
     <value>Agarda a que remate a actualización</value>
   </data>
   <data name="message_server_insecure_title" xml:space="preserve">
-    <value>Fallou a conexión segura</value>
+    <value>Errou a conexión segura</value>
   </data>
   <data name="message_server_timeout" xml:space="preserve">
     <value>Solicitude expirada</value>
   </data>
   <data name="message_server_unavailable_content" xml:space="preserve">
-    <value>Normalmente trátase dun error temporal. Se o error persiste, notifique unha incidencia no GitHub.</value>
+    <value>Normalmente trátase dun erro temporal. Se o erro persiste, notifique unha incidencia no GitHub.</value>
   </data>
   <data name="message_server_unavailable_title" xml:space="preserve">
     <value>Servidor non dispoñible</value>
@@ -1514,7 +1514,7 @@
     <value>Nevarada</value>
   </data>
   <data name="nighttime" xml:space="preserve">
-    <value>Noite</value>
+    <value>Pola noite</value>
   </data>
   <data name="nighttime_details" xml:space="preserve">
     <value>Comeza pola tarde-noite e dura ata o amencer do día seguinte</value>
@@ -1535,7 +1535,7 @@
     <value>Servizos en segundo plano</value>
   </data>
   <data name="notification_channel_crash_logs" xml:space="preserve">
-    <value>Rexistros de fallos</value>
+    <value>Rexistros de erros</value>
   </data>
   <data name="notification_channel_forecast" xml:space="preserve">
     <value>Predición</value>
@@ -1616,10 +1616,10 @@
     <value>Claro</value>
   </data>
   <data name="notification_update_error_one" xml:space="preserve">
-    <value>{0} actualización fallou</value>
+    <value>{0} actualización errou</value>
   </data>
   <data name="notification_update_error_other" xml:space="preserve">
-    <value>{0} actualizacións fallaron</value>
+    <value>{0} actualizacións erraron</value>
   </data>
   <data name="notification_updating_weather_data" xml:space="preserve">
     <value>Actualizando datos meteorolóxicos ({0}/{1})</value>
@@ -1634,154 +1634,157 @@
     <value>ECMWF IFS HRES 9 km</value>
   </data>
   <data name="open_meteo_weather_models_10" xml:space="preserve">
-    <value>NCEP NAM U.S. Conus</value>
-  </data>
-  <data name="open_meteo_weather_models_11" xml:space="preserve">
     <value>NCEP AIGFS 0.25°</value>
   </data>
-  <data name="open_meteo_weather_models_12" xml:space="preserve">
+  <data name="open_meteo_weather_models_11" xml:space="preserve">
     <value>NCEP HGEFS 0.25° Ensemble Mean</value>
   </data>
-  <data name="open_meteo_weather_models_13" xml:space="preserve">
+  <data name="open_meteo_weather_models_12" xml:space="preserve">
     <value>JMA Seamless</value>
   </data>
-  <data name="open_meteo_weather_models_14" xml:space="preserve">
+  <data name="open_meteo_weather_models_13" xml:space="preserve">
     <value>JMA MSM</value>
   </data>
-  <data name="open_meteo_weather_models_15" xml:space="preserve">
+  <data name="open_meteo_weather_models_14" xml:space="preserve">
     <value>JMA GSM</value>
   </data>
+  <data name="open_meteo_weather_models_15" xml:space="preserve">
+    <value>DWD ICON Seamless</value>
+  </data>
   <data name="open_meteo_weather_models_16" xml:space="preserve">
-    <value>KMA Seamless</value>
+    <value>DWD ICON Global</value>
   </data>
   <data name="open_meteo_weather_models_17" xml:space="preserve">
-    <value>KMA LDPS</value>
+    <value>DWD ICON Global Native</value>
   </data>
   <data name="open_meteo_weather_models_18" xml:space="preserve">
-    <value>KMA GDPS</value>
+    <value>DWD AICON Global Native</value>
   </data>
   <data name="open_meteo_weather_models_19" xml:space="preserve">
-    <value>DWD ICON Seamless</value>
+    <value>DWD ICON EU</value>
   </data>
   <data name="open_meteo_weather_models_2" xml:space="preserve">
     <value>ECMWF IFS 0.25°</value>
   </data>
   <data name="open_meteo_weather_models_20" xml:space="preserve">
-    <value>DWD ICON Global</value>
+    <value>DWD ICON EU Native</value>
   </data>
   <data name="open_meteo_weather_models_21" xml:space="preserve">
-    <value>DWD ICON EU</value>
-  </data>
-  <data name="open_meteo_weather_models_22" xml:space="preserve">
     <value>DWD ICON D2</value>
   </data>
+  <data name="open_meteo_weather_models_22" xml:space="preserve">
+    <value>DWD ICON D2 Native</value>
+  </data>
   <data name="open_meteo_weather_models_23" xml:space="preserve">
-    <value>GEM Seamless</value>
+    <value>DWD ICON D2 RUC Native</value>
   </data>
   <data name="open_meteo_weather_models_24" xml:space="preserve">
-    <value>GEM Global</value>
+    <value>GEM Seamless</value>
   </data>
   <data name="open_meteo_weather_models_25" xml:space="preserve">
-    <value>GEM Regional</value>
+    <value>GEM Global</value>
   </data>
   <data name="open_meteo_weather_models_26" xml:space="preserve">
-    <value>GEM HRDPS Continental</value>
+    <value>GEM Regional</value>
   </data>
   <data name="open_meteo_weather_models_27" xml:space="preserve">
-    <value>GEM HRDPS West</value>
+    <value>GEM HRDPS Continental</value>
   </data>
   <data name="open_meteo_weather_models_28" xml:space="preserve">
-    <value>Météo-France Seamless</value>
+    <value>GEM HRDPS West</value>
   </data>
   <data name="open_meteo_weather_models_29" xml:space="preserve">
-    <value>Météo-France ARPEGE World</value>
+    <value>Météo-France Seamless</value>
   </data>
   <data name="open_meteo_weather_models_3" xml:space="preserve">
     <value>ECMWF AIFS 0.25° Single</value>
   </data>
   <data name="open_meteo_weather_models_30" xml:space="preserve">
-    <value>Météo-France ARPEGE Europe</value>
+    <value>Météo-France ARPEGE World</value>
   </data>
   <data name="open_meteo_weather_models_31" xml:space="preserve">
-    <value>Météo-France AROME France</value>
+    <value>Météo-France ARPEGE Europe</value>
   </data>
   <data name="open_meteo_weather_models_32" xml:space="preserve">
-    <value>Météo-France AROME France HD</value>
+    <value>Météo-France AROME France</value>
   </data>
   <data name="open_meteo_weather_models_33" xml:space="preserve">
-    <value>ItaliaMeteo ARPAE ICON 2I</value>
+    <value>Météo-France AROME France HD</value>
   </data>
   <data name="open_meteo_weather_models_34" xml:space="preserve">
-    <value>MET Norway Nordic (with ECMWF) Seamless</value>
+    <value>ItaliaMeteo ARPAE ICON 2I</value>
   </data>
   <data name="open_meteo_weather_models_35" xml:space="preserve">
-    <value>MET Norway Nordic</value>
+    <value>MET Norway Nordic (with ECMWF) Seamless</value>
   </data>
   <data name="open_meteo_weather_models_36" xml:space="preserve">
-    <value>KNMI (with ECMWF) Seamless</value>
+    <value>MET Norway Nordic</value>
   </data>
   <data name="open_meteo_weather_models_37" xml:space="preserve">
-    <value>KNMI HARMONIE-AROME Europe</value>
+    <value>KNMI (with ECMWF) Seamless</value>
   </data>
   <data name="open_meteo_weather_models_38" xml:space="preserve">
-    <value>KNMI HARMONIE-AROME Netherlands</value>
+    <value>KNMI HARMONIE-AROME Europe</value>
   </data>
   <data name="open_meteo_weather_models_39" xml:space="preserve">
-    <value>DMI (with ECMWF) Seamless</value>
+    <value>KNMI HARMONIE-AROME Netherlands</value>
   </data>
   <data name="open_meteo_weather_models_4" xml:space="preserve">
     <value>CMA GRAPES Global</value>
   </data>
   <data name="open_meteo_weather_models_40" xml:space="preserve">
-    <value>DMI HARMONIE-AROME Europe</value>
+    <value>DMI (with ECMWF) Seamless</value>
   </data>
   <data name="open_meteo_weather_models_41" xml:space="preserve">
-    <value>UK Met Office Seamless</value>
+    <value>DMI HARMONIE-AROME Europe</value>
   </data>
   <data name="open_meteo_weather_models_42" xml:space="preserve">
-    <value>UK Met Office Global 10 km</value>
+    <value>UK Met Office Seamless</value>
   </data>
   <data name="open_meteo_weather_models_43" xml:space="preserve">
-    <value>UK Met Office UK 2 km</value>
+    <value>UK Met Office Global 10 km</value>
   </data>
   <data name="open_meteo_weather_models_44" xml:space="preserve">
-    <value>MeteoSwiss ICON Seamless</value>
+    <value>UK Met Office UK 2 km</value>
   </data>
   <data name="open_meteo_weather_models_45" xml:space="preserve">
-    <value>MeteoSwiss ICON CH1</value>
+    <value>MeteoSwiss ICON Seamless</value>
   </data>
   <data name="open_meteo_weather_models_46" xml:space="preserve">
-    <value>MeteoSwiss ICON CH2</value>
+    <value>MeteoSwiss ICON CH1</value>
   </data>
   <data name="open_meteo_weather_models_47" xml:space="preserve">
-    <value>GeoSphere (with ECMWF) Seamless</value>
+    <value>MeteoSwiss ICON CH2</value>
   </data>
   <data name="open_meteo_weather_models_48" xml:space="preserve">
-    <value>GeoSphere AROME Austria</value>
+    <value>GeoSphere (with ECMWF) Seamless</value>
   </data>
   <data name="open_meteo_weather_models_49" xml:space="preserve">
-    <value>CHMI Aladin Seamless</value>
+    <value>GeoSphere C-LAEF Austria</value>
   </data>
   <data name="open_meteo_weather_models_5" xml:space="preserve">
-    <value>BOM ACCESS Global</value>
+    <value>NCEP GFS Seamless</value>
   </data>
   <data name="open_meteo_weather_models_50" xml:space="preserve">
-    <value>CHMI Aladin Central Europe 2 km</value>
+    <value>CHMI Aladin Seamless</value>
   </data>
   <data name="open_meteo_weather_models_51" xml:space="preserve">
+    <value>CHMI Aladin Central Europe 2 km</value>
+  </data>
+  <data name="open_meteo_weather_models_52" xml:space="preserve">
     <value>CHMI Aladin CZ 1 km</value>
   </data>
   <data name="open_meteo_weather_models_6" xml:space="preserve">
-    <value>NCEP GFS Seamless</value>
-  </data>
-  <data name="open_meteo_weather_models_7" xml:space="preserve">
     <value>NCEP GFS Global 0.11° / 0.25°</value>
   </data>
+  <data name="open_meteo_weather_models_7" xml:space="preserve">
+    <value>NCEP RRFS North America</value>
+  </data>
   <data name="open_meteo_weather_models_8" xml:space="preserve">
-    <value>NCEP HRRR U.S. Conus</value>
+    <value>NCEP RRFS U.S. CONUS</value>
   </data>
   <data name="open_meteo_weather_models_9" xml:space="preserve">
-    <value>NCEP NBM U.S. Conus</value>
+    <value>NCEP NBM U.S. CONUS</value>
   </data>
   <data name="open_meteo_weather_models_values_0" xml:space="preserve">
     <value>best_match</value>
@@ -1790,151 +1793,154 @@
     <value>ecmwf_ifs</value>
   </data>
   <data name="open_meteo_weather_models_values_10" xml:space="preserve">
-    <value>ncep_nam_conus</value>
-  </data>
-  <data name="open_meteo_weather_models_values_11" xml:space="preserve">
     <value>ncep_aigfs025</value>
   </data>
-  <data name="open_meteo_weather_models_values_12" xml:space="preserve">
+  <data name="open_meteo_weather_models_values_11" xml:space="preserve">
     <value>ncep_hgefs025_ensemble_mean</value>
   </data>
-  <data name="open_meteo_weather_models_values_13" xml:space="preserve">
+  <data name="open_meteo_weather_models_values_12" xml:space="preserve">
     <value>jma_seamless</value>
   </data>
-  <data name="open_meteo_weather_models_values_14" xml:space="preserve">
+  <data name="open_meteo_weather_models_values_13" xml:space="preserve">
     <value>jma_msm</value>
   </data>
-  <data name="open_meteo_weather_models_values_15" xml:space="preserve">
+  <data name="open_meteo_weather_models_values_14" xml:space="preserve">
     <value>jma_gsm</value>
   </data>
+  <data name="open_meteo_weather_models_values_15" xml:space="preserve">
+    <value>dwd_icon_seamless</value>
+  </data>
   <data name="open_meteo_weather_models_values_16" xml:space="preserve">
-    <value>kma_seamless</value>
+    <value>dwd_icon_global</value>
   </data>
   <data name="open_meteo_weather_models_values_17" xml:space="preserve">
-    <value>kma_ldps</value>
+    <value>dwd_icon_global_native</value>
   </data>
   <data name="open_meteo_weather_models_values_18" xml:space="preserve">
-    <value>kma_gdps</value>
+    <value>dwd_aicon_global_native</value>
   </data>
   <data name="open_meteo_weather_models_values_19" xml:space="preserve">
-    <value>dwd_icon_seamless</value>
+    <value>dwd_icon_eu</value>
   </data>
   <data name="open_meteo_weather_models_values_2" xml:space="preserve">
     <value>ecmwf_ifs025</value>
   </data>
   <data name="open_meteo_weather_models_values_20" xml:space="preserve">
-    <value>dwd_icon_global</value>
+    <value>dwd_icon_eu_native</value>
   </data>
   <data name="open_meteo_weather_models_values_21" xml:space="preserve">
-    <value>dwd_icon_eu</value>
-  </data>
-  <data name="open_meteo_weather_models_values_22" xml:space="preserve">
     <value>dwd_icon_d2</value>
   </data>
+  <data name="open_meteo_weather_models_values_22" xml:space="preserve">
+    <value>dwd_icon_d2_native</value>
+  </data>
   <data name="open_meteo_weather_models_values_23" xml:space="preserve">
-    <value>cmc_gem_seamless</value>
+    <value>dwd_icon_d2_ruc_native</value>
   </data>
   <data name="open_meteo_weather_models_values_24" xml:space="preserve">
-    <value>cmc_gem_gdps</value>
+    <value>cmc_gem_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_25" xml:space="preserve">
-    <value>cmc_gem_rdps</value>
+    <value>cmc_gem_gdps</value>
   </data>
   <data name="open_meteo_weather_models_values_26" xml:space="preserve">
-    <value>cmc_gem_hrdps</value>
+    <value>cmc_gem_rdps</value>
   </data>
   <data name="open_meteo_weather_models_values_27" xml:space="preserve">
-    <value>cmc_gem_hrdps_west</value>
+    <value>cmc_gem_hrdps</value>
   </data>
   <data name="open_meteo_weather_models_values_28" xml:space="preserve">
-    <value>meteofrance_seamless</value>
+    <value>cmc_gem_hrdps_west</value>
   </data>
   <data name="open_meteo_weather_models_values_29" xml:space="preserve">
-    <value>meteofrance_arpege_world</value>
+    <value>meteofrance_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_3" xml:space="preserve">
     <value>ecmwf_aifs025_single</value>
   </data>
   <data name="open_meteo_weather_models_values_30" xml:space="preserve">
-    <value>meteofrance_arpege_europe</value>
+    <value>meteofrance_arpege_world</value>
   </data>
   <data name="open_meteo_weather_models_values_31" xml:space="preserve">
-    <value>meteofrance_arome_france</value>
+    <value>meteofrance_arpege_europe</value>
   </data>
   <data name="open_meteo_weather_models_values_32" xml:space="preserve">
-    <value>meteofrance_arome_france_hd</value>
+    <value>meteofrance_arome_france</value>
   </data>
   <data name="open_meteo_weather_models_values_33" xml:space="preserve">
-    <value>italia_meteo_arpae_icon_2i</value>
+    <value>meteofrance_arome_france_hd</value>
   </data>
   <data name="open_meteo_weather_models_values_34" xml:space="preserve">
-    <value>metno_seamless</value>
+    <value>italia_meteo_arpae_icon_2i</value>
   </data>
   <data name="open_meteo_weather_models_values_35" xml:space="preserve">
-    <value>metno_nordic</value>
+    <value>metno_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_36" xml:space="preserve">
-    <value>knmi_seamless</value>
+    <value>metno_nordic</value>
   </data>
   <data name="open_meteo_weather_models_values_37" xml:space="preserve">
-    <value>knmi_harmonie_arome_europe</value>
+    <value>knmi_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_38" xml:space="preserve">
-    <value>knmi_harmonie_arome_netherlands</value>
+    <value>knmi_harmonie_arome_europe</value>
   </data>
   <data name="open_meteo_weather_models_values_39" xml:space="preserve">
-    <value>dmi_seamless</value>
+    <value>knmi_harmonie_arome_netherlands</value>
   </data>
   <data name="open_meteo_weather_models_values_4" xml:space="preserve">
     <value>cma_grapes_global</value>
   </data>
   <data name="open_meteo_weather_models_values_40" xml:space="preserve">
-    <value>dmi_harmonie_arome_europe</value>
+    <value>dmi_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_41" xml:space="preserve">
-    <value>ukmo_seamless</value>
+    <value>dmi_harmonie_arome_europe</value>
   </data>
   <data name="open_meteo_weather_models_values_42" xml:space="preserve">
-    <value>ukmo_global_deterministic_10km</value>
+    <value>ukmo_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_43" xml:space="preserve">
-    <value>ukmo_uk_deterministic_2km</value>
+    <value>ukmo_global_deterministic_10km</value>
   </data>
   <data name="open_meteo_weather_models_values_44" xml:space="preserve">
-    <value>meteoswiss_icon_seamless</value>
+    <value>ukmo_uk_deterministic_2km</value>
   </data>
   <data name="open_meteo_weather_models_values_45" xml:space="preserve">
-    <value>meteoswiss_icon_ch1</value>
+    <value>meteoswiss_icon_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_46" xml:space="preserve">
-    <value>meteoswiss_icon_ch2</value>
+    <value>meteoswiss_icon_ch1</value>
   </data>
   <data name="open_meteo_weather_models_values_47" xml:space="preserve">
-    <value>geosphere_seamless</value>
+    <value>meteoswiss_icon_ch2</value>
   </data>
   <data name="open_meteo_weather_models_values_48" xml:space="preserve">
-    <value>geosphere_arome_austria</value>
+    <value>geosphere_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_49" xml:space="preserve">
-    <value>chmi_aladin_seamless</value>
+    <value>geosphere_claef_austria</value>
   </data>
   <data name="open_meteo_weather_models_values_5" xml:space="preserve">
-    <value>bom_access_global</value>
+    <value>ncep_gfs_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_50" xml:space="preserve">
-    <value>chmi_aladin_central_europe_2km</value>
+    <value>chmi_aladin_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_51" xml:space="preserve">
+    <value>chmi_aladin_central_europe_2km</value>
+  </data>
+  <data name="open_meteo_weather_models_values_52" xml:space="preserve">
     <value>chmi_aladin_cz_1km</value>
   </data>
   <data name="open_meteo_weather_models_values_6" xml:space="preserve">
-    <value>ncep_gfs_seamless</value>
-  </data>
-  <data name="open_meteo_weather_models_values_7" xml:space="preserve">
     <value>ncep_gfs_global</value>
   </data>
+  <data name="open_meteo_weather_models_values_7" xml:space="preserve">
+    <value>ncep_rrfs_north_america</value>
+  </data>
   <data name="open_meteo_weather_models_values_8" xml:space="preserve">
-    <value>ncep_hrrr_conus</value>
+    <value>ncep_rrfs_conus</value>
   </data>
   <data name="open_meteo_weather_models_values_9" xml:space="preserve">
     <value>ncep_nbm_conus</value>
@@ -1943,7 +1949,7 @@
     <value>Ceo despexado</value>
   </data>
   <data name="openmeteo_weather_text_depositing_rime_fog" xml:space="preserve">
-    <value>néboa con formación de xeada</value>
+    <value>Néboa con formación de xeada</value>
   </data>
   <data name="openmeteo_weather_text_drizzle_dense_intensity" xml:space="preserve">
     <value>Orballo forte</value>
@@ -2213,7 +2219,7 @@
     <value>Neve nocturna</value>
   </data>
   <data name="precipitation_thunderstorm" xml:space="preserve">
-    <value>Treboada</value>
+    <value>Tronada</value>
   </data>
   <data name="precipitation_total_day" xml:space="preserve">
     <value>Precipitacións de día</value>
@@ -2225,10 +2231,10 @@
     <value>Presión</value>
   </data>
   <data name="pressure_about" xml:space="preserve">
-    <value>Sobre a presión</value>
+    <value>En canto á presión</value>
   </data>
   <data name="pressure_about_description1" xml:space="preserve">
-    <value>A presión atmosférica é a forza que exerce o aire cara abaixo. Esta aplicación usa a presión ao nivel do mar para facilitar a comparación entre lugares con distintas altitudes.</value>
+    <value>A presión atmosférica é a forza que exerce o ar cara abaixo. Esta aplicación usa a presión ao nivel do mar para facilitar a comparación entre lugares con distintas altitudes.</value>
   </data>
   <data name="pressure_about_description2" xml:space="preserve">
     <value>Os trocos significativos e rápidos na presión utilízanse para predicir cambios no tempo. Por exemplo, unha caída da presión pode significar que se aveciña choiva ou neve, e un aumento da presión pode significar co tempo vai mellorar. A presión atmosférica anormal pode causar dores de cabeza, dores nas articulacións, fatiga e outros efectos.</value>
@@ -2278,6 +2284,15 @@
   <data name="settings_appearance_dark_mode_title" xml:space="preserve">
     <value>Modo escuro</value>
   </data>
+  <data name="settings_appearance_date_format" xml:space="preserve">
+    <value>Formato da data</value>
+  </data>
+  <data name="settings_appearance_date_format_description" xml:space="preserve">
+    <value>Sempre segue a túa preferencia rexional</value>
+  </data>
+  <data name="settings_appearance_date_format_tip" xml:space="preserve">
+    <value>Cambia o teu idioma para cambiar o formato da data</value>
+  </data>
   <data name="settings_appearance_icon_pack_title" xml:space="preserve">
     <value>Paquete de iconas</value>
   </data>
@@ -2324,7 +2339,7 @@
     <value>Ao desactivar as actualizacións en segundo plano, deixarás de recibir notificacións de alertas ou precipitacións. Os widgets non se actualizarán ata que abras a aplicación.</value>
   </data>
   <data name="settings_background_updates_refresh_never_warning2" xml:space="preserve">
-    <value>O proceso de actualización en segundo plano é lixeiro: só actualiza a túa primeira localización segundo a frecuencia que elixas, e as localizacións secundarias só se actualizan unha vez ao día se as necesitas. É eficiente en consumo de batería e non debería superar os {0} MB de consumo de datos ao mes.</value>
+    <value>O proceso de actualización en segundo plano é lixeiro: só actualiza a túa primeira localización segundo a frecuencia que elixas, e as localizacións secundarias só se actualizan unha vez ao día se as precisas. É eficiente en consumo de batería e non debería superar os {0} MB de consumo de datos ao mes.</value>
   </data>
   <data name="settings_background_updates_refresh_never_warning3" xml:space="preserve">
     <value>Considera usar unha frecuencia de actualización menos frecuente no canto de desactivar as actualizacións en segundo plano; se non, preme “Continuar” se aínda queres seguir adiante.</value>
@@ -2351,7 +2366,7 @@
     <value>Información do proceso</value>
   </data>
   <data name="settings_changes_apply_after_restart" xml:space="preserve">
-    <value>Os trocos terán efecto despois de reiniciar</value>
+    <value>Os trocos terán efecto após reiniciar</value>
   </data>
   <data name="settings_color_app" xml:space="preserve">
     <value>Seguir a aplicación</value>
@@ -2378,7 +2393,7 @@
     <value>Depuración</value>
   </data>
   <data name="settings_debug_dump_crash_logs_saved" xml:space="preserve">
-    <value>Rexistros de fallos gardados</value>
+    <value>Rexistros de erros gardados</value>
   </data>
   <data name="settings_debug_dump_crash_logs_summary" xml:space="preserve">
     <value>Garda rexistros de erros nun ficheiro para compartilos cos desenvolvedores</value>
@@ -2387,13 +2402,13 @@
     <value>Preme para abrir</value>
   </data>
   <data name="settings_debug_dump_crash_logs_title" xml:space="preserve">
-    <value>Compartir rexistros de fallos</value>
+    <value>Compartir rexistros de erros</value>
   </data>
   <data name="settings_debug_notification_permission" xml:space="preserve">
-    <value>Necesario para notificar sobre rexistros de fallos e actualizacións meteorolóxicas fallidas. {0}</value>
+    <value>Necesario para notificar sobre rexistros de erros e actualizacións meteorolóxicas fallidas. {0}</value>
   </data>
   <data name="settings_debug_summary" xml:space="preserve">
-    <value>Rexistros de fallos</value>
+    <value>Rexistros de erros</value>
   </data>
   <data name="settings_disabled" xml:space="preserve">
     <value>Desactivado</value>
@@ -2402,7 +2417,7 @@
     <value>Activado</value>
   </data>
   <data name="settings_follow_system" xml:space="preserve">
-    <value>Seguir o sistema</value>
+    <value>Seguir ao sistema</value>
   </data>
   <data name="settings_global" xml:space="preserve">
     <value>Axustes globais</value>
@@ -2519,13 +2534,13 @@
     <value>Animacións</value>
   </data>
   <data name="settings_main_section_displayed_data" xml:space="preserve">
-    <value>Datos mostrados</value>
+    <value>Datos amosados</value>
   </data>
   <data name="settings_main_section_options" xml:space="preserve">
     <value>Opcións</value>
   </data>
   <data name="settings_main_summary" xml:space="preserve">
-    <value>Orde dos bloques, elementos mostrados, animacións</value>
+    <value>Orde dos bloques, elementos amosados, animacións</value>
   </data>
   <data name="settings_main_threshold_lines_on_charts" xml:space="preserve">
     <value>Liñas de límite nos gráficos</value>
@@ -2546,7 +2561,7 @@
     <value>Configurar este widget</value>
   </data>
   <data name="settings_modules_live_wallpaper_error" xml:space="preserve">
-    <value>Non foi posible iniciar o selector de fondo de pantalla. Aínda podes activar o fondo de pantalla {0} escollendo “Fondo de pantalla animado” no selector de fondo de pantalla da túa pantalla de inicio.</value>
+    <value>Non foi posible iniciar o selector de fondo de pantalla. Aínda podes activar o fondo da pantalla {0} escollendo “Fondo da pantalla animado” no selector de fondo da pantalla da túa pantalla de inicio.</value>
   </data>
   <data name="settings_modules_live_wallpaper_summary" xml:space="preserve">
     <value>Establecer unha animación meteorolóxica como fondo de pantalla</value>
@@ -2561,7 +2576,7 @@
     <value>Usar a sensación térmica</value>
   </data>
   <data name="settings_modules_notification_permission_summary" xml:space="preserve">
-    <value>Necesario para mostrar o widget de notificación. {0}</value>
+    <value>Necesario para amosar o widget de notificación. {0}</value>
   </data>
   <data name="settings_modules_notification_persistent_switch" xml:space="preserve">
     <value>Persistente</value>
@@ -2588,7 +2603,7 @@
     <value>Widgets, widget de notificación, fondo de pantalla, compartición de datos con outras aplicacións</value>
   </data>
   <data name="settings_modules_week_icon_mode_title" xml:space="preserve">
-    <value>Icona que se mostra nas vistas semanais</value>
+    <value>Icona que se amosa nas vistas semanais</value>
   </data>
   <data name="settings_none" xml:space="preserve">
     <value>Ningún</value>
@@ -2729,7 +2744,7 @@
     <value>Servidor</value>
   </data>
   <data name="settings_weather_source_current_position_disclaimer" xml:space="preserve">
-    <value>É posible que haxa máis fontes meteorolóxicas dispoñibles para a túa localización despois da primeira actualización.</value>
+    <value>É posible que haxa máis fontes meteorolóxicas dispoñibles para a túa localización após a primeira actualización.</value>
   </data>
   <data name="settings_weather_source_cwa_api_key" xml:space="preserve">
     <value>Clave da API</value>
@@ -2813,7 +2828,7 @@
     <value>{0} (non configurado)</value>
   </data>
   <data name="settings_weather_source_open_meteo_instance_air_quality" xml:space="preserve">
-    <value>Servidor da calidade do aire</value>
+    <value>Servidor da calidade do ar</value>
   </data>
   <data name="settings_weather_source_open_meteo_instance_forecast" xml:space="preserve">
     <value>Servidor de prognóstico do tempo</value>
@@ -2885,13 +2900,13 @@
     <value>Horas de sol</value>
   </data>
   <data name="tag_aqi" xml:space="preserve">
-    <value>Calidade do aire</value>
+    <value>Calidade do ar</value>
   </data>
   <data name="tag_cloud_cover" xml:space="preserve">
     <value>Nubeiro</value>
   </data>
   <data name="tag_feels_like" xml:space="preserve">
-    <value>Síntese coma</value>
+    <value>Sensación térmica</value>
   </data>
   <data name="tag_humidity_dew_point" xml:space="preserve">
     <value>Humidade / Punto de orballo</value>
@@ -2942,13 +2957,13 @@
     <value>Diferenza entre a temperatura exterior e unha temperatura de referencia cómoda utilizada para estimar as necesidades de enerxía de calefacción</value>
   </data>
   <data name="temperature_feels_like" xml:space="preserve">
-    <value>Síntese coma</value>
+    <value>Sensación térmica</value>
   </data>
   <data name="temperature_feels_like_details" xml:space="preserve">
     <value>Sensación da temperatura como resultado da humidade, vento e/ou o sol.</value>
   </data>
   <data name="temperature_feels_like_with_unit" xml:space="preserve">
-    <value>Síntese coma {0}</value>
+    <value>Sensación térmica {0}</value>
   </data>
   <data name="temperature_normal_short" xml:space="preserve">
     <value>Normal</value>
@@ -2996,7 +3011,7 @@
     <value>Moi alto</value>
   </data>
   <data name="uv_index_about" xml:space="preserve">
-    <value>Respecto ao índice UV</value>
+    <value>En canto ao índice UV</value>
   </data>
   <data name="uv_index_about_description" xml:space="preserve">
     <value>O índice UltraVioleta/UV mide a forza da radiación ultravioleta do sol. Canto máis forte é, causa queimaduras solares máis fortes e rápidas, así como cancro de pel e dano visual.</value>
@@ -3023,7 +3038,7 @@
     <value>Visibilidade</value>
   </data>
   <data name="visibility_about" xml:space="preserve">
-    <value>Sobre a visibilidade</value>
+    <value>En canto á visibilidade</value>
   </data>
   <data name="visibility_about_description" xml:space="preserve">
     <value>A visibilidade indícalle a que distancia pode ver claramente obxectos como edificios e outeiros. A visibilidade pode verse afectada pola precipitación, a néboa, o po, o fume ou a bruma.</value>
@@ -3113,7 +3128,7 @@
     <value>Vento</value>
   </data>
   <data name="weather_message_data_refresh_failed" xml:space="preserve">
-    <value>Fallo ao actualizar os datos</value>
+    <value>Erro ao actualizar os datos</value>
   </data>
   <data name="weather_message_invalid_location" xml:space="preserve">
     <value>Ubicación non válida, bórraa e volve engadila</value>
@@ -3292,7 +3307,7 @@ Por exemplo, «O tempo actual é: $cw$.» amosarase como «O tempo actual é: Ce
     <value>Sensación térmica actual (º)</value>
   </data>
   <data name="widget_custom_subtitle_keyword_caqi_description" xml:space="preserve">
-    <value>Índice actual da calidade do aire</value>
+    <value>Índice actual da calidade do ar</value>
   </data>
   <data name="widget_custom_subtitle_keyword_cdp_description" xml:space="preserve">
     <value>Punto de orballo actual</value>
@@ -3355,7 +3370,7 @@ Por exemplo, «O tempo actual é: $cw$.» amosarase como «O tempo actual é: Ce
     <value>Semanal (curto)</value>
   </data>
   <data name="widget_custom_subtitle_keyword_xaqi_description" xml:space="preserve">
-    <value>Índice de calidade do aire de hoxe, mañá, …, dentro de 4 días</value>
+    <value>Índice de calidade do ar de hoxe, mañá, …, dentro de 4 días</value>
   </data>
   <data name="widget_custom_subtitle_keyword_xdp_description" xml:space="preserve">
     <value>Precipitación de hoxe, mañá e vindeiros 4 días (%)</value>
@@ -3451,7 +3466,7 @@ Por exemplo, «O tempo actual é: $cw$.» amosarase como «O tempo actual é: Ce
     <value>PERIGOSO</value>
   </data>
   <data name="widget_live_wallpaper_animations_enable_warning1" xml:space="preserve">
-    <value>Sábese cas animacións do fondo de pantalla provocan, entre outras cousas: alto consumo de batería; sobrequecemento da batería; alto consumo de memoria; peor capacidade de resposta do sistema; fallo do sistema Android.</value>
+    <value>Sábese que as animacións do fondo de pantalla provocan, entre outras cousas: alto consumo de batería; sobrequecemento da batería; alto consumo de memoria; peor capacidade de resposta do sistema; erro do sistema Android.</value>
   </data>
   <data name="widget_live_wallpaper_animations_enable_warning2" xml:space="preserve">
     <value>Se decides activalas, asumes toda a responsabilidade por calquera problema que poida xurdir, e non se proporcionará ningún tipo de asistencia.</value>
@@ -3559,7 +3574,7 @@ Por exemplo, «O tempo actual é: $cw$.» amosarase como «O tempo actual é: Ce
     <value>Tempo de actualización</value>
   </data>
   <data name="widget_subtitle_data_1" xml:space="preserve">
-    <value>Calidade do aire</value>
+    <value>Calidade do ar</value>
   </data>
   <data name="widget_subtitle_data_2" xml:space="preserve">
     <value>Vento</value>
@@ -3577,7 +3592,7 @@ Por exemplo, «O tempo actual é: $cw$.» amosarase como «O tempo actual é: Ce
     <value>Calendario alternativo</value>
   </data>
   <data name="widget_subtitle_data_aqi" xml:space="preserve">
-    <value>Calidade do aire</value>
+    <value>Calidade do ar</value>
   </data>
   <data name="widget_subtitle_data_custom" xml:space="preserve">
     <value>Personalizado</value>
@@ -3718,7 +3733,7 @@ Por exemplo, «O tempo actual é: $cw$.» amosarase como «O tempo actual é: Ce
     <value>Orixe: {0}</value>
   </data>
   <data name="wind_speed_about" xml:space="preserve">
-    <value>Sobre a velocidade do vento e os refachos</value>
+    <value>En canto á velocidade do vento e os refachos</value>
   </data>
   <data name="wind_speed_about_description" xml:space="preserve">
     <value>A velocidade do vento mídese calculando a media das velocidades do vento durante un período de tempo. As refachos son vagas súbitas de vento que normalmente duran menos de 20 segundos.</value>

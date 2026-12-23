@@ -392,13 +392,7 @@ internal static class Icu
     {
         lock (Gate)
         {
-            if (pattern is null && !DatePatterns.TryGetValue((skeleton, locale), out pattern))
-            {
-                pattern = BestPattern(skeleton, locale);
-                DatePatterns[(skeleton, locale)] = pattern;
-            }
-
-            if (pattern is not { } bestPattern)
+            if ((pattern ?? CachedBestPattern(skeleton, locale)) is not { } bestPattern)
             {
                 return null;
             }
@@ -458,6 +452,29 @@ internal static class Icu
     public static string GetLocaleId(CultureInfo culture)
     {
         return LocaleId(culture);
+    }
+
+    /// <summary>
+    /// The best date pattern for a skeleton in a language, such as "d MMMM" for "MMMMd" in French.
+    /// </summary>
+    public static string? GetBestPattern(string skeleton, CultureInfo culture)
+    {
+        lock (Gate)
+        {
+            return CachedBestPattern(skeleton, LocaleId(culture));
+        }
+    }
+
+    // Called with the lock held.
+    private static string? CachedBestPattern(string skeleton, string locale)
+    {
+        if (!DatePatterns.TryGetValue((skeleton, locale), out string? pattern))
+        {
+            pattern = BestPattern(skeleton, locale);
+            DatePatterns[(skeleton, locale)] = pattern;
+        }
+
+        return pattern;
     }
 
     // Called with the lock held.

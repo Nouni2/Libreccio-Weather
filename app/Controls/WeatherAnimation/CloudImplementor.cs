@@ -189,10 +189,9 @@ public sealed class CloudImplementor : WeatherAnimationImplementor
         ];
     }
 
-    // The remainder keeps the factor within the range, as it is never more than the range's width.
     private static float GetRandomFactor(float from, float to)
     {
-        return from + (NextFloat() % (to - from));
+        return from + (NextFloat() * (to - from));
     }
 
     private void Initialize(Cloud[] clouds, Star[]? stars = null)

@@ -76,7 +76,8 @@ public static class RelativeTimeFormatting
         DateTimeOffset localTime = TimeZoneInfo.ConvertTime(time, timeZone);
         DateTimeOffset localNow = TimeZoneInfo.ConvertTime(now, timeZone);
         string skeleton = localTime.Year == localNow.Year ? "MMMMd" : "yMMMMd";
-        return Icu.FormatDate(time, skeleton, timeZone, Strings.Culture);
+        return DateFormatting.FormatInChosenOrder(time, timeZone, skeleton)
+            ?? Icu.FormatDate(time, skeleton, timeZone, Strings.Culture);
     }
 
     // A count with its unit, such as "5 min. ago" or "in 5 min.". Negating zero gives -0.0, which ICU reads as past,

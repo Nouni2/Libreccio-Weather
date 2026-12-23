@@ -109,10 +109,9 @@ public sealed partial class NwsService(HttpClient httpClient) : IWeatherSource, 
         CurrentWrapper? currentWrapper = null;
         if (current)
         {
-            // Some stations label local observation times as UTC; the standard offset gives them the same grace period.
             if (currentResult.Properties?.Timestamp is { } timestamp
                 && timestamp.ToUnixTimeMilliseconds() < DateTimeOffset.UtcNow.ToUnixTimeMilliseconds()
-                    - OutdatedHours * 3_600_000L + (long)location.TimeZone.BaseUtcOffset.TotalMilliseconds)
+                    - OutdatedHours * 3_600_000L)
             {
                 failedFeatures[SourceFeature.Current] = new OutdatedServerDataException();
             }

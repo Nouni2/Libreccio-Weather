@@ -29,19 +29,19 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="about_app" xml:space="preserve">
-    <value>Sobre o aplicativo</value>
+    <value>Sobre a aplicação</value>
   </data>
   <data name="about_check_for_app_updates" xml:space="preserve">
     <value>Verificar por atualizações do app</value>
   </data>
   <data name="about_contact" xml:space="preserve">
-    <value>Contato</value>
+    <value>Contacto</value>
   </data>
   <data name="about_contribution_WangDaYeeeeee" xml:space="preserve">
     <value>Programador do projeto original Geometric Weather</value>
   </data>
   <data name="about_contribution_designer" xml:space="preserve">
-    <value>Designer da logo</value>
+    <value>Designer do logótipo</value>
   </data>
   <data name="about_contributors" xml:space="preserve">
     <value>Contribuidores</value>
@@ -62,13 +62,13 @@
     <value>Política de privacidade</value>
   </data>
   <data name="about_source_code" xml:space="preserve">
-    <value>Código fonte</value>
+    <value>Código-fonte</value>
   </data>
   <data name="about_translators" xml:space="preserve">
     <value>Tradutores</value>
   </data>
   <data name="about_update_check_eol" xml:space="preserve">
-    <value>Esta versão do Android não é mais compatível</value>
+    <value>Esta versão do Android já não é compatível</value>
   </data>
   <data name="accu_preference_day_values_0" xml:space="preserve">
     <value>1</value>
@@ -188,7 +188,7 @@
     <value>Concluído</value>
   </data>
   <data name="action_download" xml:space="preserve">
-    <value>Descarregar</value>
+    <value>Transferir</value>
   </data>
   <data name="action_edit" xml:space="preserve">
     <value>Editar</value>
@@ -212,7 +212,7 @@
     <value>Lista de locais</value>
   </data>
   <data name="action_more" xml:space="preserve">
-    <value>Ver mais</value>
+    <value>Mais</value>
   </data>
   <data name="action_next" xml:space="preserve">
     <value>Próximo</value>
@@ -227,7 +227,7 @@
     <value>Nenhuma app de mapas encontrada</value>
   </data>
   <data name="action_preview" xml:space="preserve">
-    <value>Visualização</value>
+    <value>Pré-visualização</value>
   </data>
   <data name="action_pull_down_to_refresh" xml:space="preserve">
     <value>Puxe para baixo para atualizar</value>
@@ -251,7 +251,7 @@
     <value>Definir</value>
   </data>
   <data name="action_settings" xml:space="preserve">
-    <value>Configurações</value>
+    <value>Definições</value>
   </data>
   <data name="action_share" xml:space="preserve">
     <value>Partilhar</value>
@@ -260,7 +260,7 @@
     <value>Nenhuma aplicação de partilhar encontrada</value>
   </data>
   <data name="action_show" xml:space="preserve">
-    <value>Exibir</value>
+    <value>Mostrar</value>
   </data>
   <data name="action_show_errors" xml:space="preserve">
     <value>Toque para ver detalhes</value>
@@ -278,7 +278,7 @@
     <value>Desfazer</value>
   </data>
   <data name="air_quality" xml:space="preserve">
-    <value>Qualidade do Ar</value>
+    <value>Qualidade do ar</value>
   </data>
   <data name="air_quality_average" xml:space="preserve">
     <value>Média</value>
@@ -644,10 +644,10 @@
     <value>A nebulosidade refere-se à percentagem do céu coberta por nuvens, em média. A nebulosidade está correlacionada com a duração da luz solar.</value>
   </data>
   <data name="cloud_cover_from_to_description" xml:space="preserve">
-    <value>{0} até {1}</value>
+    <value>{0} a {1}</value>
   </data>
   <data name="cloud_cover_from_to_number" xml:space="preserve">
-    <value>{0} até {1}</value>
+    <value>{0} a {1}</value>
   </data>
   <data name="cloud_cover_scale" xml:space="preserve">
     <value>Escala da nebulosidade</value>
@@ -656,7 +656,7 @@
     <value>Nuvem</value>
   </data>
   <data name="common_weather_text_blowing_snow" xml:space="preserve">
-    <value>Neve soprada</value>
+    <value>Neve levantada pelo vento</value>
   </data>
   <data name="common_weather_text_clear_sky" xml:space="preserve">
     <value>Céu limpo</value>
@@ -671,28 +671,28 @@
     <value>Fresco</value>
   </data>
   <data name="common_weather_text_drifting_snow" xml:space="preserve">
-    <value>Neve á deriva</value>
+    <value>Neve em deriva</value>
   </data>
   <data name="common_weather_text_drizzle" xml:space="preserve">
-    <value>Garoa</value>
+    <value>Chuviscos</value>
   </data>
   <data name="common_weather_text_drizzle_freezing" xml:space="preserve">
-    <value>Garoa congelante</value>
+    <value>Chuviscos gelados</value>
   </data>
   <data name="common_weather_text_drizzle_freezing_heavy" xml:space="preserve">
-    <value>Garoa forte congelante</value>
+    <value>Chuviscos intensos e gelados</value>
   </data>
   <data name="common_weather_text_drizzle_freezing_light" xml:space="preserve">
-    <value>Garoa leve congelante</value>
+    <value>Chuviscos leves e gelados</value>
   </data>
   <data name="common_weather_text_drizzle_heavy" xml:space="preserve">
-    <value>Garoa forte</value>
+    <value>Chuviscos intensos</value>
   </data>
   <data name="common_weather_text_drizzle_light" xml:space="preserve">
-    <value>Garoa leve</value>
+    <value>Chuviscos leves</value>
   </data>
   <data name="common_weather_text_drizzle_moderate" xml:space="preserve">
-    <value>Garoa moderada</value>
+    <value>Chuviscos moderados</value>
   </data>
   <data name="common_weather_text_dry" xml:space="preserve">
     <value>Seco</value>
@@ -704,7 +704,7 @@
     <value>Tempestade de poeira</value>
   </data>
   <data name="common_weather_text_fog" xml:space="preserve">
-    <value>Névoa</value>
+    <value>Nevoeiro</value>
   </data>
   <data name="common_weather_text_frost" xml:space="preserve">
     <value>Geada</value>
@@ -716,10 +716,10 @@
     <value>Quente</value>
   </data>
   <data name="common_weather_text_humid" xml:space="preserve">
-    <value>Úmido</value>
+    <value>Húmido</value>
   </data>
   <data name="common_weather_text_mist" xml:space="preserve">
-    <value>Neblina fina</value>
+    <value>Neblina</value>
   </data>
   <data name="common_weather_text_mostly_clear" xml:space="preserve">
     <value>Principalmente limpo</value>
@@ -749,22 +749,22 @@
     <value>Chuva forte</value>
   </data>
   <data name="common_weather_text_rain_light" xml:space="preserve">
-    <value>Chuva leve</value>
+    <value>Chuva fraca</value>
   </data>
   <data name="common_weather_text_rain_moderate" xml:space="preserve">
     <value>Chuva moderada</value>
   </data>
   <data name="common_weather_text_rain_showers" xml:space="preserve">
-    <value>Chuvas intermitentes</value>
+    <value>Aguaceiros</value>
   </data>
   <data name="common_weather_text_rain_showers_heavy" xml:space="preserve">
-    <value>Chuvas fortes e intensas</value>
+    <value>Aguaceiros fortes</value>
   </data>
   <data name="common_weather_text_rain_showers_light" xml:space="preserve">
-    <value>Chuveiros fracas</value>
+    <value>Aguaceiros fracos</value>
   </data>
   <data name="common_weather_text_rain_showers_moderate" xml:space="preserve">
-    <value>Chuva moderada em aguaceiros</value>
+    <value>Aguaceiros moderados</value>
   </data>
   <data name="common_weather_text_rain_snow_mixed" xml:space="preserve">
     <value>Chuva com neve</value>
@@ -776,7 +776,7 @@
     <value>Chuva leve com neve</value>
   </data>
   <data name="common_weather_text_rain_snow_mixed_showers" xml:space="preserve">
-    <value>Chuvas com mistura de chuva e neve</value>
+    <value>Chuva e aguaceiros misturados com neve</value>
   </data>
   <data name="common_weather_text_rain_snow_mixed_showers_heavy" xml:space="preserve">
     <value>Chuva forte e aguaceiros misturados com neve</value>
@@ -806,16 +806,16 @@
     <value>Neve moderada</value>
   </data>
   <data name="common_weather_text_snow_showers" xml:space="preserve">
-    <value>Nevasca</value>
+    <value>Aguaceiros de neve</value>
   </data>
   <data name="common_weather_text_snow_showers_heavy" xml:space="preserve">
-    <value>Nevasca forte</value>
+    <value>Aguaceiros fortes de neve</value>
   </data>
   <data name="common_weather_text_snow_showers_light" xml:space="preserve">
-    <value>Nevasca fraca</value>
+    <value>Aguaceiros fracos de neve</value>
   </data>
   <data name="common_weather_text_squall" xml:space="preserve">
-    <value>Borrasca</value>
+    <value>Tempestade</value>
   </data>
   <data name="common_weather_text_tornado" xml:space="preserve">
     <value>Tornado</value>
@@ -887,7 +887,7 @@
     <value>Seguir o dia/noite</value>
   </data>
   <data name="dark_modes_location_1" xml:space="preserve">
-    <value>Sempre escuro quando a app está</value>
+    <value>Sempre escuro quando a app está em modo escuro</value>
   </data>
   <data name="data_modified" xml:space="preserve">
     <value>Este material foi modificado do original por {0}, principalmente para computar ou extrapolar os dados em falta.</value>
@@ -902,19 +902,19 @@
     <value>Dia</value>
   </data>
   <data name="dew_point" xml:space="preserve">
-    <value>Ponto de Orvalho</value>
+    <value>Ponto de orvalho</value>
   </data>
   <data name="dew_point_about" xml:space="preserve">
     <value>Sobre ponto de orvalho</value>
   </data>
   <data name="dew_point_about_description" xml:space="preserve">
-    <value>O ponto de orvalho é o quão constipada a temperatura deveria ser para atingir uma humidade relativa de {0}.</value>
+    <value>O ponto de orvalho é a temperatura a que seria necessário arrefecer o ar para atingir uma humidade relativa de {0}.</value>
   </data>
   <data name="dew_point_from_to_number" xml:space="preserve">
-    <value>{0} para {1}</value>
+    <value>{0} a {1}</value>
   </data>
   <data name="dew_point_short" xml:space="preserve">
-    <value>Condensar</value>
+    <value>Orvalho</value>
   </data>
   <data name="dialog_app_update_check_content" xml:space="preserve">
     <value>Toque aqui para ativar as notificações sobre atualizações do app.</value>
@@ -929,13 +929,13 @@
     <value>Aceder localização em segundo plano</value>
   </data>
   <data name="dialog_permissions_location_content" xml:space="preserve">
-    <value>Para usar este recurso, precisa conceder à app permissão para aceder a sua localização atual. Ela será partilhada apenas com as fontes meteorológicas selecionadas. Se mudar de ideia, pode cancelar o processo e adicionar uma local fixo manualmente.</value>
+    <value>Para usar esta funcionalidade, é necessário conceder à app permissão para aceder à sua localização atual. Esta será partilhada apenas com as fontes meteorológicas selecionadas. Se mudar de ideia, pode cancelar o processo e adicionar manualmente uma localização fixa.</value>
   </data>
   <data name="dialog_permissions_location_title" xml:space="preserve">
     <value>Aceder informações de localização</value>
   </data>
   <data name="dialog_permissions_notification_content" xml:space="preserve">
-    <value>Toque aqui para ativar as notificações sobre alertas meteorológicos ou decida mais tarde em Configurações.</value>
+    <value>Toque aqui para ativar as notificações sobre alertas meteorológicos ou decida mais tarde em Definições.</value>
   </data>
   <data name="dialog_permissions_notification_title" xml:space="preserve">
     <value>Mantenha-se informado</value>
@@ -959,10 +959,10 @@
     <value>Alterar para toque</value>
   </data>
   <data name="ephemeris" xml:space="preserve">
-    <value>Sol &amp; Lua</value>
+    <value>Sol e lua</value>
   </data>
   <data name="ephemeris_about" xml:space="preserve">
-    <value>Sobre os horários do nascer e do pôr do sol</value>
+    <value>Sobre os horários do nascer e do pôr-do-sol</value>
   </data>
   <data name="ephemeris_about_dawn" xml:space="preserve">
     <value>O amanhecer é o momento em que a primeira luz visível do dia surge antes do nascer do sol.</value>
@@ -989,25 +989,25 @@
     <value>Quarto Crescente</value>
   </data>
   <data name="ephemeris_moon_phase_full_moon" xml:space="preserve">
-    <value>Cheia</value>
+    <value>Lua Cheia</value>
   </data>
   <data name="ephemeris_moon_phase_last_quarter" xml:space="preserve">
     <value>Quarto Minguante</value>
   </data>
   <data name="ephemeris_moon_phase_new_moon" xml:space="preserve">
-    <value>Nova</value>
+    <value>Lua Nova</value>
   </data>
   <data name="ephemeris_moon_phase_waning_crescent" xml:space="preserve">
     <value>Minguante</value>
   </data>
   <data name="ephemeris_moon_phase_waning_gibbous" xml:space="preserve">
-    <value>Balsâmica</value>
+    <value>Gibosa Minguante</value>
   </data>
   <data name="ephemeris_moon_phase_waxing_crescent" xml:space="preserve">
     <value>Crescente</value>
   </data>
   <data name="ephemeris_moon_phase_waxing_gibbous" xml:space="preserve">
-    <value>Gibosa</value>
+    <value>Gibosa Crescente</value>
   </data>
   <data name="ephemeris_moonrise_at" xml:space="preserve">
     <value>Nascer da lua às {0}</value>
@@ -1034,7 +1034,7 @@
     <value>Ice crystals</value>
   </data>
   <data name="forecast" xml:space="preserve">
-    <value>Previsão do tempo</value>
+    <value>Previsão</value>
   </data>
   <data name="hko_weather_text_cloudy" xml:space="preserve">
     <value>Nublado</value>
@@ -1052,10 +1052,10 @@
     <value>Céu limpo</value>
   </data>
   <data name="hko_weather_text_fog" xml:space="preserve">
-    <value>Névoa</value>
+    <value>Nevoeiro</value>
   </data>
   <data name="hko_weather_text_haze" xml:space="preserve">
-    <value>Neblina</value>
+    <value>Calima</value>
   </data>
   <data name="hko_weather_text_heavy_rain" xml:space="preserve">
     <value>Chuva forte</value>
@@ -1064,10 +1064,10 @@
     <value>Quente</value>
   </data>
   <data name="hko_weather_text_humid" xml:space="preserve">
-    <value>Úmido</value>
+    <value>Húmido</value>
   </data>
   <data name="hko_weather_text_light_rain" xml:space="preserve">
-    <value>Chuva leve</value>
+    <value>Chuva fraca</value>
   </data>
   <data name="hko_weather_text_mainly_cloudy" xml:space="preserve">
     <value>Predominantemente nublado</value>
@@ -1076,7 +1076,7 @@
     <value>Principalmente limpo</value>
   </data>
   <data name="hko_weather_text_mist" xml:space="preserve">
-    <value>Neblina fina</value>
+    <value>Neblina</value>
   </data>
   <data name="hko_weather_text_overcast" xml:space="preserve">
     <value>Nublado</value>
@@ -1109,10 +1109,10 @@
     <value>A humidade relativa, mais conhecida apenas como humidade, é a percentagem de vapor de água presente no ar em comparação com a quantidade máxima que o ar pode conter numa determinada temperatura.</value>
   </data>
   <data name="humidity_dew_point" xml:space="preserve">
-    <value>Humidade / Ponto de Orvalho</value>
+    <value>Humidade / Ponto de orvalho</value>
   </data>
   <data name="humidity_from_to_number" xml:space="preserve">
-    <value>{0} para {1}</value>
+    <value>{0} a {1}</value>
   </data>
   <data name="humidity_short" xml:space="preserve">
     <value>Humidade</value>
@@ -1208,19 +1208,19 @@
     <value>Predominantemente nublado</value>
   </data>
   <data name="knmi_weather_text_fog" xml:space="preserve">
-    <value>Névoa</value>
+    <value>Nevoeiro</value>
   </data>
   <data name="knmi_weather_text_heavy_clouds" xml:space="preserve">
     <value>Nublado</value>
   </data>
   <data name="knmi_weather_text_heavy_rain_with_sun" xml:space="preserve">
-    <value>Chuvas fortes e intensas</value>
+    <value>Aguaceiros fortes</value>
   </data>
   <data name="knmi_weather_text_light_rain_with_sun" xml:space="preserve">
-    <value>Chuveiros fracas</value>
+    <value>Aguaceiros fracos</value>
   </data>
   <data name="knmi_weather_text_moderate_rain_with_sun" xml:space="preserve">
-    <value>Chuva moderada em aguaceiros</value>
+    <value>Aguaceiros moderados</value>
   </data>
   <data name="knmi_weather_text_sunny" xml:space="preserve">
     <value>Céu limpo</value>
@@ -1325,10 +1325,10 @@
     <value>Granizo</value>
   </data>
   <data name="live_wallpaper_weather_kinds_8" xml:space="preserve">
-    <value>Névoa</value>
+    <value>Nevoeiro</value>
   </data>
   <data name="live_wallpaper_weather_kinds_9" xml:space="preserve">
-    <value>Neblina</value>
+    <value>Calima</value>
   </data>
   <data name="location_current" xml:space="preserve">
     <value>Localização atual</value>
@@ -1400,16 +1400,16 @@
     <value>Pesquisa de morada</value>
   </data>
   <data name="location_search_change_source" xml:space="preserve">
-    <value>Altere a origem da pesquisa de local</value>
+    <value>Altere a fonte de pesquisa de localização</value>
   </data>
   <data name="location_search_no_results" xml:space="preserve">
     <value>{0} não encontrou {1}</value>
   </data>
   <data name="location_search_no_results_advice" xml:space="preserve">
-    <value>Certifique-se de que sua busca esteja escrita corretamente e não seja muito específica. Como alternativa, você pode tentar outra fonte para pesquisa de local, que pode produzir resultados diferentes.</value>
+    <value>Certifique-se de que a sua pesquisa está escrita corretamente e não é demasiado específica. Em alternativa, pode tentar outra fonte de pesquisa de localizações, que poderá produzir resultados diferentes.</value>
   </data>
   <data name="location_search_placeholder" xml:space="preserve">
-    <value>Pesquise um endereço…</value>
+    <value>Pesquise uma localização…</value>
   </data>
   <data name="location_search_source" xml:space="preserve">
     <value>Fonte para pesquisa de localização</value>
@@ -1433,28 +1433,28 @@
     <value>Dados recebidos do servidor inválidos ou incompletos</value>
   </data>
   <data name="message_multiple_refresh_errors" xml:space="preserve">
-    <value>Atualização completa porem com erros</value>
+    <value>Atualização concluída, porém com erros</value>
   </data>
   <data name="message_network_unavailable" xml:space="preserve">
     <value>Rede indisponível</value>
   </data>
   <data name="message_outdated_server_data" xml:space="preserve">
-    <value>Receber dados desactualizados do servidor</value>
+    <value>Dados desatualizados recebidos do servidor</value>
   </data>
   <data name="message_parsing_error_content" xml:space="preserve">
-    <value>Certifique-se de atualizar para a versão mais recente da app. O servidor pode estar temporariamente indisponível, nesse caso, tente novamente mais tarde. Se o problema persistir, faça um relatório de crash a partir das configurações de depuração e relate o problema no GitHub.</value>
+    <value>Certifique-se de atualizar para a versão mais recente da app. O servidor pode estar temporariamente indisponível; nesse caso, tente novamente mais tarde. Se o problema persistir, faça um relatório de falha a partir das definições de depuração e relate o problema no GitHub.</value>
   </data>
   <data name="message_parsing_error_title" xml:space="preserve">
     <value>Falha ao analisar dados meteorológicos</value>
   </data>
   <data name="message_please_wait_refresh" xml:space="preserve">
-    <value>Por favor aguarde que a atualização seja concluída</value>
+    <value>Aguarde que a atualização seja concluída</value>
   </data>
   <data name="message_server_insecure_title" xml:space="preserve">
     <value>Falha na ligação segura</value>
   </data>
   <data name="message_server_timeout" xml:space="preserve">
-    <value>Solicitação expirou</value>
+    <value>Pedido expirado</value>
   </data>
   <data name="message_server_unavailable_content" xml:space="preserve">
     <value>Este é geralmente um erro temporário. Se o erro persistir, reporte um problema no GitHub.</value>
@@ -1484,13 +1484,13 @@
     <value>Nublado</value>
   </data>
   <data name="meteoam_weather_text_fog" xml:space="preserve">
-    <value>Névoa</value>
+    <value>Nevoeiro</value>
   </data>
   <data name="meteoam_weather_text_hail" xml:space="preserve">
     <value>Granizo</value>
   </data>
   <data name="meteoam_weather_text_haze" xml:space="preserve">
-    <value>Neblina</value>
+    <value>Calima</value>
   </data>
   <data name="meteoam_weather_text_mainly_cloudy" xml:space="preserve">
     <value>Predominantemente nublado</value>
@@ -1508,7 +1508,7 @@
     <value>Chuva forte</value>
   </data>
   <data name="meteoam_weather_text_rain_light" xml:space="preserve">
-    <value>Chuva leve</value>
+    <value>Chuva fraca</value>
   </data>
   <data name="meteoam_weather_text_rain_snow_mixed" xml:space="preserve">
     <value>Chuva com neve</value>
@@ -1541,13 +1541,13 @@
     <value>Principalmente limpo</value>
   </data>
   <data name="metno_weather_text_fog" xml:space="preserve">
-    <value>Névoa</value>
+    <value>Nevoeiro</value>
   </data>
   <data name="metno_weather_text_heavyrain" xml:space="preserve">
     <value>Chuva forte</value>
   </data>
   <data name="metno_weather_text_heavyrainshowers" xml:space="preserve">
-    <value>Chuvas fortes e intensas</value>
+    <value>Aguaceiros fortes</value>
   </data>
   <data name="metno_weather_text_heavysleet" xml:space="preserve">
     <value>Chuva forte com neve</value>
@@ -1559,13 +1559,13 @@
     <value>Neve forte</value>
   </data>
   <data name="metno_weather_text_heavysnowshowers" xml:space="preserve">
-    <value>Nevasca forte</value>
+    <value>Aguaceiros fortes de neve</value>
   </data>
   <data name="metno_weather_text_lightrain" xml:space="preserve">
-    <value>Chuva leve</value>
+    <value>Chuva fraca</value>
   </data>
   <data name="metno_weather_text_lightrainshowers" xml:space="preserve">
-    <value>Chuveiros fracas</value>
+    <value>Aguaceiros fracos</value>
   </data>
   <data name="metno_weather_text_lightsleet" xml:space="preserve">
     <value>Chuva leve com neve</value>
@@ -1577,7 +1577,7 @@
     <value>Neve fraca</value>
   </data>
   <data name="metno_weather_text_lightsnowshowers" xml:space="preserve">
-    <value>Nevasca fraca</value>
+    <value>Aguaceiros fracos de neve</value>
   </data>
   <data name="metno_weather_text_partlycloudy" xml:space="preserve">
     <value>Parcialmente nublado</value>
@@ -1586,19 +1586,19 @@
     <value>Chuva</value>
   </data>
   <data name="metno_weather_text_rainshowers" xml:space="preserve">
-    <value>Chuvas intermitentes</value>
+    <value>Aguaceiros</value>
   </data>
   <data name="metno_weather_text_sleet" xml:space="preserve">
     <value>Chuva com neve</value>
   </data>
   <data name="metno_weather_text_sleetshowers" xml:space="preserve">
-    <value>Chuvas com mistura de chuva e neve</value>
+    <value>Chuva e aguaceiros misturados com neve</value>
   </data>
   <data name="metno_weather_text_snow" xml:space="preserve">
     <value>Neve</value>
   </data>
   <data name="metno_weather_text_snowshowers" xml:space="preserve">
-    <value>Nevasca</value>
+    <value>Aguaceiros de neve</value>
   </data>
   <data name="nighttime" xml:space="preserve">
     <value>Noite</value>
@@ -1622,7 +1622,7 @@
     <value>Serviços em segundo plano</value>
   </data>
   <data name="notification_channel_crash_logs" xml:space="preserve">
-    <value>Registro de falhas</value>
+    <value>Registo de falhas</value>
   </data>
   <data name="notification_channel_forecast" xml:space="preserve">
     <value>Previsão</value>
@@ -1652,7 +1652,7 @@
     <value>Atualizado em</value>
   </data>
   <data name="notification_running_in_background" xml:space="preserve">
-    <value>Rodando em segundo plano para manter atualizado</value>
+    <value>A funcionar em segundo plano para manter os dados atualizados</value>
   </data>
   <data name="notification_style_cities" xml:space="preserve">
     <value>Cidades</value>
@@ -1702,8 +1702,17 @@
   <data name="notification_text_colors_2" xml:space="preserve">
     <value>Claro</value>
   </data>
+  <data name="notification_update_error_many" xml:space="preserve">
+    <value>Atualizações falhadas {0}</value>
+  </data>
+  <data name="notification_update_error_one" xml:space="preserve">
+    <value>Atualização falhada {0}</value>
+  </data>
+  <data name="notification_update_error_other" xml:space="preserve">
+    <value>Atualizações falhadas {0}</value>
+  </data>
   <data name="notification_updating_weather_data" xml:space="preserve">
-    <value>Atualizando dados de clima ({0}/{1})</value>
+    <value>A atualizar dados de clima ({0}/{1})</value>
   </data>
   <data name="null_data_text" xml:space="preserve">
     <value>N/A</value>
@@ -1715,154 +1724,157 @@
     <value>ECMWF IFS HRES 9 km</value>
   </data>
   <data name="open_meteo_weather_models_10" xml:space="preserve">
-    <value>NCEP NAM U.S. Conus</value>
-  </data>
-  <data name="open_meteo_weather_models_11" xml:space="preserve">
     <value>NCEP AIGFS 0.25°</value>
   </data>
-  <data name="open_meteo_weather_models_12" xml:space="preserve">
+  <data name="open_meteo_weather_models_11" xml:space="preserve">
     <value>NCEP HGEFS 0.25° Ensemble Mean</value>
   </data>
-  <data name="open_meteo_weather_models_13" xml:space="preserve">
+  <data name="open_meteo_weather_models_12" xml:space="preserve">
     <value>JMA Seamless</value>
   </data>
-  <data name="open_meteo_weather_models_14" xml:space="preserve">
+  <data name="open_meteo_weather_models_13" xml:space="preserve">
     <value>JMA MSM</value>
   </data>
-  <data name="open_meteo_weather_models_15" xml:space="preserve">
+  <data name="open_meteo_weather_models_14" xml:space="preserve">
     <value>JMA GSM</value>
   </data>
+  <data name="open_meteo_weather_models_15" xml:space="preserve">
+    <value>DWD ICON Seamless</value>
+  </data>
   <data name="open_meteo_weather_models_16" xml:space="preserve">
-    <value>KMA Seamless</value>
+    <value>DWD ICON Global</value>
   </data>
   <data name="open_meteo_weather_models_17" xml:space="preserve">
-    <value>KMA LDPS</value>
+    <value>DWD ICON Global Native</value>
   </data>
   <data name="open_meteo_weather_models_18" xml:space="preserve">
-    <value>KMA GDPS</value>
+    <value>DWD AICON Global Native</value>
   </data>
   <data name="open_meteo_weather_models_19" xml:space="preserve">
-    <value>DWD ICON Seamless</value>
+    <value>DWD ICON EU</value>
   </data>
   <data name="open_meteo_weather_models_2" xml:space="preserve">
     <value>ECMWF IFS 0.25°</value>
   </data>
   <data name="open_meteo_weather_models_20" xml:space="preserve">
-    <value>DWD ICON Global</value>
+    <value>DWD ICON EU Native</value>
   </data>
   <data name="open_meteo_weather_models_21" xml:space="preserve">
-    <value>DWD ICON EU</value>
-  </data>
-  <data name="open_meteo_weather_models_22" xml:space="preserve">
     <value>DWD ICON D2</value>
   </data>
+  <data name="open_meteo_weather_models_22" xml:space="preserve">
+    <value>DWD ICON D2 Native</value>
+  </data>
   <data name="open_meteo_weather_models_23" xml:space="preserve">
-    <value>GEM Seamless</value>
+    <value>DWD ICON D2 RUC Native</value>
   </data>
   <data name="open_meteo_weather_models_24" xml:space="preserve">
-    <value>GEM Global</value>
+    <value>GEM Seamless</value>
   </data>
   <data name="open_meteo_weather_models_25" xml:space="preserve">
-    <value>GEM Regional</value>
+    <value>GEM Global</value>
   </data>
   <data name="open_meteo_weather_models_26" xml:space="preserve">
-    <value>GEM HRDPS Continental</value>
+    <value>GEM Regional</value>
   </data>
   <data name="open_meteo_weather_models_27" xml:space="preserve">
-    <value>GEM HRDPS West</value>
+    <value>GEM HRDPS Continental</value>
   </data>
   <data name="open_meteo_weather_models_28" xml:space="preserve">
-    <value>Météo-France Seamless</value>
+    <value>GEM HRDPS West</value>
   </data>
   <data name="open_meteo_weather_models_29" xml:space="preserve">
-    <value>Météo-France ARPEGE World</value>
+    <value>Météo-France Seamless</value>
   </data>
   <data name="open_meteo_weather_models_3" xml:space="preserve">
     <value>ECMWF AIFS 0.25° Single</value>
   </data>
   <data name="open_meteo_weather_models_30" xml:space="preserve">
-    <value>Météo-France ARPEGE Europe</value>
+    <value>Météo-France ARPEGE World</value>
   </data>
   <data name="open_meteo_weather_models_31" xml:space="preserve">
-    <value>Météo-France AROME France</value>
+    <value>Météo-France ARPEGE Europe</value>
   </data>
   <data name="open_meteo_weather_models_32" xml:space="preserve">
-    <value>Météo-France AROME France HD</value>
+    <value>Météo-France AROME France</value>
   </data>
   <data name="open_meteo_weather_models_33" xml:space="preserve">
-    <value>ItaliaMeteo ARPAE ICON 2I</value>
+    <value>Météo-France AROME France HD</value>
   </data>
   <data name="open_meteo_weather_models_34" xml:space="preserve">
-    <value>MET Norway Nordic (with ECMWF) Seamless</value>
+    <value>ItaliaMeteo ARPAE ICON 2I</value>
   </data>
   <data name="open_meteo_weather_models_35" xml:space="preserve">
-    <value>MET Norway Nordic</value>
+    <value>MET Norway Nordic (with ECMWF) Seamless</value>
   </data>
   <data name="open_meteo_weather_models_36" xml:space="preserve">
-    <value>KNMI (with ECMWF) Seamless</value>
+    <value>MET Norway Nordic</value>
   </data>
   <data name="open_meteo_weather_models_37" xml:space="preserve">
-    <value>KNMI HARMONIE-AROME Europe</value>
+    <value>KNMI (with ECMWF) Seamless</value>
   </data>
   <data name="open_meteo_weather_models_38" xml:space="preserve">
-    <value>KNMI HARMONIE-AROME Netherlands</value>
+    <value>KNMI HARMONIE-AROME Europe</value>
   </data>
   <data name="open_meteo_weather_models_39" xml:space="preserve">
-    <value>DMI (with ECMWF) Seamless</value>
+    <value>KNMI HARMONIE-AROME Netherlands</value>
   </data>
   <data name="open_meteo_weather_models_4" xml:space="preserve">
     <value>CMA GRAPES Global</value>
   </data>
   <data name="open_meteo_weather_models_40" xml:space="preserve">
-    <value>DMI HARMONIE-AROME Europe</value>
+    <value>DMI (with ECMWF) Seamless</value>
   </data>
   <data name="open_meteo_weather_models_41" xml:space="preserve">
-    <value>UK Met Office Seamless</value>
+    <value>DMI HARMONIE-AROME Europe</value>
   </data>
   <data name="open_meteo_weather_models_42" xml:space="preserve">
-    <value>UK Met Office Global 10 km</value>
+    <value>UK Met Office Seamless</value>
   </data>
   <data name="open_meteo_weather_models_43" xml:space="preserve">
-    <value>UK Met Office UK 2 km</value>
+    <value>UK Met Office Global 10 km</value>
   </data>
   <data name="open_meteo_weather_models_44" xml:space="preserve">
-    <value>MeteoSwiss ICON Seamless</value>
+    <value>UK Met Office UK 2 km</value>
   </data>
   <data name="open_meteo_weather_models_45" xml:space="preserve">
-    <value>MeteoSwiss ICON CH1</value>
+    <value>MeteoSwiss ICON Seamless</value>
   </data>
   <data name="open_meteo_weather_models_46" xml:space="preserve">
-    <value>MeteoSwiss ICON CH2</value>
+    <value>MeteoSwiss ICON CH1</value>
   </data>
   <data name="open_meteo_weather_models_47" xml:space="preserve">
-    <value>GeoSphere (with ECMWF) Seamless</value>
+    <value>MeteoSwiss ICON CH2</value>
   </data>
   <data name="open_meteo_weather_models_48" xml:space="preserve">
-    <value>GeoSphere AROME Austria</value>
+    <value>GeoSphere (with ECMWF) Seamless</value>
   </data>
   <data name="open_meteo_weather_models_49" xml:space="preserve">
-    <value>CHMI Aladin Seamless</value>
+    <value>GeoSphere C-LAEF Austria</value>
   </data>
   <data name="open_meteo_weather_models_5" xml:space="preserve">
-    <value>BOM ACCESS Global</value>
+    <value>NCEP GFS Seamless</value>
   </data>
   <data name="open_meteo_weather_models_50" xml:space="preserve">
-    <value>CHMI Aladin Central Europe 2 km</value>
+    <value>CHMI Aladin Seamless</value>
   </data>
   <data name="open_meteo_weather_models_51" xml:space="preserve">
+    <value>CHMI Aladin Central Europe 2 km</value>
+  </data>
+  <data name="open_meteo_weather_models_52" xml:space="preserve">
     <value>CHMI Aladin CZ 1 km</value>
   </data>
   <data name="open_meteo_weather_models_6" xml:space="preserve">
-    <value>NCEP GFS Seamless</value>
-  </data>
-  <data name="open_meteo_weather_models_7" xml:space="preserve">
     <value>NCEP GFS Global 0.11° / 0.25°</value>
   </data>
+  <data name="open_meteo_weather_models_7" xml:space="preserve">
+    <value>NCEP RRFS North America</value>
+  </data>
   <data name="open_meteo_weather_models_8" xml:space="preserve">
-    <value>NCEP HRRR U.S. Conus</value>
+    <value>NCEP RRFS U.S. CONUS</value>
   </data>
   <data name="open_meteo_weather_models_9" xml:space="preserve">
-    <value>NCEP NBM U.S. Conus</value>
+    <value>NCEP NBM U.S. CONUS</value>
   </data>
   <data name="open_meteo_weather_models_values_0" xml:space="preserve">
     <value>best_match</value>
@@ -1871,151 +1883,154 @@
     <value>ecmwf_ifs</value>
   </data>
   <data name="open_meteo_weather_models_values_10" xml:space="preserve">
-    <value>ncep_nam_conus</value>
-  </data>
-  <data name="open_meteo_weather_models_values_11" xml:space="preserve">
     <value>ncep_aigfs025</value>
   </data>
-  <data name="open_meteo_weather_models_values_12" xml:space="preserve">
+  <data name="open_meteo_weather_models_values_11" xml:space="preserve">
     <value>ncep_hgefs025_ensemble_mean</value>
   </data>
-  <data name="open_meteo_weather_models_values_13" xml:space="preserve">
+  <data name="open_meteo_weather_models_values_12" xml:space="preserve">
     <value>jma_seamless</value>
   </data>
-  <data name="open_meteo_weather_models_values_14" xml:space="preserve">
+  <data name="open_meteo_weather_models_values_13" xml:space="preserve">
     <value>jma_msm</value>
   </data>
-  <data name="open_meteo_weather_models_values_15" xml:space="preserve">
+  <data name="open_meteo_weather_models_values_14" xml:space="preserve">
     <value>jma_gsm</value>
   </data>
+  <data name="open_meteo_weather_models_values_15" xml:space="preserve">
+    <value>dwd_icon_seamless</value>
+  </data>
   <data name="open_meteo_weather_models_values_16" xml:space="preserve">
-    <value>kma_seamless</value>
+    <value>dwd_icon_global</value>
   </data>
   <data name="open_meteo_weather_models_values_17" xml:space="preserve">
-    <value>kma_ldps</value>
+    <value>dwd_icon_global_native</value>
   </data>
   <data name="open_meteo_weather_models_values_18" xml:space="preserve">
-    <value>kma_gdps</value>
+    <value>dwd_aicon_global_native</value>
   </data>
   <data name="open_meteo_weather_models_values_19" xml:space="preserve">
-    <value>dwd_icon_seamless</value>
+    <value>dwd_icon_eu</value>
   </data>
   <data name="open_meteo_weather_models_values_2" xml:space="preserve">
     <value>ecmwf_ifs025</value>
   </data>
   <data name="open_meteo_weather_models_values_20" xml:space="preserve">
-    <value>dwd_icon_global</value>
+    <value>dwd_icon_eu_native</value>
   </data>
   <data name="open_meteo_weather_models_values_21" xml:space="preserve">
-    <value>dwd_icon_eu</value>
-  </data>
-  <data name="open_meteo_weather_models_values_22" xml:space="preserve">
     <value>dwd_icon_d2</value>
   </data>
+  <data name="open_meteo_weather_models_values_22" xml:space="preserve">
+    <value>dwd_icon_d2_native</value>
+  </data>
   <data name="open_meteo_weather_models_values_23" xml:space="preserve">
-    <value>cmc_gem_seamless</value>
+    <value>dwd_icon_d2_ruc_native</value>
   </data>
   <data name="open_meteo_weather_models_values_24" xml:space="preserve">
-    <value>cmc_gem_gdps</value>
+    <value>cmc_gem_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_25" xml:space="preserve">
-    <value>cmc_gem_rdps</value>
+    <value>cmc_gem_gdps</value>
   </data>
   <data name="open_meteo_weather_models_values_26" xml:space="preserve">
-    <value>cmc_gem_hrdps</value>
+    <value>cmc_gem_rdps</value>
   </data>
   <data name="open_meteo_weather_models_values_27" xml:space="preserve">
-    <value>cmc_gem_hrdps_west</value>
+    <value>cmc_gem_hrdps</value>
   </data>
   <data name="open_meteo_weather_models_values_28" xml:space="preserve">
-    <value>meteofrance_seamless</value>
+    <value>cmc_gem_hrdps_west</value>
   </data>
   <data name="open_meteo_weather_models_values_29" xml:space="preserve">
-    <value>meteofrance_arpege_world</value>
+    <value>meteofrance_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_3" xml:space="preserve">
     <value>ecmwf_aifs025_single</value>
   </data>
   <data name="open_meteo_weather_models_values_30" xml:space="preserve">
-    <value>meteofrance_arpege_europe</value>
+    <value>meteofrance_arpege_world</value>
   </data>
   <data name="open_meteo_weather_models_values_31" xml:space="preserve">
-    <value>meteofrance_arome_france</value>
+    <value>meteofrance_arpege_europe</value>
   </data>
   <data name="open_meteo_weather_models_values_32" xml:space="preserve">
-    <value>meteofrance_arome_france_hd</value>
+    <value>meteofrance_arome_france</value>
   </data>
   <data name="open_meteo_weather_models_values_33" xml:space="preserve">
-    <value>italia_meteo_arpae_icon_2i</value>
+    <value>meteofrance_arome_france_hd</value>
   </data>
   <data name="open_meteo_weather_models_values_34" xml:space="preserve">
-    <value>metno_seamless</value>
+    <value>italia_meteo_arpae_icon_2i</value>
   </data>
   <data name="open_meteo_weather_models_values_35" xml:space="preserve">
-    <value>metno_nordic</value>
+    <value>metno_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_36" xml:space="preserve">
-    <value>knmi_seamless</value>
+    <value>metno_nordic</value>
   </data>
   <data name="open_meteo_weather_models_values_37" xml:space="preserve">
-    <value>knmi_harmonie_arome_europe</value>
+    <value>knmi_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_38" xml:space="preserve">
-    <value>knmi_harmonie_arome_netherlands</value>
+    <value>knmi_harmonie_arome_europe</value>
   </data>
   <data name="open_meteo_weather_models_values_39" xml:space="preserve">
-    <value>dmi_seamless</value>
+    <value>knmi_harmonie_arome_netherlands</value>
   </data>
   <data name="open_meteo_weather_models_values_4" xml:space="preserve">
     <value>cma_grapes_global</value>
   </data>
   <data name="open_meteo_weather_models_values_40" xml:space="preserve">
-    <value>dmi_harmonie_arome_europe</value>
+    <value>dmi_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_41" xml:space="preserve">
-    <value>ukmo_seamless</value>
+    <value>dmi_harmonie_arome_europe</value>
   </data>
   <data name="open_meteo_weather_models_values_42" xml:space="preserve">
-    <value>ukmo_global_deterministic_10km</value>
+    <value>ukmo_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_43" xml:space="preserve">
-    <value>ukmo_uk_deterministic_2km</value>
+    <value>ukmo_global_deterministic_10km</value>
   </data>
   <data name="open_meteo_weather_models_values_44" xml:space="preserve">
-    <value>meteoswiss_icon_seamless</value>
+    <value>ukmo_uk_deterministic_2km</value>
   </data>
   <data name="open_meteo_weather_models_values_45" xml:space="preserve">
-    <value>meteoswiss_icon_ch1</value>
+    <value>meteoswiss_icon_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_46" xml:space="preserve">
-    <value>meteoswiss_icon_ch2</value>
+    <value>meteoswiss_icon_ch1</value>
   </data>
   <data name="open_meteo_weather_models_values_47" xml:space="preserve">
-    <value>geosphere_seamless</value>
+    <value>meteoswiss_icon_ch2</value>
   </data>
   <data name="open_meteo_weather_models_values_48" xml:space="preserve">
-    <value>geosphere_arome_austria</value>
+    <value>geosphere_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_49" xml:space="preserve">
-    <value>chmi_aladin_seamless</value>
+    <value>geosphere_claef_austria</value>
   </data>
   <data name="open_meteo_weather_models_values_5" xml:space="preserve">
-    <value>bom_access_global</value>
+    <value>ncep_gfs_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_50" xml:space="preserve">
-    <value>chmi_aladin_central_europe_2km</value>
+    <value>chmi_aladin_seamless</value>
   </data>
   <data name="open_meteo_weather_models_values_51" xml:space="preserve">
+    <value>chmi_aladin_central_europe_2km</value>
+  </data>
+  <data name="open_meteo_weather_models_values_52" xml:space="preserve">
     <value>chmi_aladin_cz_1km</value>
   </data>
   <data name="open_meteo_weather_models_values_6" xml:space="preserve">
-    <value>ncep_gfs_seamless</value>
-  </data>
-  <data name="open_meteo_weather_models_values_7" xml:space="preserve">
     <value>ncep_gfs_global</value>
   </data>
+  <data name="open_meteo_weather_models_values_7" xml:space="preserve">
+    <value>ncep_rrfs_north_america</value>
+  </data>
   <data name="open_meteo_weather_models_values_8" xml:space="preserve">
-    <value>ncep_hrrr_conus</value>
+    <value>ncep_rrfs_conus</value>
   </data>
   <data name="open_meteo_weather_models_values_9" xml:space="preserve">
     <value>ncep_nbm_conus</value>
@@ -2027,22 +2042,22 @@
     <value>Névoa depositante de geada</value>
   </data>
   <data name="openmeteo_weather_text_drizzle_dense_intensity" xml:space="preserve">
-    <value>Garoa forte</value>
+    <value>Chuviscos intensos</value>
   </data>
   <data name="openmeteo_weather_text_drizzle_light_intensity" xml:space="preserve">
-    <value>Garoa leve</value>
+    <value>Chuviscos leves</value>
   </data>
   <data name="openmeteo_weather_text_drizzle_moderate_intensity" xml:space="preserve">
-    <value>Garoa moderada</value>
+    <value>Chuviscos moderados</value>
   </data>
   <data name="openmeteo_weather_text_fog" xml:space="preserve">
-    <value>Névoa</value>
+    <value>Nevoeiro</value>
   </data>
   <data name="openmeteo_weather_text_freezing_drizzle_dense_intensity" xml:space="preserve">
-    <value>Garoa forte congelante</value>
+    <value>Chuviscos intensos e gelados</value>
   </data>
   <data name="openmeteo_weather_text_freezing_drizzle_light_intensity" xml:space="preserve">
-    <value>Garoa leve congelante</value>
+    <value>Chuviscos leves e gelados</value>
   </data>
   <data name="openmeteo_weather_text_freezing_rain_heavy_intensity" xml:space="preserve">
     <value>Chuva forte congelante</value>
@@ -2066,16 +2081,16 @@
     <value>Chuva moderada</value>
   </data>
   <data name="openmeteo_weather_text_rain_showers_moderate" xml:space="preserve">
-    <value>Chuva moderada em aguaceiros</value>
+    <value>Aguaceiros moderados</value>
   </data>
   <data name="openmeteo_weather_text_rain_showers_slight" xml:space="preserve">
-    <value>Chuveiros fracas</value>
+    <value>Aguaceiros fracos</value>
   </data>
   <data name="openmeteo_weather_text_rain_showers_violent" xml:space="preserve">
-    <value>Chuvas fortes e intensas</value>
+    <value>Aguaceiros fortes</value>
   </data>
   <data name="openmeteo_weather_text_rain_slight_intensity" xml:space="preserve">
-    <value>Chuva leve</value>
+    <value>Chuva fraca</value>
   </data>
   <data name="openmeteo_weather_text_snow_grains" xml:space="preserve">
     <value>Grãos de neve</value>
@@ -2087,10 +2102,10 @@
     <value>Neve moderada</value>
   </data>
   <data name="openmeteo_weather_text_snow_showers_heavy" xml:space="preserve">
-    <value>Nevasca forte</value>
+    <value>Aguaceiros fortes de neve</value>
   </data>
   <data name="openmeteo_weather_text_snow_showers_slight" xml:space="preserve">
-    <value>Nevasca fraca</value>
+    <value>Aguaceiros fracos de neve</value>
   </data>
   <data name="openmeteo_weather_text_snow_slight_intensity" xml:space="preserve">
     <value>Neve fraca</value>
@@ -2183,7 +2198,7 @@
     <value>Muito alto</value>
   </data>
   <data name="pollen_mold" xml:space="preserve">
-    <value>Mofo</value>
+    <value>Bolor</value>
   </data>
   <data name="pollen_olea" xml:space="preserve">
     <value>Oliveira</value>
@@ -2261,7 +2276,7 @@
     <value>Intensa</value>
   </data>
   <data name="precipitation_intensity_light" xml:space="preserve">
-    <value>Claro</value>
+    <value>Leve</value>
   </data>
   <data name="precipitation_intensity_medium" xml:space="preserve">
     <value>Moderada</value>
@@ -2348,7 +2363,7 @@
     <value>Modo escuro de {0} às {1}</value>
   </data>
   <data name="settings_appearance_dark_mode_locations_dark" xml:space="preserve">
-    <value>Sempre escuro quando a app está</value>
+    <value>Sempre escuro quando a app está em modo escuro</value>
   </data>
   <data name="settings_appearance_dark_mode_locations_day_night" xml:space="preserve">
     <value>Seguir o dia/noite</value>
@@ -2360,7 +2375,7 @@
     <value>Modo escuro do app</value>
   </data>
   <data name="settings_appearance_icon_pack_title" xml:space="preserve">
-    <value>Estilo do ícone</value>
+    <value>Pacote de ícones</value>
   </data>
   <data name="settings_appearance_language_title" xml:space="preserve">
     <value>Idioma</value>
@@ -2384,7 +2399,7 @@
     <value>Desativar otimização de pilha</value>
   </data>
   <data name="settings_background_updates_battery_optimization_activity_not_found" xml:space="preserve">
-    <value>Não foi possível abrir as configurações do aparelho.</value>
+    <value>Não foi possível abrir as definições do dispositivo.</value>
   </data>
   <data name="settings_background_updates_battery_optimization_disabled" xml:space="preserve">
     <value>A otimização da pilha já está desativada.</value>
@@ -2402,13 +2417,13 @@
     <value>Nunca</value>
   </data>
   <data name="settings_background_updates_refresh_never_warning1" xml:space="preserve">
-    <value>Ao desligar atualizações de fundo, não receberá mais notificações de alertas ou precipitação. Widgets não serão atualizados até que abra o aplicativo.</value>
+    <value>Ao desativar as atualizações em segundo plano, deixará de receber notificações de alertas ou precipitação. Os widgets só serão atualizados quando abrir a aplicação.</value>
   </data>
   <data name="settings_background_updates_refresh_never_warning2" xml:space="preserve">
-    <value>O processo de atualização de fundo é leve: ele só atualiza sua primeira localização em sua taxa de seleção e locais secundários apenas se você precisar deles, uma vez por dia. É eficiente em bateria e não deve exceder {0} MB de consumo de dados por mês.</value>
+    <value>O processo de atualização em segundo plano é leve: só atualiza a sua localização principal à taxa selecionada, e as localizações secundárias apenas se forem necessárias, uma vez por dia. É eficiente em termos de bateria e não deverá exceder {0} MB de consumo de dados por mês.</value>
   </data>
   <data name="settings_background_updates_refresh_never_warning3" xml:space="preserve">
-    <value>Considere usar uma taxa de atualização menos frequente em vez de desligar atualizações de fundo, caso contrário, toque em “Continue” se você ainda quiser prosseguir.</value>
+    <value>Considere usar uma taxa de atualização menos frequente em vez de desativar as atualizações em segundo plano; caso contrário, toque em “Continuar” se ainda assim quiser prosseguir.</value>
   </data>
   <data name="settings_background_updates_refresh_skip_when_battery_low" xml:space="preserve">
     <value>Ignorar quando a pilha estiver baixa</value>
@@ -2435,7 +2450,7 @@
     <value>Terá efeito quando reiniciar</value>
   </data>
   <data name="settings_color_app" xml:space="preserve">
-    <value>Siga o app</value>
+    <value>Seguir a app</value>
   </data>
   <data name="settings_color_dark" xml:space="preserve">
     <value>Escuro</value>
@@ -2462,7 +2477,7 @@
     <value>Registos de travamentos gravados</value>
   </data>
   <data name="settings_debug_dump_crash_logs_summary" xml:space="preserve">
-    <value>Grava os registos de erros num ficheiro para os partilhamento com os programadores</value>
+    <value>Grava os registos de erros num ficheiro, para partilha com os programadores</value>
   </data>
   <data name="settings_debug_dump_crash_logs_tap_to_open" xml:space="preserve">
     <value>Toque para abrir</value>
@@ -2537,10 +2552,10 @@
     <value>Ative a opção “Usar localização precisa” se tiver problemas a obter uma localização.</value>
   </data>
   <data name="settings_location_access_precise_summaryOn" xml:space="preserve">
-    <value>Activado. O provedor de rede do dispositivo será usado prioritariamente e na maioria das vezes, mas o GPS também pode ser usado em alternativa.</value>
+    <value>Ativado. O fornecedor de rede do dispositivo será usado prioritariamente e a maior parte do tempo, mas o GPS também pode ser usado em alternativa.</value>
   </data>
   <data name="settings_location_access_precise_title" xml:space="preserve">
-    <value>Uso do GPS do aparelho</value>
+    <value>Uso do GPS do dispositivo</value>
   </data>
   <data name="settings_location_access_switch_summaryOff" xml:space="preserve">
     <value>Permita se quiser adicionar a sua localização atual como um local.</value>
@@ -2555,13 +2570,13 @@
     <value>Geral</value>
   </data>
   <data name="settings_location_service" xml:space="preserve">
-    <value>Serviço de Localização</value>
+    <value>Serviço de localização</value>
   </data>
   <data name="settings_location_source_baidu_ip_api_key" xml:space="preserve">
     <value>Chave de API</value>
   </data>
   <data name="settings_location_summary" xml:space="preserve">
-    <value>Configurações dos provedores de localização</value>
+    <value>Definições dos serviços de localização</value>
   </data>
   <data name="settings_main" xml:space="preserve">
     <value>Ecrã principal</value>
@@ -2591,7 +2606,7 @@
     <value>Tendências diárias</value>
   </data>
   <data name="settings_main_gravity_sensor_switch" xml:space="preserve">
-    <value>Sensor Open Gravity</value>
+    <value>Sensor de gravidade</value>
   </data>
   <data name="settings_main_hourly_trends_title" xml:space="preserve">
     <value>Tendências horárias</value>
@@ -2612,7 +2627,7 @@
     <value>Linhas de limite em gráficos</value>
   </data>
   <data name="settings_modules" xml:space="preserve">
-    <value>Widgets &amp; Papel de parede animado</value>
+    <value>Módulos externos</value>
   </data>
   <data name="settings_modules_broadcast_send_data_summary_empty" xml:space="preserve">
     <value>Não foi encontrado nenhum pacote compatível</value>
@@ -2621,13 +2636,13 @@
     <value>Enviar dados meteorológicos para {0}</value>
   </data>
   <data name="settings_modules_broadcast_title" xml:space="preserve">
-    <value>Transmitir os meus dados meteorológicos para outros apps</value>
+    <value>Partilha de dados</value>
   </data>
   <data name="settings_modules_configure_widget_summary" xml:space="preserve">
     <value>Configurar esse widget</value>
   </data>
   <data name="settings_modules_live_wallpaper_error" xml:space="preserve">
-    <value>Não foi possível iniciar o seletor de papéis de parede. Ainda pode ativar o papel de parede {0} escolhendo “Live Wallpaper” no seletor de papéis de parede do ecrã inicial.</value>
+    <value>Não foi possível iniciar o seletor de papéis de parede. Ainda pode ativar o papel de parede {0} ao escolher “Live Wallpaper” no seletor de papéis de parede do ecrã inicial.</value>
   </data>
   <data name="settings_modules_live_wallpaper_summary" xml:space="preserve">
     <value>Define uma animação climática como papel de parede</value>
@@ -2750,13 +2765,13 @@
     <value>Deve ser uma URL https terminada com uma /</value>
   </data>
   <data name="settings_unavailable_no_animations" xml:space="preserve">
-    <value>Indisponível. Ative primeiro as animações nas configurações do Android</value>
+    <value>Indisponível. Ative primeiro as animações nas definições do Android</value>
   </data>
   <data name="settings_unavailable_no_background_updates" xml:space="preserve">
-    <value>Indisponível, ativar primeiro as actualizações em segundo plano</value>
+    <value>Indisponível, ative primeiro as atualizações em segundo plano</value>
   </data>
   <data name="settings_units" xml:space="preserve">
-    <value>Unidade</value>
+    <value>Unidades</value>
   </data>
   <data name="settings_units_distance" xml:space="preserve">
     <value>Unidade de distância</value>
@@ -2834,7 +2849,7 @@
     <value>Instância</value>
   </data>
   <data name="settings_weather_source_freenet_disclaimer" xml:space="preserve">
-    <value>Mais fontes meteorológicas estão disponíveis em outras versões do app. Toque aqui para saber mais.</value>
+    <value>Está a utilizar a versão Freenet da aplicação. Mude para a versão Padrão se quiser utilizar serviços de rede pagos.</value>
   </data>
   <data name="settings_weather_source_gmet_instance" xml:space="preserve">
     <value>Instância</value>
@@ -2915,7 +2930,7 @@
     <value>Integração perfeita</value>
   </data>
   <data name="settings_weather_source_open_meteo_weather_models_seamless_description" xml:space="preserve">
-    <value>Combina todos os modelos meteorológicos deste provedor numa previsão perfeita</value>
+    <value>Combina todos os modelos meteorológicos deste fornecedor numa previsão integrada</value>
   </data>
   <data name="settings_weather_source_open_weather_api_key" xml:space="preserve">
     <value>Chave de API</value>
@@ -2930,7 +2945,7 @@
     <value>Chave de API</value>
   </data>
   <data name="settings_weather_source_portal" xml:space="preserve">
-    <value>Canal</value>
+    <value>Portal</value>
   </data>
   <data name="settings_weather_source_sma_sc_instance" xml:space="preserve">
     <value>Instância</value>
@@ -2945,7 +2960,7 @@
     <value>{0} (indisponível)</value>
   </data>
   <data name="settings_weather_sources" xml:space="preserve">
-    <value>Provedor de dados meteorológicos</value>
+    <value>Fontes de dados meteorológicos</value>
   </data>
   <data name="settings_weather_sources_default_source" xml:space="preserve">
     <value>Fonte predefinida para novas localizações</value>
@@ -2957,7 +2972,7 @@
     <value>Geral</value>
   </data>
   <data name="settings_weather_sources_summary" xml:space="preserve">
-    <value>Configurações dos provedores de dados meteorológicos</value>
+    <value>Fonte de dados meteorológicos predefinida para novas localizações, chaves API personalizadas e outras definições de fontes</value>
   </data>
   <data name="smg_warning_text_rainstorm_black" xml:space="preserve">
     <value>Sinal de Chuva Intensa Preto</value>
@@ -3017,13 +3032,13 @@
     <value>Alarme de «Tsunami»</value>
   </data>
   <data name="sunshine" xml:space="preserve">
-    <value>Sol</value>
+    <value>Luz do Sol</value>
   </data>
   <data name="sunshine_duration" xml:space="preserve">
     <value>Horas de sol</value>
   </data>
   <data name="tag_aqi" xml:space="preserve">
-    <value>Qualidade do Ar</value>
+    <value>Qualidade do ar</value>
   </data>
   <data name="tag_cloud_cover" xml:space="preserve">
     <value>Nebulosidade</value>
@@ -3032,7 +3047,7 @@
     <value>Sensação</value>
   </data>
   <data name="tag_humidity_dew_point" xml:space="preserve">
-    <value>Humidade / Ponto de Orvalho</value>
+    <value>Humidade / Ponto de orvalho</value>
   </data>
   <data name="tag_precipitation" xml:space="preserve">
     <value>Precipitação</value>
@@ -3041,7 +3056,7 @@
     <value>Pressão</value>
   </data>
   <data name="tag_sunshine" xml:space="preserve">
-    <value>Sol</value>
+    <value>Luz do Sol</value>
   </data>
   <data name="tag_temperature" xml:space="preserve">
     <value>Condições</value>
@@ -3185,7 +3200,7 @@
     <value>Perfeitamente clara</value>
   </data>
   <data name="visibility_poor" xml:space="preserve">
-    <value>Fraco</value>
+    <value>Má</value>
   </data>
   <data name="visibility_scale" xml:space="preserve">
     <value>Escala de visibilidade</value>
@@ -3194,7 +3209,7 @@
     <value>Visibilidade</value>
   </data>
   <data name="visibility_very_poor" xml:space="preserve">
-    <value>Muito fraco</value>
+    <value>Muito má</value>
   </data>
   <data name="weather_api_key_required_missing_content" xml:space="preserve">
     <value>Para utilizar esta fonte, é necessário fornecer uma chave de API.</value>
@@ -3209,7 +3224,7 @@
     <value>Atingido o limite de pedidos à API</value>
   </data>
   <data name="weather_api_unauthorized_content" xml:space="preserve">
-    <value>Em algumas fontes de dados do tempo, vai precisar de fornecer a sua própria chave de API. Se já forneceu uma, por favor, verifique novamente a chave de API que forneceu.</value>
+    <value>Em algumas fontes de dados do tempo, vai precisar de fornecer a sua própria chave de API. Se já forneceu uma, verifique-a novamente.</value>
   </data>
   <data name="weather_api_unauthorized_title" xml:space="preserve">
     <value>Acesso não autorizado à API</value>
@@ -3221,13 +3236,13 @@
     <value>Nublado</value>
   </data>
   <data name="weather_kind_fog" xml:space="preserve">
-    <value>Névoa</value>
+    <value>Nevoeiro</value>
   </data>
   <data name="weather_kind_hail" xml:space="preserve">
     <value>Granizo</value>
   </data>
   <data name="weather_kind_haze" xml:space="preserve">
-    <value>Neblina</value>
+    <value>Calima</value>
   </data>
   <data name="weather_kind_partly_cloudy" xml:space="preserve">
     <value>Parcialmente nublado</value>
@@ -3254,10 +3269,10 @@
     <value>A atualização dos dados falhou</value>
   </data>
   <data name="weather_message_invalid_location" xml:space="preserve">
-    <value>Localização inválida, por favor, elimine-a e adicione-a novamente</value>
+    <value>Localização inválida, elimine-a e adicione-a novamente</value>
   </data>
   <data name="weather_message_too_frequent_refreshes" xml:space="preserve">
-    <value>Por favor, aguarde alguns segundos antes repetir…</value>
+    <value>Aguarde alguns segundos antes de repetir…</value>
   </data>
   <data name="weather_message_unsupported_feature" xml:space="preserve">
     <value>A fonte não suporta uma das funcionalidades solicitadas</value>
@@ -3302,13 +3317,13 @@
     <value>Europa</value>
   </data>
   <data name="weather_source_continent_north_america" xml:space="preserve">
-    <value>America do norte</value>
+    <value>América do Norte</value>
   </data>
   <data name="weather_source_continent_oceania" xml:space="preserve">
     <value>Oceânia</value>
   </data>
   <data name="weather_source_continent_south_america" xml:space="preserve">
-    <value>América do sul</value>
+    <value>América do Sul</value>
   </data>
   <data name="weather_source_continent_worldwide" xml:space="preserve">
     <value>Mundialmente</value>
@@ -3350,7 +3365,7 @@
     <value>Nenhum</value>
   </data>
   <data name="widget_card_styles_1" xml:space="preserve">
-    <value>Siga o app</value>
+    <value>Seguir a app</value>
   </data>
   <data name="widget_card_styles_2" xml:space="preserve">
     <value>Claro</value>
@@ -3377,7 +3392,7 @@
     <value>Sans Serif</value>
   </data>
   <data name="widget_clock_font_sans_serif_black" xml:space="preserve">
-    <value>Sans Serif Preto</value>
+    <value>Sans Serif Black</value>
   </data>
   <data name="widget_clock_font_sans_serif_light" xml:space="preserve">
     <value>Sans Serif Light</value>
@@ -3401,7 +3416,7 @@
     <value>Sans Serif</value>
   </data>
   <data name="widget_clock_fonts_2" xml:space="preserve">
-    <value>Sans Serif Preto</value>
+    <value>Sans Serif Black</value>
   </data>
   <data name="widget_clock_fonts_3" xml:space="preserve">
     <value>Analógico</value>
@@ -3410,8 +3425,8 @@
     <value>Ajuda para legendas personalizadas</value>
   </data>
   <data name="widget_custom_subtitle_explanation" xml:space="preserve">
-    <value>Pode inserir qualquer coisa, mas por favor preste atenção ao comprimento do texto. Se quiser citar dados meteorológicos, use $ para fazer referência à palavra-chave correspondente. 
- 
+    <value>Pode inserir qualquer coisa, mas preste atenção ao comprimento do texto. Se quiser citar dados meteorológicos, use $ para fazer referência à palavra-chave correspondente.
+
 Por exemplo, “Clima atual = $cw$” será exibido como “Clima atual = Limpo”.</value>
   </data>
   <data name="widget_custom_subtitle_help_content_description" xml:space="preserve">
@@ -3535,7 +3550,7 @@ Por exemplo, “Clima atual = $cw$” será exibido como “Clima atual = Limpo�
     <value>Vento da noite de hoje, amanhã, …, 4 dias depois</value>
   </data>
   <data name="widget_custom_subtitle_keyword_xpis_description" xml:space="preserve">
-    <value>Resumo do índice de Pollen de hoje, amanhã, …, 4 dias depois</value>
+    <value>Resumo do índice de pólen de hoje, amanhã, …, 4 dias depois</value>
   </data>
   <data name="widget_custom_subtitle_keyword_xsr_description" xml:space="preserve">
     <value>Nascer do sol de hoje, amanhã, …, 4 dias depois</value>
@@ -3565,10 +3580,10 @@ Por exemplo, “Clima atual = $cw$” será exibido como “Clima atual = Limpo�
     <value>Ocultar cabeçalho</value>
   </data>
   <data name="widget_label_hide_subtitle" xml:space="preserve">
-    <value>Ocultar Subtítulo</value>
+    <value>Ocultar subtítulo</value>
   </data>
   <data name="widget_label_show_widget_card" xml:space="preserve">
-    <value>Plano de fundo de cartão</value>
+    <value>Cor de fundo</value>
   </data>
   <data name="widget_label_show_widget_card_alpha" xml:space="preserve">
     <value>Transparência</value>
@@ -3577,13 +3592,13 @@ Por exemplo, “Clima atual = $cw$” será exibido como “Clima atual = Limpo�
     <value>Dados do subtítulo</value>
   </data>
   <data name="widget_label_text_color" xml:space="preserve">
-    <value>Texto escuro</value>
+    <value>Cor do texto</value>
   </data>
   <data name="widget_label_text_size" xml:space="preserve">
     <value>Tamanho do texto</value>
   </data>
   <data name="widget_label_view_style" xml:space="preserve">
-    <value>Estilo de visão</value>
+    <value>Estilo de visualização</value>
   </data>
   <data name="widget_live_wallpaper_animations_enable_dangerous" xml:space="preserve">
     <value>PERIGOSO</value>
@@ -3592,7 +3607,7 @@ Por exemplo, “Clima atual = $cw$” será exibido como “Clima atual = Limpo�
     <value>É sabido que as animações de fundo causam, entre outras coisas: elevado consumo da bateria; sobreaquecimento da bateria; elevado consumo de memória; diminuição da capacidade de resposta do sistema; falhas no sistema Android.</value>
   </data>
   <data name="widget_live_wallpaper_animations_enable_warning2" xml:space="preserve">
-    <value>Se decidir ativá-las, assume total responsabilidade por qualquer problema que possa surgir e nenhum qualquer apoio será prestado.</value>
+    <value>Se decidir ativá-las, assume total responsabilidade por qualquer problema que possa surgir e não será prestado qualquer apoio.</value>
   </data>
   <data name="widget_live_wallpaper_day_night_type" xml:space="preserve">
     <value>Hora</value>
@@ -3610,7 +3625,7 @@ Por exemplo, “Clima atual = $cw$” será exibido como “Clima atual = Limpo�
     <value>Várias cidades</value>
   </data>
   <data name="widget_refreshing" xml:space="preserve">
-    <value>aguardando</value>
+    <value>A atualizar</value>
   </data>
   <data name="widget_style_mini" xml:space="preserve">
     <value>Mini</value>
@@ -3625,7 +3640,7 @@ Por exemplo, “Clima atual = $cw$” será exibido como “Clima atual = Limpo�
     <value>Pixel</value>
   </data>
   <data name="widget_style_rectangle" xml:space="preserve">
-    <value>Rectangular</value>
+    <value>Retangular</value>
   </data>
   <data name="widget_style_symmetry" xml:space="preserve">
     <value>Simétrico</value>
@@ -3667,7 +3682,7 @@ Por exemplo, “Clima atual = $cw$” será exibido como “Clima atual = Limpo�
     <value>Vertical</value>
   </data>
   <data name="widget_styles_0" xml:space="preserve">
-    <value>Rectangular</value>
+    <value>Retangular</value>
   </data>
   <data name="widget_styles_1" xml:space="preserve">
     <value>Simétrico</value>
@@ -3703,7 +3718,7 @@ Por exemplo, “Clima atual = $cw$” será exibido como “Clima atual = Limpo�
     <value>Vento</value>
   </data>
   <data name="widget_subtitle_data_3" xml:space="preserve">
-    <value>Sensação Térmica</value>
+    <value>Sensação térmica</value>
   </data>
   <data name="widget_subtitle_data_4" xml:space="preserve">
     <value>Calendário alternativo</value>
@@ -3721,7 +3736,7 @@ Por exemplo, “Clima atual = $cw$” será exibido como “Clima atual = Limpo�
     <value>Personalizado</value>
   </data>
   <data name="widget_subtitle_data_feels_like" xml:space="preserve">
-    <value>Sensação Térmica</value>
+    <value>Sensação térmica</value>
   </data>
   <data name="widget_subtitle_data_time" xml:space="preserve">
     <value>Última atualização</value>
@@ -3769,10 +3784,10 @@ Por exemplo, “Clima atual = $cw$” será exibido como “Clima atual = Limpo�
     <value>Automático</value>
   </data>
   <data name="widget_trend_daily" xml:space="preserve">
-    <value>Botões de ação diário</value>
+    <value>Tendência diária</value>
   </data>
   <data name="widget_trend_hourly" xml:space="preserve">
-    <value>Botões de ação horário</value>
+    <value>Tendência horária</value>
   </data>
   <data name="widget_week" xml:space="preserve">
     <value>Semanal</value>
@@ -3799,10 +3814,10 @@ Por exemplo, “Clima atual = $cw$” será exibido como “Clima atual = Limpo�
     <value>Vento</value>
   </data>
   <data name="wind_direction_E" xml:space="preserve">
-    <value>Leste</value>
+    <value>Este</value>
   </data>
   <data name="wind_direction_E_short" xml:space="preserve">
-    <value>L</value>
+    <value>E</value>
   </data>
   <data name="wind_direction_N" xml:space="preserve">
     <value>Norte</value>
@@ -3850,7 +3865,7 @@ Por exemplo, “Clima atual = $cw$” será exibido como “Clima atual = Limpo�
     <value>Variável</value>
   </data>
   <data name="wind_gusts_short" xml:space="preserve">
-    <value>Rajadas de vento</value>
+    <value>Rajadas</value>
   </data>
   <data name="wind_origin" xml:space="preserve">
     <value>De {0}</value>
