@@ -99,7 +99,7 @@ public sealed class ClickablePreference : CardPreference
     {
         Summary = summary;
         IsClickable = onClick is not null;
-        ClickCommand = new RelayCommand(() => onClick?.Invoke());
+        ClickCommand = new RelayCommand(() => onClick?.Invoke(), () => onClick is not null);
         if (iconKey is not null)
         {
             Icon = (Geometry)Application.Current.FindResource(iconKey);

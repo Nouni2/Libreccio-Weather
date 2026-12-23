@@ -19,6 +19,7 @@
              xmlns:c="clr-namespace:LibreccioWeather.Controls.Forecast"
              xmlns:icons="clr-namespace:LibreccioWeather.Icons"
              xmlns:controls="clr-namespace:LibreccioWeather.Controls"
+             xmlns:m="clr-namespace:LibreccioWeather.Motion"
              xmlns:l="clr-namespace:LibreccioWeather.Localization">
     <UserControl.Resources>
         <!-- A toggle of a connected button group: 40 high inside 4 of inset above and below, 16 at each side, in
@@ -36,17 +37,18 @@
             <Setter Property="Template">
                 <Setter.Value>
                     <ControlTemplate TargetType="ToggleButton">
-                        <Border Margin="0,4" Padding="{TemplateBinding Padding}" Background="{TemplateBinding Background}">
-                            <Border.CornerRadius>
+                        <m:MorphBorder Margin="0,4" Padding="{TemplateBinding Padding}" Fill="{TemplateBinding Background}"
+                            m:Press.Feedback="Button" m:Press.RippleBrush="{TemplateBinding Foreground}">
+                            <m:MorphBorder.Corners>
                                 <MultiBinding Converter="{x:Static controls:ConnectedCornersConverter.Instance}" ConverterParameter="Toggle">
                                     <Binding Path="(controls:ConnectedPosition.IsFirst)" RelativeSource="{RelativeSource TemplatedParent}" />
                                     <Binding Path="(controls:ConnectedPosition.IsLast)" RelativeSource="{RelativeSource TemplatedParent}" />
                                     <Binding Path="IsChecked" RelativeSource="{RelativeSource TemplatedParent}" />
                                     <Binding Path="IsPressed" RelativeSource="{RelativeSource TemplatedParent}" />
                                 </MultiBinding>
-                            </Border.CornerRadius>
+                            </m:MorphBorder.Corners>
                             <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
-                        </Border>
+                        </m:MorphBorder>
                     </ControlTemplate>
                 </Setter.Value>
             </Setter>
@@ -68,16 +70,17 @@
             <Setter Property="Template">
                 <Setter.Value>
                     <ControlTemplate TargetType="Button">
-                        <Border Margin="4" Background="{TemplateBinding Background}">
-                            <Border.CornerRadius>
+                        <m:MorphBorder Margin="4" Fill="{TemplateBinding Background}"
+                            m:Press.Feedback="Button" m:Press.RippleBrush="{TemplateBinding Foreground}">
+                            <m:MorphBorder.Corners>
                                 <MultiBinding Converter="{x:Static controls:ConnectedCornersConverter.Instance}">
                                     <Binding Path="(controls:ConnectedPosition.IsFirst)" RelativeSource="{RelativeSource TemplatedParent}" />
                                     <Binding Path="(controls:ConnectedPosition.IsLast)" RelativeSource="{RelativeSource TemplatedParent}" />
                                 </MultiBinding>
-                            </Border.CornerRadius>
+                            </m:MorphBorder.Corners>
                             <ContentControl Style="{StaticResource Icon960}" Tag="{StaticResource IconMoreVert}"
                                             Foreground="{TemplateBinding Foreground}" HorizontalAlignment="Center" VerticalAlignment="Center" />
-                        </Border>
+                        </m:MorphBorder>
                     </ControlTemplate>
                 </Setter.Value>
             </Setter>

@@ -90,10 +90,10 @@ public sealed class NowcastChartView : FrameworkElement
 
     protected override Size MeasureOverride(Size availableSize)
     {
-        // The height grows with the text size, in whole physical pixels, so the reference labels keep apart.
-        double density = VisualTreeHelper.GetDpi(this).DpiScaleY;
-        float height = (float)Math.Floor(ChartHeight * density + 0.5) * TextScale.FontScaleToApply;
-        return new Size(double.IsInfinity(availableSize.Width) ? 0 : availableSize.Width, Math.Floor(height + 0.5) / density);
+        // The height grows with the text size, so the reference labels keep apart.
+        return new Size(
+            double.IsInfinity(availableSize.Width) ? 0 : availableSize.Width,
+            TextScale.ScaleToWholePixels(ChartHeight, VisualTreeHelper.GetDpi(this).DpiScaleY));
     }
 
     protected override void OnRender(DrawingContext drawingContext)

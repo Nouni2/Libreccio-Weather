@@ -141,11 +141,11 @@ internal static partial class DetailsPage
         return new DetailsHeaderRow(
             daily.Day is { } day
                 ? WeatherConditionItem(DaytimeLabel(), showRealTemp, day.Temperature, day.WeatherCode, day.WeatherText, true,
-                    normals, monthFormatted, keepSpaceForSubtext, unit)
+                    normals, monthFormatted, keepSpaceForSubtext, unit) with { AnimatesWeatherIcon = true }
                 : null,
             daily.Night is { } night
                 ? WeatherConditionItem(NighttimeLabelWithInfo(), showRealTemp, night.Temperature, night.WeatherCode, night.WeatherText,
-                    false, normals, monthFormatted, keepSpaceForSubtext, unit)
+                    false, normals, monthFormatted, keepSpaceForSubtext, unit) with { AnimatesWeatherIcon = true }
                 : null);
     }
 

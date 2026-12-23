@@ -51,4 +51,9 @@
     <data name="windows_time_zones" xml:space="preserve"><value>Fuseaux horaires de Windows</value></data>
     <data name="debug_force_weather_update_summary" xml:space="preserve"><value>Exécute la tâche à des fins de débogage</value></data>
     <data name="crash_logs_failed" xml:space="preserve"><value>Impossible d’obtenir les journaux</value></data>
+    <data name="launch_at_startup" xml:space="preserve"><value>Lancer au démarrage</value></data>
+    <data name="launch_at_startup_question" xml:space="preserve"><value>Lancer Libreccio Weather au démarrage ?</value></data>
+    <data name="launch_at_startup_description" xml:space="preserve"><value>L’application s’ouvrira à l’ouverture de votre session Windows et gardera la météo à jour. Si son icône de la zone de notification est activée, elle démarrera dans cette zone sans ouvrir sa fenêtre.</value></data>
+    <data name="launch_at_startup_declined" xml:space="preserve"><value>Vous pouvez modifier ce choix à tout moment dans {0} → {1}.</value></data>
+    <data name="launch_at_startup_failed" xml:space="preserve"><value>Impossible de modifier le lancement au démarrage.</value></data>
 </root>

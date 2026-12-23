@@ -25,7 +25,6 @@ using LibreccioWeather.Core.Models;
 using LibreccioWeather.Core.Settings;
 using LibreccioWeather.Core.Settings.Options;
 using LibreccioWeather.Core.Units;
-using LibreccioWeather.Display;
 using LibreccioWeather.Icons;
 using Color = System.Windows.Media.Color;
 
@@ -84,9 +83,10 @@ public sealed partial class ForecastCardViewModel : ObservableObject
     public int InitialIndex { get; }
 
     /// <summary>
-    /// The width of a column when the columns do not all fit in the card; wider cards share their width among them.
+    /// The width of a column, before the text size is applied, when the columns do not all fit in the card;
+    /// wider cards share their width among them.
     /// </summary>
-    public double MinColumnWidth { get; } = TrendItemWidth * TextScale.FontScaleToApply;
+    public double MinColumnWidth { get; } = TrendItemWidth;
 
     public double ColumnHeight => IsDaily ? 318 : 206;
 

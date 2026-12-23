@@ -41,6 +41,7 @@ using LibreccioWeather.Display;
 using LibreccioWeather.Icons;
 using LibreccioWeather.Input;
 using LibreccioWeather.Localization;
+using LibreccioWeather.Startup;
 using LibreccioWeather.Tray;
 using LibreccioWeather.Updates;
 using LibreccioWeather.ViewModels;
@@ -66,10 +67,12 @@ public partial class App : System.Windows.Application
         base.OnStartup(e);
 
         ShutdownMode = System.Windows.ShutdownMode.OnExplicitShutdown;
+        bool launchedAtStartup = e.Args.Contains(LaunchAtStartup.Argument);
         _instance = new SingleInstance(Core.Configuration.ApplicationIdentity.InstanceName);
         if (!_instance.IsFirstInstance)
         {
-            if (!await _instance.ActivateExistingAsync())
+            // Windows' own launch does not bring forward a window the user did not ask for.
+            if (!launchedAtStartup && !await _instance.ActivateExistingAsync())
             {
                 Trace.TraceWarning("The running instance did not acknowledge activation.");
             }
@@ -162,12 +165,24 @@ public partial class App : System.Windows.Application
 
         // The window opens once the first location is known, so it never shows another season's icon first.
         await viewModel.LoadAsync();
-        window.Show();
+
+        // Launched by Windows, the app stays in the tray; without a tray icon, the tray opens the window itself.
+        if (!launchedAtStartup)
+        {
+            window.Show();
+        }
+
         _trayIcon = new TrayIcon(window, viewModel);
         _windowReady = true;
         if (_activationPending)
         {
             ActivateMainWindow();
+        }
+
+        LaunchAtStartup.UpdatePath();
+        if (!launchedAtStartup)
+        {
+            LaunchAtStartupDialogViewModel.AskOnce(viewModel);
         }
 
         // Started after the first screen has loaded, so a due update does not compete with its refresh.

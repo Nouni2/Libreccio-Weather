@@ -16,6 +16,7 @@
 <UserControl x:Class="LibreccioWeather.Views.DetailsView"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:m="clr-namespace:LibreccioWeather.Motion"
              xmlns:l="clr-namespace:LibreccioWeather.Localization"
              xmlns:d="clr-namespace:LibreccioWeather.ViewModels.Details"
              xmlns:c="clr-namespace:LibreccioWeather.Controls.Details"
@@ -295,7 +296,8 @@
         <!-- The weather icon and its text, on up to two lines, with the whole text in a tooltip opened by a click. -->
         <DataTemplate x:Key="WeatherCondition" DataType="{x:Type d:DetailsHeaderItem}">
             <DockPanel>
-                <Image DockPanel.Dock="Left" Width="42" Height="42" Margin="0,0,8,0" Source="{Binding WeatherIcon}" />
+                <c:AnimatedWeatherIcon DockPanel.Dock="Left" Width="42" Height="42" Margin="0,0,8,0" Icon="{Binding WeatherIcon}"
+                                       IsAnimated="{Binding AnimatesWeatherIcon}" />
                 <TextBlock HorizontalAlignment="Left" VerticalAlignment="Center" MaxHeight="48" FontSize="16" FontWeight="Bold" LineHeight="24"
                            LineStackingStrategy="BlockLineHeight" TextWrapping="Wrap" TextTrimming="CharacterEllipsis"
                            Foreground="{DynamicResource OnSurfaceBrush}" Text="{Binding WeatherText}"
@@ -396,17 +398,18 @@
             <Setter Property="Template">
                 <Setter.Value>
                     <ControlTemplate TargetType="ToggleButton">
-                        <Border Margin="0,4" Padding="{TemplateBinding Padding}" Background="{TemplateBinding Background}">
-                            <Border.CornerRadius>
+                        <m:MorphBorder Margin="0,4" Padding="{TemplateBinding Padding}" Fill="{TemplateBinding Background}"
+                            m:Press.Feedback="Button" m:Press.RippleBrush="{TemplateBinding Foreground}">
+                            <m:MorphBorder.Corners>
                                 <MultiBinding Converter="{x:Static controls:ConnectedCornersConverter.Instance}" ConverterParameter="Toggle">
                                     <Binding Path="(controls:ConnectedPosition.IsFirst)" RelativeSource="{RelativeSource TemplatedParent}" />
                                     <Binding Path="(controls:ConnectedPosition.IsLast)" RelativeSource="{RelativeSource TemplatedParent}" />
                                     <Binding Path="IsChecked" RelativeSource="{RelativeSource TemplatedParent}" />
                                     <Binding Path="IsPressed" RelativeSource="{RelativeSource TemplatedParent}" />
                                 </MultiBinding>
-                            </Border.CornerRadius>
+                            </m:MorphBorder.Corners>
                             <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
-                        </Border>
+                        </m:MorphBorder>
                     </ControlTemplate>
                 </Setter.Value>
             </Setter>
@@ -428,16 +431,17 @@
             <Setter Property="Template">
                 <Setter.Value>
                     <ControlTemplate TargetType="Button">
-                        <Border Margin="0,4" Padding="{TemplateBinding Padding}" Background="{TemplateBinding Background}">
-                            <Border.CornerRadius>
+                        <m:MorphBorder Margin="0,4" Padding="{TemplateBinding Padding}" Fill="{TemplateBinding Background}"
+                            m:Press.Feedback="Button" m:Press.RippleBrush="{TemplateBinding Foreground}">
+                            <m:MorphBorder.Corners>
                                 <MultiBinding Converter="{x:Static controls:ConnectedCornersConverter.Instance}">
                                     <Binding Path="(controls:ConnectedPosition.IsFirst)" RelativeSource="{RelativeSource TemplatedParent}" />
                                     <Binding Path="(controls:ConnectedPosition.IsLast)" RelativeSource="{RelativeSource TemplatedParent}" />
                                 </MultiBinding>
-                            </Border.CornerRadius>
+                            </m:MorphBorder.Corners>
                             <ContentControl Style="{StaticResource Icon960}" Tag="{StaticResource IconMoreVert}"
                                             Foreground="{TemplateBinding Foreground}" VerticalAlignment="Center" />
-                        </Border>
+                        </m:MorphBorder>
                     </ControlTemplate>
                 </Setter.Value>
             </Setter>
@@ -691,7 +695,7 @@
                 <RowDefinition Height="Auto" />
             </Grid.RowDefinitions>
             <ScrollViewer Grid.Row="0" Margin="0,0,0,8" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"
-                          Visibility="{Binding IsMenuOpen, Converter={StaticResource BooleanToVisibility}}">
+                          Visibility="{Binding IsMenuOpen, Converter={StaticResource BooleanToVisibility}}" m:Presence.GrowsFrom="Bottom">
                 <ItemsControl ItemsSource="{Binding Screens}" Focusable="False" HorizontalAlignment="Right">
                     <ItemsControl.ItemTemplate>
                         <DataTemplate>
@@ -700,7 +704,8 @@
                                     Background="{DynamicResource PrimaryContainerBrush}" Foreground="{DynamicResource OnPrimaryContainerBrush}">
                                 <Button.Template>
                                     <ControlTemplate TargetType="Button">
-                                        <Border Background="{TemplateBinding Background}" CornerRadius="28" Padding="{TemplateBinding Padding}">
+                                        <Border Background="{TemplateBinding Background}" CornerRadius="28" Padding="{TemplateBinding Padding}"
+                                                m:Press.Feedback="Button" m:Press.RippleBrush="{TemplateBinding Foreground}">
                                             <ContentPresenter VerticalAlignment="Center" />
                                         </Border>
                                     </ControlTemplate>

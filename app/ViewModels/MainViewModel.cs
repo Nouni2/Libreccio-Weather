@@ -26,6 +26,7 @@ using LibreccioWeather.Core.Settings;
 using LibreccioWeather.Core.Settings.Options;
 using LibreccioWeather.Core.Sources;
 using LibreccioWeather.Core.Sources.OpenMeteo;
+using LibreccioWeather.Motion;
 using LibreccioWeather.ViewModels.Details;
 using LibreccioWeather.ViewModels.Locations;
 using LibreccioWeather.ViewModels.Settings;
@@ -59,6 +60,9 @@ public sealed partial class MainViewModel : ObservableObject
     private readonly DispatcherTimer _snackbarTimer;
     private List<Location> _locations = [];
     private string? _currentFormattedId;
+
+    // While the other locations' weather is read after startup, their weather is missing from the list.
+    private bool _isReadingRemainingWeather;
     private ManagementViewModel? _locationPane;
     private bool _isLandscape;
 
@@ -88,6 +92,12 @@ public sealed partial class MainViewModel : ObservableObject
 
     [ObservableProperty]
     private SnackbarViewModel? _snackbar;
+
+    /// <summary>
+    /// Where the current page comes from, set only while the page changes.
+    /// </summary>
+    [ObservableProperty]
+    private PageMove _pageMove;
 
     /// <summary>
     /// Whether the app's screens use the dark palette. The main screen chooses its own for the location it shows.
@@ -411,7 +421,18 @@ public sealed partial class MainViewModel : ObservableObject
     /// </summary>
     public async Task LoadAsync()
     {
-        _locations = await LoadLocationsWithWeatherAsync();
+        // The list is complete from the start, as saving it deletes the locations it lacks; only the weather of the
+        // locations not on screen comes later, so the window does not wait for it.
+        _locations = await Task.Run(async () =>
+        {
+            List<Location> locations = [.. await _locationRepository.GetAllLocationsAsync().ConfigureAwait(false)];
+            if (locations.Count > 0)
+            {
+                locations[0] = await WithSavedWeatherAsync(locations[0]).ConfigureAwait(false);
+            }
+
+            return locations;
+        });
         if (_locations.Count == 0)
         {
             CurrentPage = new ManagementViewModel(this);
@@ -420,7 +441,77 @@ public sealed partial class MainViewModel : ObservableObject
         else
         {
             ShowLocation(_locations[0]);
+            if (_locations.Count > 1)
+            {
+                _ = ReadRemainingWeatherAsync([.. _locations.Skip(1)]);
+            }
         }
+    }
+
+    private async Task ReadRemainingWeatherAsync(List<Location> locations)
+    {
+        _isReadingRemainingWeather = true;
+        try
+        {
+            Dictionary<string, Location> read = await Task.Run(async () =>
+            {
+                Dictionary<string, Location> withWeather = [];
+                foreach (Location location in locations)
+                {
+                    withWeather[location.FormattedId] = await WithSavedWeatherAsync(location).ConfigureAwait(false);
+                }
+
+                return withWeather;
+            });
+
+            // The list may have changed meanwhile, and a refresh may already have brought newer weather.
+            for (int i = 0; i < _locations.Count; i++)
+            {
+                if (_locations[i].Weather is null && read.TryGetValue(_locations[i].FormattedId, out Location? saved))
+                {
+                    _locations[i] = _locations[i] with { Weather = saved.Weather };
+                }
+            }
+        }
+        finally
+        {
+            _isReadingRemainingWeather = false;
+        }
+
+        if (CurrentPage is ManagementViewModel management)
+        {
+            management.Refresh();
+        }
+
+        NotifyLocationsChanged();
+        OnPropertyChanged(nameof(Locations));
+    }
+
+    // Reads the saved weather of a location opened before it was read, which takes less time than a screen without
+    // weather and the refresh it would start.
+    private Location WithWeatherRead(Location location)
+    {
+        if (!_isReadingRemainingWeather || location.Weather is not null)
+        {
+            return location;
+        }
+
+        Location read = Task.Run(() => WithSavedWeatherAsync(location)).GetAwaiter().GetResult();
+        int index = _locations.FindIndex(item => item.FormattedId == location.FormattedId);
+        if (index >= 0)
+        {
+            _locations[index] = read;
+        }
+
+        return read;
+    }
+
+    private async Task<Location> WithSavedWeatherAsync(Location location)
+    {
+        return location with
+        {
+            Weather = await _weatherRepository.GetWeatherByLocationIdAsync(location.FormattedId).ConfigureAwait(false),
+        };
     }
 
     public void NavigateTo(ObservableObject page)
@@ -430,7 +521,36 @@ public sealed partial class MainViewModel : ObservableObject
             _backStack.Push(CurrentPage);
         }
 
-        CurrentPage = page;
+        ShowPage(page, forward: true);
+    }
+
+    // A deeper screen comes from the end and the screen before it from the start. The location list lies on the other
+    // side of the main screen.
+    private void ShowPage(ObservableObject page, bool forward)
+    {
+        bool isListBesideMainScreen = (CurrentPage, page) is (WeatherViewModel, ManagementViewModel) or (ManagementViewModel, WeatherViewModel);
+        PageMove = forward != isListBesideMainScreen ? PageMove.FromEnd : PageMove.FromStart;
+        try
+        {
+            CurrentPage = page;
+        }
+        finally
+        {
+            PageMove = PageMove.None;
+        }
+    }
+
+    // Another location on the main screen keeps the screen and only changes what it shows.
+    private void ShowMainScreen(WeatherViewModel weather)
+    {
+        if (CurrentPage is null or WeatherViewModel)
+        {
+            CurrentPage = weather;
+        }
+        else
+        {
+            ShowPage(weather, forward: false);
+        }
     }
 
     /// <summary>
@@ -442,7 +562,7 @@ public sealed partial class MainViewModel : ObservableObject
         if (_backStack.Count > 0)
         {
             ObservableObject? left = CurrentPage;
-            MoveThroughHistory(_backStack.Pop());
+            MoveThroughHistory(_backStack.Pop(), forward: false);
             if (left is not null)
             {
                 _forwardStack.Push(left);
@@ -493,16 +613,16 @@ public sealed partial class MainViewModel : ObservableObject
                 _backStack.Push(CurrentPage);
             }
 
-            MoveThroughHistory(_forwardStack.Pop());
+            MoveThroughHistory(_forwardStack.Pop(), forward: true);
         }
     }
 
-    private void MoveThroughHistory(ObservableObject page)
+    private void MoveThroughHistory(ObservableObject page, bool forward)
     {
         _movingThroughHistory = true;
         try
         {
-            CurrentPage = page;
+            ShowPage(page, forward);
         }
         finally
         {
@@ -587,14 +707,14 @@ public sealed partial class MainViewModel : ObservableObject
     /// </summary>
     public void ShowLocation(Location location)
     {
-        location = _locations.FirstOrDefault(item => item.FormattedId == location.FormattedId) ?? location;
+        location = WithWeatherRead(_locations.FirstOrDefault(item => item.FormattedId == location.FormattedId) ?? location);
 
         // The location already on the main screen keeps its screen, and any refresh running on it.
         if (location.FormattedId == _currentFormattedId
             && FindMainScreen() is { } shown && shown.LocationFormattedId == location.FormattedId)
         {
             _backStack.Clear();
-            CurrentPage = shown;
+            ShowMainScreen(shown);
             return;
         }
 
@@ -603,7 +723,7 @@ public sealed partial class MainViewModel : ObservableObject
         _backStack.Clear();
         _currentFormattedId = location.FormattedId;
         WeatherViewModel weather = new(_refresher, this, location, headerTemperature);
-        CurrentPage = weather;
+        ShowMainScreen(weather);
         ShownLocationChanged?.Invoke(this, location);
         RefreshIfOutdated(weather, location);
     }
@@ -1013,10 +1133,7 @@ public sealed partial class MainViewModel : ObservableObject
             List<Location> locations = [];
             foreach (Location location in await _locationRepository.GetAllLocationsAsync().ConfigureAwait(false))
             {
-                locations.Add(location with
-                {
-                    Weather = await _weatherRepository.GetWeatherByLocationIdAsync(location.FormattedId).ConfigureAwait(false),
-                });
+                locations.Add(await WithSavedWeatherAsync(location).ConfigureAwait(false));
             }
 
             return locations;

@@ -236,12 +236,12 @@ Each item names the part of Breezy Weather it ports. An item is ticked once ever
       - [x] Alerts: the alerts in force with their color and dates, or a line announcing alerts to come
       - [x] Clock
       - [x] Footer with the forecast source's credit and the data sources dialog
-- [ ] Daily and hourly detail screens (`DetailsActivity`)
+- [x] Daily and hourly detail screens (`DetailsActivity`)
   - [x] Updated weather reaches open detail screens and screens kept in navigation history, preserving the selected date and page
   - [x] Current wind appears when daily wind summaries are missing
   - [x] A tab for each day and a page menu of the available kinds of data
   - [x] Conditions with real and feels-like temperatures, normals, daily summary, degree days and precipitation probability
-  - [ ] Weather text in a tooltip on the Conditions page
+  - [x] Weather text in a tooltip on the Conditions page
   - [x] Precipitation amounts, types, probability and duration
   - [x] Wind with gusts, direction arrows and the Beaufort scale
   - [x] Air quality with its index or each pollutant, pollutant details and scales
@@ -275,7 +275,7 @@ Each item names the part of Breezy Weather it ports. An item is ticked once ever
   - [x] Settings home, with every category
   - [x] Background updates: refresh interval with the warning before turning it off, battery saver switch and last run
   - [x] Appearance: language, applied at once, and units
-  - [ ] Appearance: date format, following the language or chosen from six numeric formats
+  - [x] Appearance: date format, following the language or chosen from six numeric formats
   - [x] Units: temperature, precipitation, speed, distance and pressure
   - [x] External modules: Notification widget, Persistent, Style, Temperature as status bar icon and Use feels like temperature
   - [x] Appearance: theme and calendar
@@ -323,6 +323,11 @@ Each item names the part of Breezy Weather it ports. An item is ticked once ever
 - [x] Mouse back and forward buttons moving through the screens
 - [x] Middle-button autoscroll
 - [x] Thin scrollbars in both interface modes
+- [x] Material animations
+  - [x] Ripple and squash on pressed cards and buttons, animated switches, and chart buttons that change shape
+  - [x] Transitions of screens, dialogs, menus and messages
+  - [x] Settings that fold open and closed
+  - [x] Animated weather icons
 - [x] Title bar drawn by the app
   - [x] Window icon and title, with Windows' minimize, maximize and close buttons
   - [x] Snap layouts over the maximize button, dragging, double-click to maximize and the system menu
@@ -357,6 +362,8 @@ Each item names the part of Breezy Weather it ports. An item is ticked once ever
   - [x] Current weather, air-quality or wind caption, and actual or feels-like temperatures
   - [x] Three secondary locations, five days or five hours according to the style
 - [ ] Starting with Windows in the tray, and coming back after Explorer restarts
+  - [x] Launch at startup, asked once and changed in the background update settings
+  - [ ] Tray icon back after Explorer restarts
 
 ### Notifications
 

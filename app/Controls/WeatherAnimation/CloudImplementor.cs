@@ -129,6 +129,9 @@ public sealed class CloudImplementor : WeatherAnimationImplementor
         _thunder = type == TypeThunder ? new Thunder() : null;
     }
 
+    // Clouds and stars move by less than a pixel per frame, only flashes need to be smooth.
+    public override int PreferredFrameRate => _thunder?.IsFlashing == true ? FrameRateHigh : FrameRateLow;
+
     public override void UpdateData(int[] canvasSizes, long interval, float rotation2D, float rotation3D)
     {
         foreach (Cloud cloud in _clouds)
@@ -324,6 +327,9 @@ public sealed class CloudImplementor : WeatherAnimationImplementor
         public const byte Green = 67;
         public const byte Blue = 168;
 
+        // Longer than a frame at the low frame rate, so the first frame of a flash is never skipped.
+        private const long FlashLeadTime = 50;
+
         private readonly int _minimumDelay;
         private long _progress;
         private long _duration;
@@ -337,6 +343,11 @@ public sealed class CloudImplementor : WeatherAnimationImplementor
         }
 
         public float Alpha { get; private set; }
+
+        /// <summary>
+        /// Whether it flashes or is about to.
+        /// </summary>
+        public bool IsFlashing => _progress < _duration || _progress > _duration + _delay - FlashLeadTime;
 
         public void Shine(long interval)
         {

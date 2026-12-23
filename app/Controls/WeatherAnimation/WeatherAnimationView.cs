@@ -46,6 +46,11 @@ public sealed class WeatherAnimationView : FrameworkElement
     // Without matching the monitor, frames come at most at WPF's usual 60 per second.
     private const double DefaultFrameInterval = 1000.0 / 60;
 
+    private const double SlowFrameInterval = 1000.0 / WeatherAnimationImplementor.FrameRateLow;
+
+    // Frames come at whole refreshes of the monitor, so one slightly early is taken instead of waiting for the next.
+    private const double SlowFrameTolerance = 4;
+
     private Painter? _current;
     private Painter? _previous;
     private double _switchProgress = 1;
@@ -260,6 +265,14 @@ public sealed class WeatherAnimationView : FrameworkElement
                 return;
             }
 
+            // Frames that would make no visible difference are left out, as each one redraws the whole screen over the
+            // scene.
+            if (_switchProgress >= 1 && _current?.IsSlow == true && _lastFrame != TimeSpan.MinValue
+                && elapsed < SlowFrameInterval - SlowFrameTolerance)
+            {
+                return;
+            }
+
             _lastFrame = rendering.RenderingTime;
             if (_switchProgress < 1)
             {
@@ -302,6 +315,8 @@ public sealed class WeatherAnimationView : FrameworkElement
         private bool _hasDrawn;
 
         public bool IsMoving => animate && _implementor is not null;
+
+        public bool IsSlow => _implementor?.PreferredFrameRate == WeatherAnimationImplementor.FrameRateLow;
 
         public bool Matches(WeatherCode? otherCode, bool otherDaylight, bool otherDarkMode, bool otherAnimate)
         {

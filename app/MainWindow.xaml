@@ -24,6 +24,7 @@
         xmlns:errors="clr-namespace:LibreccioWeather.ViewModels.RefreshErrors"
         xmlns:views="clr-namespace:LibreccioWeather.Views"
         xmlns:l="clr-namespace:LibreccioWeather.Localization"
+        xmlns:m="clr-namespace:LibreccioWeather.Motion"
         xmlns:c="clr-namespace:LibreccioWeather.Controls"
         xmlns:cards="clr-namespace:LibreccioWeather.ViewModels.WeatherCards"
         Title="{l:Translate desktop_app_name}"
@@ -144,7 +145,7 @@
         <DataTemplate x:Key="InterfacePages">
             <c:DrawerPanel IsAvailable="{Binding IsLocationPaneAvailable}" IsUnfold="{Binding IsLocationPaneOpen}" ClipToBounds="True">
                 <ContentControl Content="{Binding LocationPane}" Focusable="False" />
-                <ContentControl Content="{Binding CurrentPage}" Focusable="False" />
+                <m:PageTransition Move="{Binding PageMove}" Page="{Binding CurrentPage}" />
             </c:DrawerPanel>
         </DataTemplate>
         <!-- Each page view model is shown with its view. -->
@@ -210,6 +211,22 @@
                 </DockPanel>
             </Border>
         </DataTemplate>
+        <!-- Asks once whether to launch at startup. -->
+        <DataTemplate DataType="{x:Type vm:LaunchAtStartupDialogViewModel}">
+            <Border Style="{StaticResource DialogSurface}">
+                <DockPanel>
+                    <TextBlock DockPanel.Dock="Top" Margin="0,0,0,16" Style="{StaticResource HeadlineSmallText}" TextWrapping="Wrap"
+                               Text="{Binding Title}" />
+                    <StackPanel DockPanel.Dock="Bottom" Margin="0,24,0,0" HorizontalAlignment="Right" Orientation="Horizontal">
+                        <Button Style="{StaticResource TextButton}" Command="{Binding CancelCommand}" Content="{Binding NoText}" />
+                        <Button Margin="8,0,0,0" Style="{StaticResource TextButton}" Command="{Binding YesCommand}" Content="{Binding YesText}" />
+                    </StackPanel>
+                    <ScrollViewer VerticalScrollBarVisibility="Auto">
+                        <TextBlock Style="{StaticResource BodyMediumText}" TextWrapping="Wrap" Text="{Binding Content}" />
+                    </ScrollViewer>
+                </DockPanel>
+            </Border>
+        </DataTemplate>
         <!-- Choices in titled groups; a choice can be shown without being available. -->
         <DataTemplate DataType="{x:Type s:GroupedListDialogViewModel}">
             <Border Style="{StaticResource DialogSurface}" Padding="0,24,0,8">
@@ -249,10 +266,8 @@
                         <ItemsControl ItemsSource="{Binding Entries}" Focusable="False">
                             <ItemsControl.ItemTemplate>
                                 <DataTemplate>
-                                    <Border Padding="24,12" Background="Transparent" Cursor="Hand">
-                                        <Border.InputBindings>
-                                            <MouseBinding Gesture="LeftClick" Command="{Binding ClickCommand}" />
-                                        </Border.InputBindings>
+                                    <Border Padding="24,12" Background="Transparent" Cursor="Hand"
+                                        m:Press.Feedback="Ripple" m:Press.Command="{Binding ClickCommand}">
                                         <DockPanel>
                                             <Viewbox DockPanel.Dock="Left" Width="24" Height="24" Margin="0,0,16,0" VerticalAlignment="Center">
                                                 <Canvas Width="{Binding IconViewport}" Height="{Binding IconViewport}" FlowDirection="LeftToRight">
@@ -290,7 +305,8 @@
                                         <ItemsControl ItemsSource="{Binding Entries}" Focusable="False">
                                             <ItemsControl.ItemTemplate>
                                                 <DataTemplate>
-                                                    <Border Margin="0,0,0,2" Padding="16,12" CornerRadius="4">
+                                                    <Border Margin="0,0,0,2" Padding="16,12" CornerRadius="4"
+                                                        m:Press.Feedback="Ripple" m:Press.Command="{Binding ChooseCommand}">
                                                         <Border.Style>
                                                             <Style TargetType="Border">
                                                                 <Setter Property="Background" Value="{DynamicResource ElevatedSurfaceBrush}" />
@@ -304,9 +320,6 @@
                                                                 </Style.Triggers>
                                                             </Style>
                                                         </Border.Style>
-                                                        <Border.InputBindings>
-                                                            <MouseBinding Gesture="LeftClick" Command="{Binding ChooseCommand}" />
-                                                        </Border.InputBindings>
                                                         <StackPanel>
                                                             <TextBlock FontSize="16" FontWeight="Bold" Foreground="{DynamicResource OnSurfaceBrush}"
                                                                        Text="{Binding SourceName}" />
@@ -336,10 +349,8 @@
                         <StackPanel>
                             <TextBlock Margin="24,0,24,8" FontSize="14" FontWeight="Medium" Foreground="{DynamicResource PrimaryBrush}"
                                        Text="{Binding SectionTitle}" />
-                            <Border Padding="24,12" Background="Transparent" Cursor="Hand">
-                                <Border.InputBindings>
-                                    <MouseBinding Gesture="LeftClick" Command="{Binding EditCustomNameCommand}" />
-                                </Border.InputBindings>
+                            <Border Padding="24,12" Background="Transparent" Cursor="Hand"
+                                m:Press.Feedback="Ripple" m:Press.Command="{Binding EditCustomNameCommand}">
                                 <StackPanel>
                                     <TextBlock Style="{StaticResource TitleMediumText}" FontWeight="Normal" Text="{Binding CustomNameTitle}" />
                                     <TextBlock Margin="0,8,0,0" Style="{StaticResource BodyMediumText}" Text="{Binding CustomNameSummary}" />
@@ -348,10 +359,8 @@
                             <StackPanel Visibility="{Binding HasOpenMeteoSection, Converter={StaticResource BooleanToVisibility}}">
                                 <TextBlock Margin="24,16,24,8" FontSize="14" FontWeight="Medium" Foreground="{DynamicResource PrimaryBrush}"
                                            Text="{Binding OpenMeteoSectionTitle}" />
-                                <Border Padding="24,12" Background="Transparent" Cursor="Hand">
-                                    <Border.InputBindings>
-                                        <MouseBinding Gesture="LeftClick" Command="{Binding OpenWeatherModelsCommand}" />
-                                    </Border.InputBindings>
+                                <Border Padding="24,12" Background="Transparent" Cursor="Hand"
+                                    m:Press.Feedback="Ripple" m:Press.Command="{Binding OpenWeatherModelsCommand}">
                                     <StackPanel>
                                         <TextBlock Style="{StaticResource TitleMediumText}" FontWeight="Normal" Text="{Binding WeatherModelsTitle}" />
                                         <TextBlock Margin="0,8,0,0" Style="{StaticResource BodyMediumText}" TextWrapping="Wrap"
@@ -382,10 +391,8 @@
                                     <StackPanel>
                                         <Border Height="1" Background="{DynamicResource OutlineVariantBrush}"
                                                 Visibility="{Binding HasDividerBefore, Converter={StaticResource BooleanToVisibility}}" />
-                                        <Border Padding="24,12" Background="Transparent" Cursor="Hand">
-                                            <Border.InputBindings>
-                                                <MouseBinding Gesture="LeftClick" Command="{Binding ToggleCommand}" />
-                                            </Border.InputBindings>
+                                        <Border Padding="24,12" Background="Transparent" Cursor="Hand"
+                                            m:Press.Feedback="Ripple" m:Press.Command="{Binding ToggleCommand}">
                                             <DockPanel>
                                                 <CheckBox DockPanel.Dock="Right" Margin="16,0,0,0" VerticalAlignment="Center" Style="{StaticResource Switch}"
                                                           IsChecked="{Binding IsEnabled}" IsHitTestVisible="False" AutomationProperties.Name="{Binding Name}" />
@@ -471,10 +478,8 @@
                         <ItemsControl ItemsSource="{Binding Entries}" Focusable="False">
                             <ItemsControl.ItemTemplate>
                                 <DataTemplate>
-                                    <Border Padding="24,12" Background="Transparent" Cursor="Hand">
-                                        <Border.InputBindings>
-                                            <MouseBinding Gesture="LeftClick" Command="{Binding ClickCommand}" />
-                                        </Border.InputBindings>
+                                    <Border Padding="24,12" Background="Transparent" Cursor="Hand"
+                                        m:Press.Feedback="Ripple" m:Press.Command="{Binding ClickCommand}">
                                         <DockPanel>
                                             <Viewbox DockPanel.Dock="Left" Width="24" Height="24" Margin="0,0,16,0" VerticalAlignment="Center">
                                                 <Canvas Width="{Binding IconViewport}" Height="{Binding IconViewport}" FlowDirection="LeftToRight">
@@ -507,7 +512,8 @@
                         <ItemsControl ItemsSource="{Binding Items}" Focusable="False">
                             <ItemsControl.ItemTemplate>
                                 <DataTemplate>
-                                    <Border Padding="24,16" Background="Transparent">
+                                    <Border Padding="24,16" Background="Transparent"
+                                        m:Press.Feedback="Ripple" m:Press.Command="{Binding ClickCommand}">
                                         <Border.Style>
                                             <Style TargetType="Border">
                                                 <Style.Triggers>
@@ -517,9 +523,6 @@
                                                 </Style.Triggers>
                                             </Style>
                                         </Border.Style>
-                                        <Border.InputBindings>
-                                            <MouseBinding Gesture="LeftClick" Command="{Binding ClickCommand}" />
-                                        </Border.InputBindings>
                                         <DockPanel>
                                             <Viewbox DockPanel.Dock="Right" Width="24" Height="24" Margin="16,0,0,0" VerticalAlignment="Center"
                                                      AutomationProperties.Name="{Binding HelpText}"
@@ -579,10 +582,8 @@
                                 <ItemsControl.ItemTemplate>
                                     <DataTemplate>
                                         <StackPanel>
-                                            <Border Padding="24,12" Background="Transparent" Cursor="Hand">
-                                                <Border.InputBindings>
-                                                    <MouseBinding Gesture="LeftClick" Command="{Binding OpenCommand}" />
-                                                </Border.InputBindings>
+                                            <Border Padding="24,12" Background="Transparent" Cursor="Hand"
+                                                m:Press.Feedback="Ripple" m:Press.Command="{Binding OpenCommand}">
                                                 <StackPanel>
                                                     <TextBlock Style="{StaticResource TitleMediumText}" FontWeight="Normal" Text="{Binding Title}" />
                                                     <TextBlock Margin="0,4,0,0" Style="{StaticResource BodyMediumText}" Text="{Binding Summary}" />
@@ -749,16 +750,8 @@
         <!-- A message at the bottom, with its optional action. -->
         <Border Grid.Row="1" MaxWidth="560" Margin="16" Padding="16,4,8,4" HorizontalAlignment="Center" VerticalAlignment="Bottom"
                 CornerRadius="4" Background="{DynamicResource InverseSurfaceBrush}"
-                DataContext="{Binding Snackbar}">
-            <Border.Style>
-                <Style TargetType="Border">
-                    <Style.Triggers>
-                        <DataTrigger Binding="{Binding}" Value="{x:Null}">
-                            <Setter Property="Visibility" Value="Collapsed" />
-                        </DataTrigger>
-                    </Style.Triggers>
-                </Style>
-            </Border.Style>
+                Visibility="Collapsed" DataContext="{x:Null}"
+                m:Presence.Item="{Binding DataContext.Snackbar, RelativeSource={RelativeSource AncestorType=Window}}">
             <DockPanel MinHeight="40">
                 <Button DockPanel.Dock="Right" Margin="8,0,0,0" Command="{Binding ActionCommand}" Content="{Binding ActionText}">
                     <Button.Style>
@@ -778,19 +771,12 @@
         </Border>
 
         <!-- The open dialog. A click outside it cancels it. -->
-        <Grid x:Name="DialogHost" Grid.RowSpan="2" DataContext="{Binding Dialog}" Focusable="True" KeyboardNavigation.TabNavigation="Cycle">
+        <Grid x:Name="DialogHost" Grid.RowSpan="2" Focusable="True" KeyboardNavigation.TabNavigation="Cycle" Visibility="Collapsed"
+              DataContext="{x:Null}"
+              m:Presence.Item="{Binding DataContext.Dialog, RelativeSource={RelativeSource AncestorType=Window}}">
             <Grid.InputBindings>
                 <KeyBinding Key="Escape" Command="{Binding CancelCommand}" />
             </Grid.InputBindings>
-            <Grid.Style>
-                <Style TargetType="Grid">
-                    <Style.Triggers>
-                        <DataTrigger Binding="{Binding}" Value="{x:Null}">
-                            <Setter Property="Visibility" Value="Collapsed" />
-                        </DataTrigger>
-                    </Style.Triggers>
-                </Style>
-            </Grid.Style>
             <Border Background="{DynamicResource ScrimBrush}">
                 <Border.InputBindings>
                     <MouseBinding Gesture="LeftClick" Command="{Binding CancelCommand}" />

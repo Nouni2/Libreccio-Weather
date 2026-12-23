@@ -633,17 +633,22 @@ public sealed class OpenMeteoService : IWeatherSource, IHttpSource
     }
 
     /// <summary>
-    /// The models chosen for the location, or the best match when none is saved. Unknown model names are skipped.
+    /// The models chosen for the location, or the best match when none is saved. Unknown model names are skipped, and
+    /// the best match takes their place when no other is left, such as after Open-Meteo discontinued the only one.
     /// </summary>
     public static IReadOnlyList<OpenMeteoWeatherModel> GetWeatherModels(Location location)
     {
         if (location.Parameters.TryGetValue(Id, out IReadOnlyDictionary<string, string>? parameters)
             && parameters.TryGetValue("weatherModels", out string? models))
         {
-            return models.Split(',')
+            List<OpenMeteoWeatherModel> known = models.Split(',')
                 .Select(OpenMeteoWeatherModel.GetInstance)
                 .OfType<OpenMeteoWeatherModel>()
                 .ToList();
+            if (known.Count > 0)
+            {
+                return known;
+            }
         }
 
         return [OpenMeteoWeatherModel.BestMatch];

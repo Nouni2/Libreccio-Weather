@@ -2,7 +2,7 @@
 
 ## Weather artwork and backgrounds
 
-The weather icons in `assets/weather/` are the static artwork distributed by Breezy Weather, originating from Geometric Weather. The background gradients in `app/Theme/WeatherBackgrounds.xaml` reproduce Breezy Weather's weather-view resources.
+The weather icons in `assets/weather/` are the artwork and animations distributed by Breezy Weather, originating from Geometric Weather. The background gradients in `app/Theme/WeatherBackgrounds.xaml` reproduce Breezy Weather's weather-view resources.
 
 These resources are distributed under the GNU Lesser General Public License version 3. The license text is included in [assets/weather/LICENCE.md](../assets/weather/LICENCE.md); the incorporated GNU General Public License version 3 is in [LICENCE.md](../LICENCE.md).
 

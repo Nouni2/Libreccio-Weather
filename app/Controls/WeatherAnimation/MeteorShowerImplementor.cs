@@ -81,6 +81,9 @@ public sealed class MeteorShowerImplementor : WeatherAnimationImplementor
         _lastRotation3D = InitialRotation3D;
     }
 
+    // Stars only twinkle, only meteors need to be smooth.
+    public override int PreferredFrameRate => Array.Exists(_meteors, meteor => meteor.IsFlying) ? FrameRateHigh : FrameRateLow;
+
     public override void UpdateData(int[] canvasSizes, long interval, float rotation2D, float rotation3D)
     {
         foreach (Meteor meteor in _meteors)
@@ -159,6 +162,8 @@ public sealed class MeteorShowerImplementor : WeatherAnimationImplementor
         public float Right { get; private set; }
 
         public float Bottom { get; private set; }
+
+        public bool IsFlying => _y <= _canvasSize;
 
         public void Update(long interval, float deltaRotation3D)
         {

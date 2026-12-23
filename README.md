@@ -9,7 +9,7 @@
 [![.NET 10](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 [![WPF](https://img.shields.io/badge/UI-WPF-512BD4)](https://learn.microsoft.com/dotnet/desktop/wpf/)
 [![Licence](https://img.shields.io/github/license/Nouni2/Libreccio-Weather)](LICENCE.md)
-[![Release v0.6.0](https://img.shields.io/badge/release-v0.6.0-red)](https://github.com/Nouni2/Libreccio-Weather/releases/tag/v0.6.0)
+[![Release v0.7.0](https://img.shields.io/badge/release-v0.7.0-red)](https://github.com/Nouni2/Libreccio-Weather/releases/tag/v0.7.0)
 
 #### Libreccio Weather is an unofficial Windows port of [Breezy Weather](https://github.com/breezy-weather/breezy-weather), free and open source.
 
@@ -17,7 +17,7 @@
 
 ## Download
 
-Download `0.6.0` from its [GitHub release](https://github.com/Nouni2/Libreccio-Weather/releases/tag/v0.6.0).
+Download `0.7.0` from its [GitHub release](https://github.com/Nouni2/Libreccio-Weather/releases/tag/v0.7.0).
 
 Libreccio Weather is developed and tested on Windows 11. Solar calculations require an x64 process.
 
@@ -78,9 +78,9 @@ The main window uses the selected location's meteorological season for its icon,
 
 ## Scope
 
-In `0.6.0`, you get light and dark themes and forecasts from Open-Meteo, Bright Sky in Germany, Météo-France, MET Norway and the U.S. National Weather Service. NCEI supplies temperature normals. All 17 ClimWeb sources supply alerts, and six also supply temperature normals.
+In `0.7.0`, you get light and dark themes and forecasts from Open-Meteo, Bright Sky in Germany, Météo-France, MET Norway and the U.S. National Weather Service. NCEI supplies temperature normals. All 17 ClimWeb sources supply alerts, and six also supply temperature normals.
 
-Startup is manual. See the [roadmap](ROADMAP.md) for automatic location detection and Windows weather notifications.
+The app can launch when you sign in to Windows. See the [roadmap](ROADMAP.md) for automatic location detection and Windows weather notifications.
 
 The bundled solar DLL requires x64; you cannot use it in an ARM64 process.
 

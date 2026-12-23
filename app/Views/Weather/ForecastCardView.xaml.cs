@@ -39,7 +39,7 @@ public partial class ForecastCardView : UserControl
             if (DataContext is ForecastCardViewModel card)
             {
                 // Columns are only scrolled while they keep their minimum width.
-                ForecastScroller.ScrollToHorizontalOffset(card.InitialIndex * card.MinColumnWidth);
+                ForecastScroller.ScrollToHorizontalOffset(card.InitialIndex * ForecastColumnsPanel.ScaledColumnWidth(this, card.MinColumnWidth));
             }
         };
 
@@ -57,7 +57,7 @@ public partial class ForecastCardView : UserControl
             Attach(DataContext as ForecastCardViewModel);
             if (DataContext is ForecastCardViewModel card)
             {
-                ForecastScroller.ScrollToHorizontalOffset(card.InitialIndex * card.MinColumnWidth);
+                ForecastScroller.ScrollToHorizontalOffset(card.InitialIndex * ForecastColumnsPanel.ScaledColumnWidth(this, card.MinColumnWidth));
             }
 
             if (_firstChart is { } chart)

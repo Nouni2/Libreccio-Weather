@@ -30,6 +30,13 @@ public static class RefreshRate
     private const uint MonitorDefaultToNearest = 2;
     private const int EnumCurrentSettings = -1;
 
+    // One click starts several animations, so what Windows said is kept for a second; a changed rate shows after that.
+    private const long CacheDuration = 1000;
+
+    private static IntPtr _cachedMonitor;
+    private static int? _cachedRate;
+    private static long _cachedAt;
+
     /// <summary>
     /// Whether animations follow the monitor's refresh rate. When off, they keep WPF's 60 frames per second.
     /// </summary>
@@ -47,8 +54,26 @@ public static class RefreshRate
         }
 
         IntPtr monitor = MonitorFromWindow(source.Handle, MonitorDefaultToNearest);
+        if (monitor == IntPtr.Zero)
+        {
+            return null;
+        }
+
+        long now = Environment.TickCount64;
+        if (monitor != _cachedMonitor || now - _cachedAt >= CacheDuration)
+        {
+            _cachedRate = Read(monitor);
+            _cachedMonitor = monitor;
+            _cachedAt = now;
+        }
+
+        return _cachedRate;
+    }
+
+    private static int? Read(IntPtr monitor)
+    {
         var monitorInfo = new MonitorInfoEx { Size = Marshal.SizeOf<MonitorInfoEx>() };
-        if (monitor == IntPtr.Zero || !GetMonitorInfo(monitor, ref monitorInfo))
+        if (!GetMonitorInfo(monitor, ref monitorInfo))
         {
             return null;
         }

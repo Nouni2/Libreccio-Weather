@@ -23,6 +23,7 @@ using LibreccioWeather.Core.Sources.BrightSky;
 using LibreccioWeather.Core.Sources.OpenMeteo;
 using LibreccioWeather.Core.Units;
 using LibreccioWeather.Diagnostics;
+using LibreccioWeather.Startup;
 using LibreccioWeather.ViewModels.RefreshErrors;
 
 namespace LibreccioWeather.ViewModels.Settings;
@@ -211,7 +212,24 @@ public static class SettingsPages
             Strings.Get("settings_disabled"),
             settings.IgnoreUpdatesWhenBatteryLow,
             value => settings.IgnoreUpdatesWhenBatteryLow = value,
-            isEnabled: settings.UpdateInterval != UpdateInterval.Never,
+            isEnabled: settings.UpdateInterval != UpdateInterval.Never);
+
+        // When Windows refuses the change, the switch goes back to what Windows has.
+        SwitchPreference? launchAtStartup = null;
+        launchAtStartup = new SwitchPreference(
+            Strings.Get("launch_at_startup"),
+            Strings.Get("settings_enabled"),
+            Strings.Get("settings_disabled"),
+            LaunchAtStartup.IsEnabled,
+            value =>
+            {
+                settings.IsLaunchAtStartupPromptAlreadyAsked = true;
+                if (!LaunchAtStartup.SetEnabled(value))
+                {
+                    main.ShowSnackbar(Strings.Get("launch_at_startup_failed"));
+                    launchAtStartup!.IsChecked = LaunchAtStartup.IsEnabled;
+                }
+            },
             isLast: true);
 
         ListPreference? refreshRate = null;
@@ -264,6 +282,8 @@ public static class SettingsPages
             refreshRate,
             SeparatorPreference.Small,
             batteryLow,
+            SeparatorPreference.Small,
+            launchAtStartup,
             SeparatorPreference.Large,
             new SectionHeaderPreference(Strings.Get("settings_background_updates_section_troubleshoot")),
             new ClickablePreference(

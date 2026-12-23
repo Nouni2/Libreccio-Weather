@@ -69,4 +69,13 @@ internal static class TextScale
             return scale != 1f ? 1f + (Math.Abs(scale - 1f) / 2f * (scale > 1f ? 1f : -1f)) : scale;
         }
     }
+
+    /// <summary>
+    /// A size times <see cref="FontScaleToApply"/>, in whole physical pixels at a display scale.
+    /// </summary>
+    public static double ScaleToWholePixels(double size, double displayScale)
+    {
+        float scaled = (float)Math.Floor(size * displayScale + 0.5) * FontScaleToApply;
+        return Math.Floor(scaled + 0.5) / displayScale;
+    }
 }

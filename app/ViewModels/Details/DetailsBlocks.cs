@@ -74,6 +74,7 @@ public sealed record DetailsHeaderItem(
     bool SubtextIsVariant = false,
     Color? Dot = null,
     string? WeatherIcon = null,
+    bool AnimatesWeatherIcon = false,
     string? WeatherText = null,
     bool ShowWeather = false,
     DetailsLabel? Description = null);

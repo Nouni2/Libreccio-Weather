@@ -24,8 +24,10 @@ namespace LibreccioWeather.Localization;
 /// </summary>
 internal static class SystemStrings
 {
-    // MB_GetString takes a dialog button id minus one; IDCANCEL is 2.
+    // MB_GetString takes a dialog button id minus one; IDCANCEL is 2, IDYES 6 and IDNO 7.
     private const uint CancelButton = 1;
+    private const uint YesButton = 5;
+    private const uint NoButton = 6;
 
     private const uint ScMinimize = 0xF020;
     private const uint ScMaximize = 0xF030;
@@ -33,6 +35,10 @@ internal static class SystemStrings
     private const uint MfByCommand = 0x00000000;
 
     public static string Cancel => GetButtonText(CancelButton);
+
+    public static string Yes => GetButtonText(YesButton);
+
+    public static string No => GetButtonText(NoButton);
 
     public static string Minimize(IntPtr window) => GetSystemMenuText(window, ScMinimize);
 
@@ -43,7 +49,12 @@ internal static class SystemStrings
     private static string GetButtonText(uint button)
     {
         IntPtr text = MB_GetString(button);
-        return text == IntPtr.Zero ? "" : Marshal.PtrToStringUni(text) ?? "";
+        string label = text == IntPtr.Zero ? "" : Marshal.PtrToStringUni(text) ?? "";
+
+        // Access keys are marked by "&", as in "&Yes", or follow in parentheses where the script has no such letter,
+        // as in "はい(&Y)".
+        int suffix = label.IndexOf("(&", StringComparison.Ordinal);
+        return (suffix > 0 ? label[..suffix] : label).Replace("&", "").Trim();
     }
 
     // The window's system menu holds Windows' names for its commands, such as "Mi&nimize", with an access key marked by

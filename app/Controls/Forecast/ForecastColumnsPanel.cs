@@ -17,6 +17,7 @@
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Media;
+using LibreccioWeather.Display;
 using Size = System.Windows.Size;
 
 namespace LibreccioWeather.Controls.Forecast;
@@ -36,6 +37,9 @@ public sealed class ForecastColumnsPanel : Panel
         nameof(AvailableWidth), typeof(double), typeof(ForecastColumnsPanel),
         new FrameworkPropertyMetadata(0.0, FrameworkPropertyMetadataOptions.AffectsMeasure));
 
+    /// <summary>
+    /// The minimum width before the text size is applied.
+    /// </summary>
     public double MinColumnWidth
     {
         get => (double)GetValue(MinColumnWidthProperty);
@@ -80,6 +84,16 @@ public sealed class ForecastColumnsPanel : Panel
         return finalSize;
     }
 
+    /// <summary>
+    /// A column's minimum width with the text size applied, on the element's monitor. Layout rounds each column's
+    /// position and width separately, so a width of a fraction of a pixel would leave gaps between columns, which cut
+    /// the curves drawn across them.
+    /// </summary>
+    public static double ScaledColumnWidth(Visual element, double minColumnWidth)
+    {
+        return TextScale.ScaleToWholePixels(minColumnWidth, VisualTreeHelper.GetDpi(element).DpiScaleX);
+    }
+
     private double[] ColumnWidths()
     {
         int count = InternalChildren.Count;
@@ -89,9 +103,10 @@ public sealed class ForecastColumnsPanel : Panel
             return widths;
         }
 
-        if (count * MinColumnWidth > AvailableWidth)
+        double minWidth = ScaledColumnWidth(this, MinColumnWidth);
+        if (count * minWidth > AvailableWidth)
         {
-            Array.Fill(widths, MinColumnWidth);
+            Array.Fill(widths, minWidth);
             return widths;
         }
 

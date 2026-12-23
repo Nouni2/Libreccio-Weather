@@ -28,6 +28,22 @@ namespace LibreccioWeather.Controls.WeatherAnimation;
 /// </summary>
 public abstract class WeatherAnimationImplementor
 {
+    /// <summary>
+    /// For fast moving elements, such as rain drops, which follow the monitor.
+    /// </summary>
+    protected const int FrameRateHigh = 60;
+
+    /// <summary>
+    /// For elements moving by less than a pixel per frame at this rate, such as clouds or stars.
+    /// </summary>
+    public const int FrameRateLow = 30;
+
+    /// <summary>
+    /// Lowest frame rate, in frames per second, at which the animation looks fluid in its current state. It depends on
+    /// the last <see cref="UpdateData"/>.
+    /// </summary>
+    public virtual int PreferredFrameRate => FrameRateHigh;
+
     public abstract void UpdateData(int[] canvasSizes, long interval, float rotation2D, float rotation3D);
 
     public abstract void Draw(int[] canvasSizes, AnimationCanvas canvas, float scrollRate, float rotation2D, float rotation3D);

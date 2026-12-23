@@ -118,6 +118,16 @@ public sealed class SettingsManager
     }
 
     /// <summary>
+    /// Whether the question about launching at startup was answered, after which it is not asked again. The choice
+    /// itself is kept by Windows.
+    /// </summary>
+    public bool IsLaunchAtStartupPromptAlreadyAsked
+    {
+        get => _config.GetBoolean("launch_at_startup_prompt", false);
+        set => _config.PutBoolean("launch_at_startup_prompt", value);
+    }
+
+    /// <summary>
     /// Unix time in milliseconds.
     /// </summary>
     public long AppUpdateCheckLastTimestamp

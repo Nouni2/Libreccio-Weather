@@ -17,6 +17,7 @@
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:l="clr-namespace:LibreccioWeather.Localization"
+             xmlns:m="clr-namespace:LibreccioWeather.Motion"
              xmlns:c="clr-namespace:LibreccioWeather.Controls"
              xmlns:s="clr-namespace:LibreccioWeather.ViewModels.Settings"
              xmlns:about="clr-namespace:LibreccioWeather.ViewModels.About">
@@ -63,9 +64,10 @@
         </DataTemplate>
 
         <DataTemplate DataType="{x:Type s:SectionHeaderPreference}">
-            <TextBlock Margin="{StaticResource NormalMargin}" FontSize="14" FontWeight="SemiBold"
-                       Foreground="{DynamicResource PrimaryBrush}" Text="{Binding Title}"
-                       Visibility="{Binding IsVisible, Converter={StaticResource BooleanToVisibility}}" />
+            <m:FoldPanel IsOpen="{Binding IsVisible}">
+                <TextBlock Margin="{StaticResource NormalMargin}" FontSize="14" FontWeight="SemiBold"
+                           Foreground="{DynamicResource PrimaryBrush}" Text="{Binding Title}" />
+            </m:FoldPanel>
         </DataTemplate>
 
         <DataTemplate DataType="{x:Type s:SeparatorPreference}">
@@ -73,9 +75,9 @@
         </DataTemplate>
 
         <DataTemplate DataType="{x:Type s:ClickablePreference}">
-            <Border Style="{StaticResource PreferenceCard}">
+            <Border Style="{StaticResource PreferenceCard}"
+                m:Press.Feedback="Card" m:Press.Command="{Binding ClickCommand}">
                 <Border.InputBindings>
-                    <MouseBinding Gesture="LeftClick" Command="{Binding ClickCommand}" />
                     <KeyBinding Key="Enter" Command="{Binding ClickCommand}" />
                     <KeyBinding Key="Space" Command="{Binding ClickCommand}" />
                 </Border.InputBindings>
@@ -100,9 +102,9 @@
         </DataTemplate>
 
         <DataTemplate DataType="{x:Type s:ListPreference}">
-            <Border Style="{StaticResource PreferenceCard}">
+            <Border Style="{StaticResource PreferenceCard}"
+                m:Press.Feedback="Card" m:Press.Command="{Binding OpenCommand}">
                 <Border.InputBindings>
-                    <MouseBinding Gesture="LeftClick" Command="{Binding OpenCommand}" />
                     <KeyBinding Key="Enter" Command="{Binding OpenCommand}" />
                     <KeyBinding Key="Space" Command="{Binding OpenCommand}" />
                 </Border.InputBindings>
@@ -127,9 +129,9 @@
         </DataTemplate>
 
         <DataTemplate DataType="{x:Type s:EditTextPreference}">
-            <Border Style="{StaticResource PreferenceCard}">
+            <Border Style="{StaticResource PreferenceCard}"
+                m:Press.Feedback="Card" m:Press.Command="{Binding OpenCommand}">
                 <Border.InputBindings>
-                    <MouseBinding Gesture="LeftClick" Command="{Binding OpenCommand}" />
                     <KeyBinding Key="Enter" Command="{Binding OpenCommand}" />
                     <KeyBinding Key="Space" Command="{Binding OpenCommand}" />
                 </Border.InputBindings>
@@ -138,9 +140,9 @@
         </DataTemplate>
 
         <DataTemplate DataType="{x:Type s:TimePickerPreference}">
-            <Border Style="{StaticResource PreferenceCard}">
+            <Border Style="{StaticResource PreferenceCard}"
+                m:Press.Feedback="Card" m:Press.Command="{Binding OpenCommand}">
                 <Border.InputBindings>
-                    <MouseBinding Gesture="LeftClick" Command="{Binding OpenCommand}" />
                     <KeyBinding Key="Enter" Command="{Binding OpenCommand}" />
                     <KeyBinding Key="Space" Command="{Binding OpenCommand}" />
                 </Border.InputBindings>
@@ -149,9 +151,9 @@
         </DataTemplate>
 
         <DataTemplate DataType="{x:Type s:SwitchPreference}">
-            <Border Style="{StaticResource PreferenceCard}">
+            <Border Style="{StaticResource PreferenceCard}"
+                m:Press.Feedback="Card" m:Press.Command="{Binding ToggleCommand}">
                 <Border.InputBindings>
-                    <MouseBinding Gesture="LeftClick" Command="{Binding ToggleCommand}" />
                     <KeyBinding Key="Enter" Command="{Binding ToggleCommand}" />
                     <KeyBinding Key="Space" Command="{Binding ToggleCommand}" />
                 </Border.InputBindings>
@@ -164,35 +166,38 @@
         </DataTemplate>
 
         <DataTemplate DataType="{x:Type s:SliderPreference}">
-            <Border Style="{StaticResource PreferenceCard}" Cursor="Arrow">
-                <StackPanel>
-                    <DockPanel>
-                        <StackPanel DockPanel.Dock="Right" Margin="16,0,0,0" Orientation="Horizontal" VerticalAlignment="Center">
-                            <TextBox x:Name="Field" Style="{StaticResource NumberField}" Text="{Binding ValueText}"
-                                     IsEnabled="{Binding IsEnabled}" AutomationProperties.Name="{Binding Title}">
-                                <TextBox.InputBindings>
-                                    <KeyBinding Key="Enter" Command="{Binding CommitTextCommand}"
-                                                CommandParameter="{Binding Text, ElementName=Field}" />
-                                </TextBox.InputBindings>
-                            </TextBox>
-                            <TextBlock Margin="8,0,0,0" VerticalAlignment="Center" Style="{StaticResource BodyMediumText}" Text="{Binding UnitText}" />
-                            <Button Margin="8,0,0,0" Style="{StaticResource CompactIconButton}" Command="{Binding ResetCommand}"
-                                    IsEnabled="{Binding IsEnabled}"
-                                    ToolTip="{l:Translate action_reset_to_default}" AutomationProperties.Name="{l:Translate action_reset_to_default}">
-                                <ContentControl Style="{StaticResource Icon24}" Tag="{StaticResource IconRestore}" />
-                            </Button>
-                        </StackPanel>
-                        <TextBlock VerticalAlignment="Center" Style="{StaticResource TitleMediumText}" FontWeight="Normal"
-                                   TextWrapping="Wrap" Text="{Binding Title}" />
-                    </DockPanel>
-                    <!-- The delay keeps the settings file from being written at every step of a drag. -->
-                    <c:MaterialSlider Margin="0,12,0,0" Style="{StaticResource AppSlider}"
-                                      Minimum="{Binding SliderMinimum}" Maximum="{Binding SliderMaximum}" StopValue="{Binding Recommended}"
-                                      SmallChange="10" LargeChange="100"
-                                      Value="{Binding SliderValue, Delay=250}" IsEnabled="{Binding IsEnabled}"
-                                      AutomationProperties.Name="{Binding Title}" />
-                </StackPanel>
-            </Border>
+            <!-- The fold shows and hides the card, in place of the card style's own visibility. -->
+            <m:FoldPanel IsOpen="{Binding IsVisible}">
+                <Border Style="{StaticResource PreferenceCard}" Cursor="Arrow" Visibility="Visible">
+                    <StackPanel>
+                        <DockPanel>
+                            <StackPanel DockPanel.Dock="Right" Margin="16,0,0,0" Orientation="Horizontal" VerticalAlignment="Center">
+                                <TextBox x:Name="Field" Style="{StaticResource NumberField}" Text="{Binding ValueText}"
+                                         IsEnabled="{Binding IsEnabled}" AutomationProperties.Name="{Binding Title}">
+                                    <TextBox.InputBindings>
+                                        <KeyBinding Key="Enter" Command="{Binding CommitTextCommand}"
+                                                    CommandParameter="{Binding Text, ElementName=Field}" />
+                                    </TextBox.InputBindings>
+                                </TextBox>
+                                <TextBlock Margin="8,0,0,0" VerticalAlignment="Center" Style="{StaticResource BodyMediumText}" Text="{Binding UnitText}" />
+                                <Button Margin="8,0,0,0" Style="{StaticResource CompactIconButton}" Command="{Binding ResetCommand}"
+                                        IsEnabled="{Binding IsEnabled}"
+                                        ToolTip="{l:Translate action_reset_to_default}" AutomationProperties.Name="{l:Translate action_reset_to_default}">
+                                    <ContentControl Style="{StaticResource Icon24}" Tag="{StaticResource IconRestore}" />
+                                </Button>
+                            </StackPanel>
+                            <TextBlock VerticalAlignment="Center" Style="{StaticResource TitleMediumText}" FontWeight="Normal"
+                                       TextWrapping="Wrap" Text="{Binding Title}" />
+                        </DockPanel>
+                        <!-- The delay keeps the settings file from being written at every step of a drag. -->
+                        <c:MaterialSlider Margin="0,12,0,0" Style="{StaticResource AppSlider}"
+                                          Minimum="{Binding SliderMinimum}" Maximum="{Binding SliderMaximum}" StopValue="{Binding Recommended}"
+                                          SmallChange="10" LargeChange="100"
+                                          Value="{Binding SliderValue, Delay=250}" IsEnabled="{Binding IsEnabled}"
+                                          AutomationProperties.Name="{Binding Title}" />
+                    </StackPanel>
+                </Border>
+            </m:FoldPanel>
         </DataTemplate>
     </UserControl.Resources>
 

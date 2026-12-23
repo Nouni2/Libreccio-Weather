@@ -1,5 +1,37 @@
 # Changelog
 
+## [0.7.0] - 2026-12-23
+
+### Added
+
+- Launch at startup: the app asks once whether to launch when you sign in to Windows, and Settings → Background updates has the switch. When the tray icon is on, the app starts in the tray without opening its window.
+- Date format setting in Settings → Appearance: the language's own format, or one of six formats such as 31/12/2026, 12/31/2026 and 2026-12-31.
+- Animations on presses and transitions: ripples, buttons and cards that spring back, sliding switches, chart buttons that change shape, and transitions between screens, dialogs, messages and menus. They follow Windows' animation effects setting.
+- On the detail screens' Conditions page, the day and night weather icons play Breezy Weather's animations when clicked or pointed at, and clicking the weather text shows it in full.
+- Open-Meteo weather models: NCEP RRFS for North America and the contiguous United States, and DWD's native ICON, AICON and ICON D2 RUC models.
+
+### Changed
+
+- Forecast tooltips are off by default. The switch is in Settings → Appearance → Interface.
+- Cards and list rows act when the mouse button is released instead of when it is pressed.
+- Cloud and star backgrounds are drawn about 30 times a second instead of at the monitor's refresh rate, except during lightning and meteors.
+- The window opens once the first location's saved weather is read, without waiting for the other locations.
+- The released executable is compiled ahead of time.
+- The precipitation card's chart starts below its description, and its height follows Windows' text size.
+- GeoSphere's AROME Austria model is replaced by C-LAEF Austria in the Open-Meteo weather models.
+- Translations are updated from Breezy Weather 6.2.3.
+
+### Removed
+
+- Open-Meteo weather models BOM ACCESS Global, NCEP HRRR, NCEP NAM and KMA's three models. A location that used only removed models uses the best match.
+
+### Fixed
+
+- Bright Sky's hourly pressure is shown.
+- Current conditions from the National Weather Service are shown in Guam and the Northern Mariana Islands, where every observation was rejected as outdated. Elsewhere, observations are outdated after two hours, without the location's time zone offset added.
+- Forecast curves have no gaps between columns at display scales such as 150 %.
+- Long weather text on the detail screens' Conditions page wraps to two lines instead of being cut off.
+
 ## [0.6.0] - 2026-11-14
 
 ### Added
