@@ -21,6 +21,7 @@ using LibreccioWeather.Core.Background;
 using LibreccioWeather.Core.Database;
 using LibreccioWeather.Core.Localization;
 using LibreccioWeather.Core.Locations;
+using LibreccioWeather.Core.Notifications;
 using LibreccioWeather.Core.Refresh;
 using LibreccioWeather.Core.Settings;
 using LibreccioWeather.Core.Settings.Options;
@@ -243,6 +244,16 @@ public sealed partial class MainViewModel : ObservableObject
     /// Checks for new releases of the app; set once the app has started.
     /// </summary>
     public Updates.AppUpdateChecker? UpdateChecker { get; set; }
+
+    /// <summary>
+    /// The app's notifications in Windows, whose settings can block them.
+    /// </summary>
+    public LibreccioWeather.Notifications.WindowsNotifications? WindowsNotifications { get; init; }
+
+    /// <summary>
+    /// Sends the app's notifications, for the main screen's refresh and the samples of the debug settings.
+    /// </summary>
+    public LibreccioWeather.Notifications.WeatherNotifications? WeatherNotifications { get; init; }
 
     public string RegionCode => _regionCode;
 
@@ -680,6 +691,43 @@ public sealed partial class MainViewModel : ObservableObject
     }
 
     /// <summary>
+    /// Does what a clicked notification asks: opens its location, or the first one when it names none, its alerts or the
+    /// errors of a failed update, or stops the notifications of new releases. A location deleted since leaves the screen
+    /// as it is.
+    /// </summary>
+    public void OpenFromNotification(NotificationArguments arguments)
+    {
+        switch (arguments.Action)
+        {
+            case NotificationAction.ShowUpdateErrors:
+                LibreccioWeather.Notifications.UpdateErrorFile.Open();
+                return;
+            case NotificationAction.StopAppUpdates:
+                // The location list offers the checks until its question is answered, which this does.
+                _settings.IsAppUpdateCheckPromptAlreadyAsked = true;
+                _settings.IsAppUpdateCheckEnabled = false;
+                _settings.IsAppUpdateCheckStoppedFromNotification = true;
+                RebuildOpenScreens();
+                return;
+        }
+
+        Location? location = arguments.LocationId is { } id
+            ? _locations.FirstOrDefault(item => item.FormattedId == id)
+            : _locations.FirstOrDefault();
+        if (location is null)
+        {
+            return;
+        }
+
+        CloseDialog();
+        ShowLocation(location);
+        if (arguments.Action == NotificationAction.ShowAlerts)
+        {
+            OpenAlerts(location, arguments.AlertId);
+        }
+    }
+
+    /// <summary>
     /// Runs the background update job now, choosing its locations as a scheduled run does. Nothing starts while it is
     /// already running.
     /// </summary>
@@ -928,7 +976,10 @@ public sealed partial class MainViewModel : ObservableObject
         RebuildOpenScreens();
     }
 
-    private void RebuildOpenScreens()
+    /// <summary>
+    /// Builds every open screen but the main one again, for settings changed elsewhere than on their own screen.
+    /// </summary>
+    public void RebuildOpenScreens()
     {
         List<ObservableObject> screens = [.. _backStack.Reverse().Select(Rebuilt)];
         _backStack.Clear();

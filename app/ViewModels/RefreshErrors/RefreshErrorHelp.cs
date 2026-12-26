@@ -15,11 +15,11 @@
  */
 
 using System.ComponentModel;
-using System.Diagnostics;
 using CommunityToolkit.Mvvm.ComponentModel;
 using LibreccioWeather.Core.Localization;
 using LibreccioWeather.Core.Refresh;
 using LibreccioWeather.Core.Sources;
+using LibreccioWeather.Updates;
 using LibreccioWeather.ViewModels.Locations;
 using LibreccioWeather.ViewModels.Settings;
 
@@ -31,7 +31,7 @@ namespace LibreccioWeather.ViewModels.RefreshErrors;
 public static class RefreshErrorHelp
 {
     // Windows' location privacy page, where location access is allowed for the device and for desktop apps.
-    private const string LocationSettingsUri = "ms-settings:privacy-location";
+    private const string LocationSettingsPage = "privacy-location";
 
     public static string GetShortMessage(RefreshErrorType error)
     {
@@ -214,13 +214,6 @@ public static class RefreshErrorHelp
 
     private static void OpenLocationSettings()
     {
-        try
-        {
-            using Process? process = Process.Start(new ProcessStartInfo(LocationSettingsUri) { UseShellExecute = true });
-        }
-        catch (Win32Exception exception)
-        {
-            Trace.TraceWarning("Could not open {0}: {1}", LocationSettingsUri, exception.Message);
-        }
+        LinkOpener.OpenWindowsSettings(LocationSettingsPage);
     }
 }

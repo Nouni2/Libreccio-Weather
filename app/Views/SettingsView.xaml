@@ -63,6 +63,16 @@
             </StackPanel>
         </DataTemplate>
 
+        <!-- The same on a card in the primary container color. -->
+        <DataTemplate x:Key="ProminentPreferenceText">
+            <StackPanel VerticalAlignment="Center">
+                <TextBlock Style="{StaticResource TitleMediumText}" FontWeight="Normal" TextWrapping="Wrap"
+                           Foreground="{DynamicResource OnPrimaryContainerBrush}" Text="{Binding Title}" />
+                <TextBlock Margin="0,8,0,0" Style="{StaticResource BodyMediumText}"
+                           Foreground="{DynamicResource OnPrimaryContainerBrush}" Text="{Binding Summary}" />
+            </StackPanel>
+        </DataTemplate>
+
         <DataTemplate DataType="{x:Type s:SectionHeaderPreference}">
             <m:FoldPanel IsOpen="{Binding IsVisible}">
                 <TextBlock Margin="{StaticResource NormalMargin}" FontSize="14" FontWeight="SemiBold"
@@ -75,7 +85,7 @@
         </DataTemplate>
 
         <DataTemplate DataType="{x:Type s:ClickablePreference}">
-            <Border Style="{StaticResource PreferenceCard}"
+            <Border x:Name="Card" Style="{StaticResource PreferenceCard}"
                 m:Press.Feedback="Card" m:Press.Command="{Binding ClickCommand}">
                 <Border.InputBindings>
                     <KeyBinding Key="Enter" Command="{Binding ClickCommand}" />
@@ -93,12 +103,19 @@
                             </Style>
                         </Viewbox.Style>
                         <Canvas Width="{Binding IconViewport}" Height="{Binding IconViewport}" FlowDirection="LeftToRight">
-                            <Path Data="{Binding Icon}" Fill="{DynamicResource OnSurfaceBrush}" />
+                            <Path x:Name="IconPath" Data="{Binding Icon}" Fill="{DynamicResource OnSurfaceBrush}" />
                         </Canvas>
                     </Viewbox>
-                    <ContentControl Focusable="False" Content="{Binding}" ContentTemplate="{StaticResource PreferenceText}" />
+                    <ContentControl x:Name="CardText" Focusable="False" Content="{Binding}" ContentTemplate="{StaticResource PreferenceText}" />
                 </DockPanel>
             </Border>
+            <DataTemplate.Triggers>
+                <DataTrigger Binding="{Binding IsProminent}" Value="True">
+                    <Setter TargetName="Card" Property="Background" Value="{DynamicResource PrimaryContainerBrush}" />
+                    <Setter TargetName="IconPath" Property="Fill" Value="{DynamicResource OnPrimaryContainerBrush}" />
+                    <Setter TargetName="CardText" Property="ContentTemplate" Value="{StaticResource ProminentPreferenceText}" />
+                </DataTrigger>
+            </DataTemplate.Triggers>
         </DataTemplate>
 
         <DataTemplate DataType="{x:Type s:ListPreference}">

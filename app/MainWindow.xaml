@@ -227,6 +227,29 @@
                 </DockPanel>
             </Border>
         </DataTemplate>
+        <!-- Warns that closing the window stops the notifications. The buttons are stacked, as their texts are too long for
+             one row. -->
+        <DataTemplate DataType="{x:Type vm:CloseWarningDialogViewModel}">
+            <Border Style="{StaticResource DialogSurface}">
+                <DockPanel>
+                    <TextBlock DockPanel.Dock="Top" Margin="0,0,0,16" Style="{StaticResource HeadlineSmallText}" TextWrapping="Wrap"
+                               Text="{Binding Title}" />
+                    <StackPanel DockPanel.Dock="Bottom" Margin="0,16,0,0">
+                        <Button HorizontalAlignment="Right" Style="{StaticResource TextButton}" Command="{Binding TurnOnTrayCommand}"
+                                Content="{Binding TurnOnTrayText}" />
+                        <Button Margin="0,8,0,0" HorizontalAlignment="Right" Style="{StaticResource TextButton}"
+                                Command="{Binding CancelCommand}" Content="{Binding LeaveOpenText}" />
+                        <Button Margin="0,8,0,0" HorizontalAlignment="Right" Style="{StaticResource TextButton}"
+                                Command="{Binding CloseCommand}" Content="{Binding CloseText}" />
+                    </StackPanel>
+                    <CheckBox DockPanel.Dock="Bottom" Margin="0,16,0,0" HorizontalAlignment="Left" Style="{StaticResource LabeledCheckBox}"
+                              IsChecked="{Binding IsDoNotShowAgainChecked}" Content="{Binding DoNotShowAgainText}" />
+                    <ScrollViewer VerticalScrollBarVisibility="Auto">
+                        <TextBlock Style="{StaticResource BodyMediumText}" TextWrapping="Wrap" Text="{Binding Content}" />
+                    </ScrollViewer>
+                </DockPanel>
+            </Border>
+        </DataTemplate>
         <!-- Choices in titled groups; a choice can be shown without being available. -->
         <DataTemplate DataType="{x:Type s:GroupedListDialogViewModel}">
             <Border Style="{StaticResource DialogSurface}" Padding="0,24,0,8">
@@ -661,20 +684,28 @@
                 <StackPanel>
                     <TextBlock Margin="0,0,0,20" Style="{StaticResource BodyMediumText}" Text="{Binding Title}" />
                     <StackPanel Orientation="Horizontal">
-                        <TextBox Width="96" Height="72" FontSize="45" TextAlignment="Center" VerticalContentAlignment="Center"
-                                 MaxLength="2" Text="{Binding HourText, UpdateSourceTrigger=PropertyChanged}" />
+                        <TextBox Style="{StaticResource TimeField}" Text="{Binding HourText, UpdateSourceTrigger=PropertyChanged}" />
                         <TextBlock Margin="4,0" VerticalAlignment="Center" FontSize="57" Text=":"
                                    Foreground="{DynamicResource OnSurfaceBrush}" />
-                        <TextBox Width="96" Height="72" FontSize="45" TextAlignment="Center" VerticalContentAlignment="Center"
-                                 MaxLength="2" Text="{Binding MinuteText, UpdateSourceTrigger=PropertyChanged}" />
-                        <StackPanel Margin="12,0,0,0" Width="52" VerticalAlignment="Center"
-                                    Visibility="{Binding Is12Hour, Converter={StaticResource BooleanToVisibility}}">
-                            <RadioButton Style="{StaticResource RadioOption}" Content="{Binding AmText}"
-                                         IsChecked="{Binding IsAm, Mode=OneWay}"
-                                         Command="{Binding SelectAmCommand}" />
-                            <RadioButton Style="{StaticResource RadioOption}" Content="{Binding PmText}"
-                                         IsChecked="{Binding IsPm, Mode=OneWay}" Command="{Binding SelectPmCommand}" />
-                        </StackPanel>
+                        <TextBox Style="{StaticResource TimeField}" Text="{Binding MinuteText, UpdateSourceTrigger=PropertyChanged}" />
+                        <!-- The Tag gives each half the corners it has on the outside, inside the outline. -->
+                        <Border Margin="12,0,0,0" Width="52" Height="72" BorderBrush="{DynamicResource OutlineBrush}" BorderThickness="1"
+                                CornerRadius="8" Visibility="{Binding Is12Hour, Converter={StaticResource BooleanToVisibility}}">
+                            <UniformGrid Rows="2" Columns="1">
+                                <RadioButton Style="{StaticResource PeriodOption}" Content="{Binding AmText}"
+                                             IsChecked="{Binding IsAm, Mode=OneWay}" Command="{Binding SelectAmCommand}">
+                                    <RadioButton.Tag>
+                                        <CornerRadius TopLeft="7" TopRight="7" />
+                                    </RadioButton.Tag>
+                                </RadioButton>
+                                <RadioButton Style="{StaticResource PeriodOption}" Content="{Binding PmText}"
+                                             IsChecked="{Binding IsPm, Mode=OneWay}" Command="{Binding SelectPmCommand}">
+                                    <RadioButton.Tag>
+                                        <CornerRadius BottomLeft="7" BottomRight="7" />
+                                    </RadioButton.Tag>
+                                </RadioButton>
+                            </UniformGrid>
+                        </Border>
                     </StackPanel>
                     <StackPanel Margin="0,24,0,0" HorizontalAlignment="Right" Orientation="Horizontal">
                         <Button Style="{StaticResource TextButton}" Command="{Binding CancelCommand}" Content="{Binding CancelText}" />

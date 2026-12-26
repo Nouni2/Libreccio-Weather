@@ -1,5 +1,35 @@
 # Changelog
 
+## [0.8.0] - 2026-12-26
+
+### Added
+
+- Windows notifications for the first saved location. They arrive while the app is running, in its window or in the tray:
+  - Weather alerts, each notified once, after a background update or a refresh of the main screen. A click opens the Alerts screen on that alert.
+  - Precipitation starting, continuing or stopping in the next hour, after a background update. The notification leaves the notification center when the forecast it describes ends.
+  - Today's and tomorrow's forecasts, each at the time chosen in Settings → Notifications, with the weather's icon. One missed while the app was closed or the computer asleep is sent when the app runs again.
+- A click on a notification opens the app when it is closed.
+- Notifications of new versions of the app, with a Download button that opens the release page. "Don't show again" turns them off, and an Undo item in Settings → Notifications turns them back on.
+- Failed background updates are listed in the notification center, without coming up on screen. A click opens the errors of each location.
+- Emojis switch in Settings → Notifications, off by default: alerts, precipitation, new versions and failed updates start with an emoji, and the forecast's day and night with one for their weather.
+- While Windows blocks the app's notifications, Settings → Notifications says so and opens Windows' notification settings.
+- Closing the window while weather notifications are on and the tray icon is off asks first: turn on the tray icon and keep running there, leave the app open, or close it. "Don't show again" closes it without asking from then on.
+
+### Changed
+
+- New versions are announced by a Windows notification instead of a message in the window, which remains for when Windows blocks notifications.
+- Settings → External modules is called Mistray, and its description no longer lists widgets, a wallpaper and data sharing, which the app does not have.
+- README: Features lists every forecast, alert and temperature normals source, Scope says what the app lacks, and the screenshots are updated, with one of a notification.
+
+### Fixed
+
+- The alert, precipitation and forecast switches in Settings → Notifications had no effect.
+- The Wind card cut off its unit, such as "26 k…" for 26 km/h.
+- The Air quality card's title wrapped onto its value. The titles of the condition cards stay on one line.
+- The hour and minute fields of the time dialog were white in the dark theme. They follow the light and dark themes.
+- AM and PM were cut off in the time dialog on a 12-hour clock.
+- The README's data and privacy section named only Open-Meteo. It lists what each weather source receives, and the update check's requests to GitHub.
+
 ## [0.7.0] - 2026-12-23
 
 ### Added

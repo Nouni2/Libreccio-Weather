@@ -248,6 +248,7 @@ public sealed partial class WeatherViewModel : ObservableObject
         _ = _main.UpdateChecker?.CheckIfEnabledAsync();
         try
         {
+            Location oldLocation = _location;
             WeatherResult result = await _refresher.GetWeatherAsync(_location);
             _location = result.Location ?? (_location with { Weather = result.Weather });
             if (result.Weather is { } weather)
@@ -256,6 +257,15 @@ public sealed partial class WeatherViewModel : ObservableObject
             }
 
             _main.UpdateLocation(_location);
+
+            // Alerts are for the first location. A location without earlier weather was just added and is on screen, so its
+            // alerts are already seen.
+            if (oldLocation.Weather is { } oldWeather
+                && _main.Locations.FirstOrDefault()?.FormattedId == oldLocation.FormattedId)
+            {
+                _main.WeatherNotifications?.NotifyRefresh(_location, oldWeather);
+            }
+
             RefreshErrors.RefreshErrorHelp.ShowErrors(result.Errors, _main);
         }
         finally

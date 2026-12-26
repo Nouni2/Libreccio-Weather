@@ -92,6 +92,15 @@ public sealed class SettingsManager
     }
 
     /// <summary>
+    /// Whether update checks were turned off from the notification of a new release, which the settings offer to undo.
+    /// </summary>
+    public bool IsAppUpdateCheckStoppedFromNotification
+    {
+        get => _config.GetBoolean("app_update_check_stopped", false);
+        set => _config.PutBoolean("app_update_check_stopped", value);
+    }
+
+    /// <summary>
     /// Whether update checks also offer pre-releases. Null follows the running version: a pre-release build is
     /// offered pre-releases, a full release only full releases.
     /// </summary>
@@ -125,6 +134,15 @@ public sealed class SettingsManager
     {
         get => _config.GetBoolean("launch_at_startup_prompt", false);
         set => _config.PutBoolean("launch_at_startup_prompt", value);
+    }
+
+    /// <summary>
+    /// Whether closing the window ends the app without warning that its notifications stop.
+    /// </summary>
+    public bool IsCloseWarningDisabled
+    {
+        get => _config.GetBoolean("close_warning_disabled", false);
+        set => _config.PutBoolean("close_warning_disabled", value);
     }
 
     /// <summary>
@@ -435,6 +453,15 @@ public sealed class SettingsManager
         set => _config.PutString("calendar_alternate", value);
     }
 
+    /// <summary>
+    /// Starts every notification with an emoji, such as a warning sign for an alert.
+    /// </summary>
+    public bool AreNotificationEmojisEnabled
+    {
+        get => _config.GetBoolean("notification_emojis", false);
+        set => _config.PutBoolean("notification_emojis", value);
+    }
+
     // Forecast notifications
 
     public bool IsTodayForecastEnabled
@@ -465,6 +492,20 @@ public sealed class SettingsManager
     {
         get => _config.GetString("forecast_time_tomorrow", DefaultTomorrowForecastTime) ?? DefaultTomorrowForecastTime;
         set => SetAndNotify(() => _config.PutString("forecast_time_tomorrow", value));
+    }
+
+    /// <summary>
+    /// When the next notification of today's or tomorrow's forecast is due, in Unix time in milliseconds, or 0 when none
+    /// is planned. Kept so that one that fell due while the app was closed is sent when it starts.
+    /// </summary>
+    public long GetForecastDueTimestamp(bool today)
+    {
+        return _config.GetLong(today ? "forecast_due_today" : "forecast_due_tomorrow", 0);
+    }
+
+    public void SetForecastDueTimestamp(bool today, long value)
+    {
+        _config.PutLong(today ? "forecast_due_today" : "forecast_due_tomorrow", value);
     }
 
     // Mistray, which takes the place of the ongoing notification and keeps its settings

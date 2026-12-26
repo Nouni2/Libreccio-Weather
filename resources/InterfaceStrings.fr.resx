@@ -50,6 +50,15 @@
     <data name="forecast_column_tooltip" xml:space="preserve"><value>Infobulles des prévisions</value></data>
     <data name="windows_time_zones" xml:space="preserve"><value>Fuseaux horaires de Windows</value></data>
     <data name="debug_force_weather_update_summary" xml:space="preserve"><value>Exécute la tâche à des fins de débogage</value></data>
+    <data name="notification_emojis" xml:space="preserve"><value>Émojis</value></data>
+    <data name="app_updates_stopped" xml:space="preserve"><value>Les notifications des nouvelles versions sont désactivées, car vous avez choisi « Ne plus afficher ».</value></data>
+    <data name="notification_do_not_show_again" xml:space="preserve"><value>Ne plus afficher</value></data>
+    <data name="close_warning_title" xml:space="preserve"><value>Fermer et arrêter les notifications ?</value></data>
+    <data name="close_warning_content" xml:space="preserve"><value>Les notifications météo n’arrivent que si l’appli est en cours d’exécution. Avec l’icône de la zone de notification, l’appli continue de fonctionner après la fermeture de sa fenêtre.</value></data>
+    <data name="close_warning_turn_on_tray" xml:space="preserve"><value>Activer l’icône de la zone de notification</value></data>
+    <data name="close_warning_leave_open" xml:space="preserve"><value>Laisser l’appli ouverte</value></data>
+    <data name="debug_notification_alerts" xml:space="preserve"><value>Plusieurs alertes</value></data>
+    <data name="debug_notification_long_alert" xml:space="preserve"><value>Alerte longue</value></data>
     <data name="crash_logs_failed" xml:space="preserve"><value>Impossible d’obtenir les journaux</value></data>
     <data name="launch_at_startup" xml:space="preserve"><value>Lancer au démarrage</value></data>
     <data name="launch_at_startup_question" xml:space="preserve"><value>Lancer Libreccio Weather au démarrage ?</value></data>

@@ -94,10 +94,12 @@ public sealed class ClickablePreference : CardPreference
         string? iconKey = null,
         bool isFirst = false,
         bool isLast = false,
-        bool isEnabled = true)
+        bool isEnabled = true,
+        bool isProminent = false)
         : base(title, isFirst, isLast, isEnabled)
     {
         Summary = summary;
+        IsProminent = isProminent;
         IsClickable = onClick is not null;
         ClickCommand = new RelayCommand(() => onClick?.Invoke(), () => onClick is not null);
         if (iconKey is not null)
@@ -110,6 +112,11 @@ public sealed class ClickablePreference : CardPreference
     }
 
     public bool IsClickable { get; }
+
+    /// <summary>
+    /// Whether the card is in the primary container color, for something the user has to act on.
+    /// </summary>
+    public bool IsProminent { get; }
 
     public IRelayCommand ClickCommand { get; }
 

@@ -68,6 +68,18 @@ public static class DateFormatting
     }
 
     /// <summary>
+    /// The full date and the time to the second, such as "November 12, 2026 14:00:00".
+    /// </summary>
+    public static string GetFormattedLongDateTime(DateTimeOffset date, TimeZoneInfo timeZone)
+    {
+        string day = FormatInChosenOrder(date, timeZone, "yMMMMd") ?? FormatBestPattern(date, timeZone, "yMMMMd", "d MMMM yyyy");
+        string time = Is12Hour
+            ? FormatBestPattern(date, timeZone, "ahmmss", "h:mm:ss tt")
+            : TimeZoneInfo.ConvertTime(date, timeZone).ToString("HH:mm:ss", Strings.Culture);
+        return day + " " + time;
+    }
+
+    /// <summary>
     /// One field of a clock in a pattern such as "HH", "hh" or "mm", zero-padded. Android pads it with String.format in
     /// the default locale; ICU formats the exact pattern in the selected language, and without ICU, .NET writes Latin
     /// digits.

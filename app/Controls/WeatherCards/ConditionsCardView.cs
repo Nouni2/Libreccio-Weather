@@ -109,7 +109,11 @@ public sealed class ConditionsCardView : FrameworkElement
         Brush foreground = ResourceBrush("OnSurfaceBrush");
         FormattedText title = Text(card.Title, 16, foreground, true);
         double iconSize = title.Height;
-        title.MaxTextWidth = Math.Max(1, contentWidth - iconSize - 4);
+
+        // On a round card the title may pass the content's guidelines, up to the circle's width at the title's height,
+        // four fifths of the card.
+        title.MaxTextWidth = Math.Max(1, (rectangular ? contentWidth : size * 0.8) - iconSize - 4);
+        title.MaxLineCount = 1;
         title.Trimming = TextTrimming.CharacterEllipsis;
         double titleX = rectangular ? inset + iconSize + 4 : (size - title.Width - iconSize - 4) / 2 + iconSize + 4;
         double titleY = size * (card.Kind == ConditionsCardKind.Pollen ? 0.1 : rectangular ? 0.08 : 0.2);
@@ -157,7 +161,7 @@ public sealed class ConditionsCardView : FrameworkElement
         }
 
         double valueSize = card.Kind == ConditionsCardKind.Visibility ? 48 : 45;
-        double valueInset = card.Kind is ConditionsCardKind.Visibility or ConditionsCardKind.Pressure ? 0 : inset;
+        double valueInset = rectangular ? inset : 0;
         FormattedText value = Text(card.ValueText, valueSize, foreground);
         if (card.HalfSizeUnits)
         {

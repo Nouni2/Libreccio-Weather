@@ -148,6 +148,7 @@ public static class ThemeManager
         Add(colors, "SurfaceContainerLowBrush", scheme.SurfaceContainerLow);
         Add(colors, "SurfaceContainerBrush", scheme.SurfaceContainer);
         Add(colors, "SurfaceContainerHighBrush", scheme.SurfaceContainerHigh);
+        Add(colors, "SurfaceContainerHighestBrush", scheme.SurfaceContainerHighest);
         Add(colors, "OnSurfaceBrush", scheme.OnSurface);
         Add(colors, "OnSurfaceVariantBrush", scheme.OnSurfaceVariant);
         Add(colors, "OutlineBrush", scheme.Outline);

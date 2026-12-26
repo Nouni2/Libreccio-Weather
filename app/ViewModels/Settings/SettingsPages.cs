@@ -15,15 +15,21 @@
  */
 
 using System.Globalization;
+using LibreccioWeather.Core.Background;
 using LibreccioWeather.Core.Localization;
+using LibreccioWeather.Core.Locations;
+using LibreccioWeather.Core.Models;
 using LibreccioWeather.Core.Refresh;
 using LibreccioWeather.Core.Settings;
 using LibreccioWeather.Core.Settings.Options;
 using LibreccioWeather.Core.Sources.BrightSky;
+using LibreccioWeather.Core.Sources.Debug;
 using LibreccioWeather.Core.Sources.OpenMeteo;
 using LibreccioWeather.Core.Units;
+using LibreccioWeather.Core.Updates;
 using LibreccioWeather.Diagnostics;
 using LibreccioWeather.Startup;
+using LibreccioWeather.Updates;
 using LibreccioWeather.ViewModels.RefreshErrors;
 
 namespace LibreccioWeather.ViewModels.Settings;
@@ -70,8 +76,8 @@ public static class SettingsPages
                 isFirst: true),
             SeparatorPreference.Small,
             new ClickablePreference(
-                Strings.Get("settings_modules"),
-                Strings.Get("settings_modules_summary"),
+                Strings.Get("tray_section"),
+                Strings.Get("tray_icon"),
                 () => main.NavigateTo(Modules(main)),
                 "IconWidgets",
                 isLast: true),
@@ -96,8 +102,8 @@ public static class SettingsPages
         return new SettingsPageViewModel(Strings.Get("action_settings"), items, main.GoBack, () => Root(main), () => main.NavigateTo(About(main)));
     }
 
-    // Windows apps need no permission to notify, so Android's notification permission card has no counterpart and
-    // every item is enabled. The items after the crash logs are only in debug builds.
+    // Saving the crash logs shows a message in the window, not a notification, so it needs no permission to notify.
+    // The items after the crash logs are only in debug builds.
     public static SettingsPageViewModel Debug(MainViewModel main)
     {
         SettingsManager settings = main.Settings;
@@ -167,9 +173,77 @@ public static class SettingsPages
             }
 
             items.Add(SeparatorPreference.SectionFooter);
+            AddNotificationTools(items, main);
+            if (main.WindowsNotifications is { IsAllowed: false })
+            {
+                items.InsertRange(0, GetBlockedNotificationsCard(main, "settings_debug_notification_permission"));
+            }
         }
 
         return new SettingsPageViewModel(Strings.Get("settings_debug"), items, main.GoBack, () => Debug(main), () => main.NavigateTo(About(main)));
+    }
+
+    // Each item sends one kind of notification for the first location, with made-up alerts, precipitation and errors and the
+    // location's own forecast, whatever the notification settings.
+    private static void AddNotificationTools(List<object> items, MainViewModel main)
+    {
+        if (main.WeatherNotifications is not { } notifications)
+        {
+            return;
+        }
+
+        Action<Location> Precipitation(bool hasStarted, bool continues)
+        {
+            return location => notifications.SendPrecipitation(
+                DebugNotifications.WithPrecipitation(location, hasStarted, continues, DateTimeOffset.UtcNow));
+        }
+
+        (string Title, Action<Location> Send)[] tools =
+        [
+            (Strings.Get("alert"), location => notifications.SendAlert(
+                location, DebugNotifications.GetAlert(AlertSeverity.Severe, DateTimeOffset.UtcNow))),
+            (Strings.Get("debug_notification_alerts"), location =>
+            {
+                foreach (AlertSeverity severity in Enum.GetValues<AlertSeverity>())
+                {
+                    notifications.SendAlert(location, DebugNotifications.GetAlert(severity, DateTimeOffset.UtcNow));
+                }
+            }),
+            (Strings.Get("debug_notification_long_alert"), location => notifications.SendAlert(
+                location, DebugNotifications.GetLongAlert(DateTimeOffset.UtcNow))),
+            (Strings.Get("notification_precipitation_starting"), Precipitation(hasStarted: false, continues: true)),
+            (Strings.Get("notification_precipitation_continuing"), Precipitation(hasStarted: true, continues: true)),
+            (Strings.Get("notification_precipitation_stopping"), Precipitation(hasStarted: true, continues: false)),
+            (Strings.Get("settings_notifications_forecast_today_title"), location => notifications.ShowForecast(location, today: true)),
+            (Strings.Get("settings_notifications_forecast_tomorrow_title"), location => notifications.ShowForecast(location, today: false)),
+            (Strings.GetPlural("notification_update_error", 1, 1), location => notifications.NotifyFailures(
+                [new UpdateFailure(location, new RefreshError(
+                    RefreshErrorType.ServerUnavailable, location.ForecastSource, Core.Sources.SourceFeature.Forecast))],
+                isSilent: false)),
+            (Strings.Get("notification_app_update_available"), _ => notifications.ShowAppUpdate(new Release(
+                AppVersion.VersionName, "", AppVersion.SourceCodeLink + "/releases", IsPrerelease: false, Assets: []))),
+        ];
+
+        items.Add(SeparatorPreference.Large);
+        items.Add(new SectionHeaderPreference(Strings.Get("settings_notifications")));
+        for (int index = 0; index < tools.Length; index++)
+        {
+            Action<Location> send = tools[index].Send;
+            if (index > 0)
+            {
+                items.Add(SeparatorPreference.Small);
+            }
+
+            items.Add(new ClickablePreference(tools[index].Title, null, () =>
+            {
+                if (main.Locations.Count > 0)
+                {
+                    send(main.Locations[0]);
+                }
+            }, isFirst: index == 0, isLast: index == tools.Length - 1, isEnabled: main.Locations.Count > 0));
+        }
+
+        items.Add(SeparatorPreference.SectionFooter);
     }
 
     // Saving reads the logs from disk, so it runs on a worker thread. Once saved, the message's Open button opens the
@@ -557,21 +631,24 @@ public static class SettingsPages
         bool backgroundUpdates = settings.UpdateInterval != UpdateInterval.Never;
         string offOrUnavailable = backgroundUpdates ? off : Strings.Get("settings_unavailable_no_background_updates");
 
+        // Windows' settings can block the app's notifications, and then no switch here has an effect.
+        bool allowed = main.WindowsNotifications?.IsAllowed ?? true;
+
         SwitchPreference prereleases = new(
             Strings.Get("app_updates_prereleases"), on, off,
             settings.AppUpdateCheckPrereleases ?? Updates.AppVersion.IsPrerelease,
             value => settings.AppUpdateCheckPrereleases = value,
-            isEnabled: settings.IsAppUpdateCheckEnabled,
-            isLast: true);
+            isEnabled: settings.IsAppUpdateCheckEnabled && allowed,
+            isLast: !settings.IsAppUpdateCheckStoppedFromNotification);
 
         TimePickerPreference todayTime = new(
             main, Strings.Get("settings_notifications_forecast_time_today_title"),
             settings.TodayForecastTime, value => settings.TodayForecastTime = value,
-            isEnabled: settings.IsTodayForecastEnabled);
+            isEnabled: settings.IsTodayForecastEnabled && allowed);
         TimePickerPreference tomorrowTime = new(
             main, Strings.Get("settings_notifications_forecast_time_tomorrow_title"),
             settings.TomorrowForecastTime, value => settings.TomorrowForecastTime = value,
-            isEnabled: settings.IsTomorrowForecastEnabled,
+            isEnabled: settings.IsTomorrowForecastEnabled && allowed,
             isLast: true);
 
         List<object> items =
@@ -584,7 +661,12 @@ public static class SettingsPages
                 {
                     settings.IsAppUpdateCheckEnabled = value;
                     prereleases.IsEnabled = value;
+                    if (value && settings.IsAppUpdateCheckStoppedFromNotification)
+                    {
+                        ResumeAppUpdates(main);
+                    }
                 },
+                isEnabled: allowed,
                 isFirst: true),
             SeparatorPreference.Small,
             prereleases,
@@ -594,14 +676,20 @@ public static class SettingsPages
                 Strings.Get("settings_notifications_alerts_title"), on, offOrUnavailable,
                 settings.IsAlertPushEnabled && backgroundUpdates,
                 value => settings.IsAlertPushEnabled = value,
-                isEnabled: backgroundUpdates,
+                isEnabled: backgroundUpdates && allowed,
                 isFirst: true),
             SeparatorPreference.Small,
             new SwitchPreference(
                 Strings.Get("settings_notifications_precipitations_title"), on, offOrUnavailable,
                 settings.IsPrecipitationPushEnabled && backgroundUpdates,
                 value => settings.IsPrecipitationPushEnabled = value,
-                isEnabled: backgroundUpdates,
+                isEnabled: backgroundUpdates && allowed),
+            SeparatorPreference.Small,
+            new SwitchPreference(
+                Strings.Get("notification_emojis"), on, off,
+                settings.AreNotificationEmojisEnabled,
+                value => settings.AreNotificationEmojisEnabled = value,
+                isEnabled: allowed,
                 isLast: true),
             SeparatorPreference.Large,
             new SectionHeaderPreference(Strings.Get("settings_notifications_section_forecast")),
@@ -613,6 +701,7 @@ public static class SettingsPages
                     settings.IsTodayForecastEnabled = value;
                     todayTime.IsEnabled = value;
                 },
+                isEnabled: allowed,
                 isFirst: true),
             SeparatorPreference.Small,
             todayTime,
@@ -624,11 +713,69 @@ public static class SettingsPages
                 {
                     settings.IsTomorrowForecastEnabled = value;
                     tomorrowTime.IsEnabled = value;
-                }),
+                },
+                isEnabled: allowed),
             SeparatorPreference.Small,
             tomorrowTime,
         ];
+        if (settings.IsAppUpdateCheckStoppedFromNotification)
+        {
+            items.InsertRange(items.IndexOf(prereleases) + 1,
+            [
+                SeparatorPreference.Small,
+                new ClickablePreference(
+                    Strings.Get("action_undo"), Strings.Get("app_updates_stopped"), () => ResumeAppUpdates(main), isLast: true),
+            ]);
+        }
+
+        if (!allowed)
+        {
+            items.InsertRange(0, GetBlockedNotificationsCard(main, "settings_notifications_permission_summary"));
+        }
+
         return new SettingsPageViewModel(Strings.Get("settings_notifications"), items, main.GoBack, () => Notifications(main), () => main.NavigateTo(About(main)));
+    }
+
+    // Takes back "Don't show again", chosen on the notification of a new release. The screen is built again without the
+    // item that offers it.
+    private static void ResumeAppUpdates(MainViewModel main)
+    {
+        main.Settings.IsAppUpdateCheckStoppedFromNotification = false;
+        main.Settings.IsAppUpdateCheckEnabled = true;
+        main.RebuildOpenScreens();
+    }
+
+    private static object[] GetBlockedNotificationsCard(MainViewModel main, string summaryKey)
+    {
+        return
+        [
+            new ClickablePreference(
+                Strings.Get("settings_notifications_permission"),
+                Strings.Format(summaryKey, Strings.Get("action_grant_permission")),
+                () => OpenNotificationSettings(main),
+                "IconAbout",
+                isFirst: true,
+                isLast: true,
+                isProminent: true),
+            SeparatorPreference.Large,
+        ];
+    }
+
+    // Windows does not say when its setting changes, so the screen is built again once the user comes back to the window.
+    private static void OpenNotificationSettings(MainViewModel main)
+    {
+        if (System.Windows.Application.Current.MainWindow is { } window)
+        {
+            void OnActivated(object? sender, EventArgs e)
+            {
+                window.Activated -= OnActivated;
+                main.RecreateAllScreens();
+            }
+
+            window.Activated += OnActivated;
+        }
+
+        LinkOpener.OpenWindowsSettings("notifications");
     }
 
     // A server address: https, a host name and an optional path, ending with "/".
@@ -823,7 +970,6 @@ public static class SettingsPages
             }, isFirst: true);
         List<object> items =
         [
-            new SectionHeaderPreference(Strings.Get("tray_section")),
             notification,
             SeparatorPreference.Small,
             persistent,
@@ -840,7 +986,7 @@ public static class SettingsPages
             accessibility,
             delay,
         ];
-        return new SettingsPageViewModel(Strings.Get("settings_modules"), items, main.GoBack, () => Modules(main), () => main.NavigateTo(About(main)));
+        return new SettingsPageViewModel(Strings.Get("tray_section"), items, main.GoBack, () => Modules(main), () => main.NavigateTo(About(main)));
     }
 
     public static SettingsPageViewModel Units(MainViewModel main)

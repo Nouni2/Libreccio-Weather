@@ -53,7 +53,9 @@ Each item names the part of Breezy Weather it ports. An item is ticked once ever
   - [x] The main screen shows weather refreshed in the background
   - [x] Failed background jobs retried with linear backoff, with pending retries retained across network and power events
   - [x] Per-location exceptions and transient source errors reported as failed jobs, keeping failed secondary cities eligible for retry
-  - [ ] Current position, error notifications, alerts and precipitation notifications after an update
+  - [x] Alerts and precipitation notifications after an update
+  - [x] Error notifications after an update
+  - [ ] Current position
 - [x] Forecast and location consistency
   - [x] Tomorrow and current-day detail values use the weather snapshot's reference day
   - [x] Source parameter replacement removes obsolete sources and parameter names
@@ -277,7 +279,7 @@ Each item names the part of Breezy Weather it ports. An item is ticked once ever
   - [x] Appearance: language, applied at once, and units
   - [x] Appearance: date format, following the language or chosen from six numeric formats
   - [x] Units: temperature, precipitation, speed, distance and pressure
-  - [x] External modules: Notification widget, Persistent, Style, Temperature as status bar icon and Use feels like temperature
+  - [x] Mistray: Notification widget, Persistent, Style, Temperature as status bar icon and Use feels like temperature
   - [x] Appearance: theme and calendar
     - [x] Dark mode, day/night mode for locations and icon pack
     - [x] Calendar: Chinese, Dangi, Hebrew, Indian, Islamic and Persian dates in the detail screen's day tabs and Mistray's title
@@ -298,6 +300,7 @@ Each item names the part of Breezy Weather it ports. An item is ticked once ever
   - [x] Debug
     - [x] Share crash logs: the log's errors with the app and system versions, saved to a file that opens from the message
     - [x] Debug-build tools: force weather update, NumberFormatter and MeasureFormat switches, and a trigger for each refresh error with its help dialog
+    - [x] Debug-build tools: a sample of each notification
     - [x] Debug weather source and "Add debug location" in the location list (`DebugService`), with a test city for each weather condition and nowcast case
     - [x] Further test cities: a full forecast, each alert severity and upcoming alerts, air quality levels, pollen, day and night, polar day and night
   - [x] About screen
@@ -367,7 +370,17 @@ Each item names the part of Breezy Weather it ports. An item is ticked once ever
 
 ### Notifications
 
-- [ ] Severe weather alerts, precipitation alerts, and today's and tomorrow's forecasts
+- [x] Severe weather alerts, precipitation alerts, and today's and tomorrow's forecasts
+  - [x] New alerts of the first location after a background update, opening the Alerts screen on a click
+  - [x] Precipitation in the next hour at the first location after a background update
+  - [x] Today's and tomorrow's forecasts of the first location at the chosen times
+  - [x] New releases of the app, with a Download button
+  - [x] A click opening the app when it is closed
+  - [x] Notification settings unavailable, with a link to Windows' settings, while Windows blocks notifications
+- [x] Failed background updates, listed in the notification center with their errors
+- [x] "Don't show again" on the notification of a new release, with Undo in the settings
+- [x] Emojis in notifications, off by default
+- [x] Warning when closing the window stops the notifications, with the choice to turn on the tray icon
 
 ### Project
 

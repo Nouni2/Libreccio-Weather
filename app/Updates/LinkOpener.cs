@@ -20,7 +20,7 @@ using System.Diagnostics;
 namespace LibreccioWeather.Updates;
 
 /// <summary>
-/// Opens a web or mail link with the program Windows associates with it.
+/// Opens a web or mail link with the program Windows associates with it, or a page of Windows' settings.
 /// </summary>
 public static class LinkOpener
 {
@@ -34,6 +34,17 @@ public static class LinkOpener
             return;
         }
 
+        Start(link);
+    }
+
+    /// <param name="page">The page's name after "ms-settings:", such as "notifications".</param>
+    public static void OpenWindowsSettings(string page)
+    {
+        Start("ms-settings:" + page);
+    }
+
+    private static void Start(string link)
+    {
         try
         {
             using Process? process = Process.Start(new ProcessStartInfo(link) { UseShellExecute = true });

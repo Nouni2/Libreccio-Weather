@@ -156,12 +156,40 @@ public sealed class TrayIcon : IDisposable
                 e.Cancel = true;
                 _window.Hide();
             }
+            else if (ShouldWarnBeforeClosing)
+            {
+                // A window cannot be shown again while it is closing, so the warning waits for the cancelled close to end.
+                e.Cancel = true;
+                _ = _window.Dispatcher.InvokeAsync(WarnBeforeClosing);
+            }
             else
             {
-                PrepareForShutdown();
-                _ = _window.Dispatcher.InvokeAsync(() => Application.Current.Shutdown());
+                Quit();
             }
         }
+    }
+
+    // Closing the window a second time, over the warning itself, ends the app.
+    private bool ShouldWarnBeforeClosing => !_main.Settings.IsCloseWarningDisabled
+        && _main.Dialog is not CloseWarningDialogViewModel
+        && _main.WeatherNotifications is { AreEnabled: true };
+
+    private void WarnBeforeClosing()
+    {
+        if (_isExiting)
+        {
+            return;
+        }
+
+        // The window may be closed from the taskbar while it is minimized, which would hide the warning.
+        ShowWindow();
+        _main.ShowDialog(new CloseWarningDialogViewModel(_main, _window.Close, Quit));
+    }
+
+    private void Quit()
+    {
+        PrepareForShutdown();
+        _ = _window.Dispatcher.InvokeAsync(() => Application.Current.Shutdown());
     }
 
     private void OnWindowStateChanged(object? sender, EventArgs e)

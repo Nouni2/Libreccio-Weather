@@ -143,6 +143,45 @@
         </Setter>
     </Style>
 
+    <!-- Material 3 time input field: filled, and in the primary container color with a primary outline while focused. -->
+    <Style x:Key="TimeField" TargetType="TextBox">
+        <Setter Property="Width" Value="96" />
+        <Setter Property="Height" Value="72" />
+        <Setter Property="FontSize" Value="45" />
+        <Setter Property="Foreground" Value="{DynamicResource OnSurfaceBrush}" />
+        <Setter Property="CaretBrush" Value="{DynamicResource PrimaryBrush}" />
+        <Setter Property="Background" Value="{DynamicResource SurfaceContainerHighestBrush}" />
+        <Setter Property="BorderThickness" Value="0" />
+        <Setter Property="Padding" Value="0" />
+        <Setter Property="TextAlignment" Value="Center" />
+        <Setter Property="MaxLength" Value="2" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="TextBox">
+                    <Grid>
+                        <Border Background="{TemplateBinding Background}" CornerRadius="8" />
+                        <Border x:Name="HoverLayer" Background="{DynamicResource HoverLayerBrush}" CornerRadius="8" Visibility="Hidden" />
+                        <!-- Not rounded and not focusable; see OutlinedTextField. -->
+                        <ScrollViewer x:Name="PART_ContentHost" VerticalAlignment="Center" UseLayoutRounding="False" Focusable="False" />
+                        <Border x:Name="FocusOutline" BorderBrush="{DynamicResource PrimaryBrush}" BorderThickness="2"
+                                CornerRadius="8" IsHitTestVisible="False" Visibility="Hidden" />
+                    </Grid>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter TargetName="HoverLayer" Property="Visibility" Value="Visible" />
+                        </Trigger>
+                        <Trigger Property="IsKeyboardFocused" Value="True">
+                            <Setter TargetName="HoverLayer" Property="Visibility" Value="Hidden" />
+                            <Setter TargetName="FocusOutline" Property="Visibility" Value="Visible" />
+                            <Setter Property="Background" Value="{DynamicResource PrimaryContainerBrush}" />
+                            <Setter Property="Foreground" Value="{DynamicResource OnPrimaryContainerBrush}" />
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
     <!-- Material 3 outlined text field, 56 high, with the colors the settings' text dialog sets: a 1-pixel on-surface-variant
          outline, 2 pixels in on-surface while focused, and the error color, caret included, while its content is invalid,
          which the Tag set to True marks. -->
@@ -415,6 +454,72 @@
                         </Trigger>
                         <Trigger Property="IsMouseOver" Value="True">
                             <Setter TargetName="Container" Property="Background" Value="{DynamicResource HoverLayerBrush}" />
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <!-- Half of Material 3's AM and PM selector: the tertiary container color when chosen. The Tag holds its corners. -->
+    <Style x:Key="PeriodOption" TargetType="RadioButton">
+        <Setter Property="Foreground" Value="{DynamicResource OnSurfaceVariantBrush}" />
+        <Setter Property="Background" Value="Transparent" />
+        <Setter Property="FontSize" Value="16" />
+        <Setter Property="FontWeight" Value="Medium" />
+        <Setter Property="Cursor" Value="Hand" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="RadioButton">
+                    <Grid Background="Transparent">
+                        <Border Background="{TemplateBinding Background}" CornerRadius="{Binding Tag, RelativeSource={RelativeSource TemplatedParent}}" />
+                        <Border x:Name="HoverLayer" Background="{DynamicResource HoverLayerBrush}" Visibility="Hidden"
+                                CornerRadius="{Binding Tag, RelativeSource={RelativeSource TemplatedParent}}" />
+                        <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+                    </Grid>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsChecked" Value="True">
+                            <Setter Property="Background" Value="{DynamicResource TertiaryContainerBrush}" />
+                            <Setter Property="Foreground" Value="{DynamicResource OnTertiaryContainerBrush}" />
+                        </Trigger>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter TargetName="HoverLayer" Property="Visibility" Value="Visible" />
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <!-- A Material 3 checkbox followed by its label. -->
+    <Style x:Key="LabeledCheckBox" TargetType="CheckBox">
+        <Setter Property="Foreground" Value="{DynamicResource OnSurfaceBrush}" />
+        <Setter Property="FontSize" Value="14" />
+        <Setter Property="Cursor" Value="Hand" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="CheckBox">
+                    <StackPanel Background="Transparent" Orientation="Horizontal">
+                        <Grid Width="40" Height="40" Margin="-11,0,0,0">
+                            <Ellipse x:Name="HoverLayer" Fill="{DynamicResource HoverLayerBrush}" Visibility="Hidden" />
+                            <Border x:Name="Box" Width="18" Height="18" CornerRadius="2" BorderThickness="2"
+                                    BorderBrush="{DynamicResource OnSurfaceVariantBrush}" />
+                            <Viewbox x:Name="Mark" Width="18" Height="18" FlowDirection="LeftToRight" Visibility="Hidden">
+                                <Canvas Width="24" Height="24">
+                                    <Path Fill="{DynamicResource OnPrimaryBrush}" Data="M9,16.17L4.83,12L3.41,13.41L9,19L21,7L19.59,5.59Z" />
+                                </Canvas>
+                            </Viewbox>
+                        </Grid>
+                        <ContentPresenter VerticalAlignment="Center" />
+                    </StackPanel>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsChecked" Value="True">
+                            <Setter TargetName="Box" Property="Background" Value="{DynamicResource PrimaryBrush}" />
+                            <Setter TargetName="Box" Property="BorderBrush" Value="{DynamicResource PrimaryBrush}" />
+                            <Setter TargetName="Mark" Property="Visibility" Value="Visible" />
+                        </Trigger>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter TargetName="HoverLayer" Property="Visibility" Value="Visible" />
                         </Trigger>
                     </ControlTemplate.Triggers>
                 </ControlTemplate>

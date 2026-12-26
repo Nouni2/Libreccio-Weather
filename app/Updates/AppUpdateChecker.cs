@@ -19,6 +19,7 @@ using System.Windows.Threading;
 using LibreccioWeather.Core.Localization;
 using LibreccioWeather.Core.Settings;
 using LibreccioWeather.Core.Updates;
+using LibreccioWeather.Notifications;
 using LibreccioWeather.ViewModels;
 
 namespace LibreccioWeather.Updates;
@@ -26,7 +27,8 @@ namespace LibreccioWeather.Updates;
 /// <summary>
 /// Checks GitHub for a newer release of Libreccio Weather and tells the user about it.
 /// </summary>
-public sealed class AppUpdateChecker(SettingsManager settings, GetApplicationRelease getApplicationRelease, Dispatcher dispatcher)
+public sealed class AppUpdateChecker(
+    SettingsManager settings, GetApplicationRelease getApplicationRelease, WeatherNotifications notifications, Dispatcher dispatcher)
 {
     /// <summary>
     /// The window's view model, which shows the message about a new release.
@@ -71,9 +73,14 @@ public sealed class AppUpdateChecker(SettingsManager settings, GetApplicationRel
         }
     }
 
-    // The release page opens from the message, as the notification's Download action opens it.
+    // A message in the window takes the notification's place when Windows blocks notifications.
     private void PromptUpdate(Release release)
     {
+        if (notifications.ShowAppUpdate(release))
+        {
+            return;
+        }
+
         Main?.ShowSnackbar(
             Strings.Get("notification_app_update_available") + " " + release.Version,
             Strings.Get("action_download"),

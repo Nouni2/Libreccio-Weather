@@ -22,6 +22,7 @@ using LibreccioWeather.Background;
 using LibreccioWeather.Core.Background;
 using LibreccioWeather.Core.Database;
 using LibreccioWeather.Core.Localization;
+using LibreccioWeather.Core.Notifications;
 using LibreccioWeather.Core.Processes;
 using LibreccioWeather.Core.Refresh;
 using LibreccioWeather.Core.Settings;
@@ -41,6 +42,7 @@ using LibreccioWeather.Display;
 using LibreccioWeather.Icons;
 using LibreccioWeather.Input;
 using LibreccioWeather.Localization;
+using LibreccioWeather.Notifications;
 using LibreccioWeather.Startup;
 using LibreccioWeather.Tray;
 using LibreccioWeather.Updates;
@@ -55,6 +57,10 @@ public partial class App : System.Windows.Application
     private static readonly HttpClient HttpClient = CreateHttpClient();
 
     private WeatherUpdateScheduler? _updateScheduler;
+    private ForecastNotificationScheduler? _todayForecastScheduler;
+    private ForecastNotificationScheduler? _tomorrowForecastScheduler;
+    private WindowsNotifications? _windowsNotifications;
+    private NotificationArguments? _pendingNotification;
     private SeasonalWindowIcon? _windowIcon;
     private TrayIcon? _trayIcon;
     private SingleInstance? _instance;
@@ -118,6 +124,11 @@ public partial class App : System.Windows.Application
         // The language is set before the first window opens, because translated text is read when XAML loads.
         Strings.Culture = AppLanguages.Resolve(settings.Language, CultureInfo.CurrentUICulture);
 
+        // Windows waits for this registration when a click on a notification started the app.
+        _windowsNotifications = new WindowsNotifications();
+        _windowsNotifications.Register(arguments =>
+            _ = Dispatcher.InvokeAsync(() => OpenNotification(NotificationArguments.Parse(arguments))));
+
         WeatherDatabase database = new(WeatherDatabase.DefaultPath);
         database.EnsureCreated();
 
@@ -154,10 +165,18 @@ public partial class App : System.Windows.Application
         ], otherSources: [new NaturalEarthService()]);
         WeatherRefresher refresher = new(sources, weather, settings, locations);
         WeatherUpdateJob updateJob = new(refresher, locations, weather, settings);
+        string regionCode = RegionInfo.CurrentRegion.TwoLetterISORegionName;
+        WeatherNotifications notifications = new(_windowsNotifications, settings, sources, regionCode);
+        updateJob.FirstLocationUpdated += (_, update) => notifications.NotifyUpdate(update);
+        updateJob.UpdateFailed += (_, failures) => notifications.NotifyFailures(failures);
         MainViewModel viewModel = new(
-            openMeteo, sources, refresher, locations, weather, updateJob, settings, RegionInfo.CurrentRegion.TwoLetterISORegionName);
+            openMeteo, sources, refresher, locations, weather, updateJob, settings, regionCode)
+        {
+            WindowsNotifications = _windowsNotifications,
+            WeatherNotifications = notifications,
+        };
         AppUpdateChecker updateChecker = new(
-            settings, new GetApplicationRelease(settings, new ReleaseService(HttpClient)), Dispatcher) { Main = viewModel };
+            settings, new GetApplicationRelease(settings, new ReleaseService(HttpClient)), notifications, Dispatcher) { Main = viewModel };
         viewModel.UpdateChecker = updateChecker;
         MainWindow window = new() { DataContext = viewModel };
         _windowIcon = new SeasonalWindowIcon(window, settings);
@@ -174,6 +193,12 @@ public partial class App : System.Windows.Application
 
         _trayIcon = new TrayIcon(window, viewModel);
         _windowReady = true;
+        if (_pendingNotification is { } pendingNotification)
+        {
+            _pendingNotification = null;
+            OpenNotification(pendingNotification);
+        }
+
         if (_activationPending)
         {
             ActivateMainWindow();
@@ -189,6 +214,10 @@ public partial class App : System.Windows.Application
         _updateScheduler = new WeatherUpdateScheduler(updateJob, settings);
         _updateScheduler.JobFinished += (_, _) => _ = updateChecker.CheckIfEnabledAsync();
         _updateScheduler.Start();
+        _todayForecastScheduler = new ForecastNotificationScheduler(today: true, settings, locations, weather, notifications);
+        _todayForecastScheduler.Start();
+        _tomorrowForecastScheduler = new ForecastNotificationScheduler(today: false, settings, locations, weather, notifications);
+        _tomorrowForecastScheduler.Start();
     }
 
     protected override void OnExit(ExitEventArgs e)
@@ -202,6 +231,9 @@ public partial class App : System.Windows.Application
         _windowReady = false;
         _trayIcon?.Dispose();
         _updateScheduler?.Dispose();
+        _todayForecastScheduler?.Dispose();
+        _tomorrowForecastScheduler?.Dispose();
+        _windowsNotifications?.Dispose();
         _windowIcon?.Dispose();
         _instance?.Dispose();
         base.OnExit(e);
@@ -217,6 +249,24 @@ public partial class App : System.Windows.Application
 
         _activationPending = false;
         _trayIcon?.ShowWindow();
+    }
+
+    // A click that started the app arrives before its window is ready, and waits for it.
+    private void OpenNotification(NotificationArguments arguments)
+    {
+        if (!_windowReady)
+        {
+            _pendingNotification = arguments;
+            return;
+        }
+
+        // The other actions need no window, so one hidden in the tray stays there.
+        if (arguments.Action is NotificationAction.ShowLocation or NotificationAction.ShowAlerts)
+        {
+            _trayIcon?.ShowWindow();
+        }
+
+        (MainWindow?.DataContext as MainViewModel)?.OpenFromNotification(arguments);
     }
 
     protected override void OnSessionEnding(SessionEndingCancelEventArgs e)

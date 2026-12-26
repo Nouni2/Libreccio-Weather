@@ -9,7 +9,7 @@
 [![.NET 10](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 [![WPF](https://img.shields.io/badge/UI-WPF-512BD4)](https://learn.microsoft.com/dotnet/desktop/wpf/)
 [![Licence](https://img.shields.io/github/license/Nouni2/Libreccio-Weather)](LICENCE.md)
-[![Release v0.7.0](https://img.shields.io/badge/release-v0.7.0-red)](https://github.com/Nouni2/Libreccio-Weather/releases/tag/v0.7.0)
+[![Release v0.8.0](https://img.shields.io/badge/release-v0.8.0-red)](https://github.com/Nouni2/Libreccio-Weather/releases/tag/v0.8.0)
 
 #### Libreccio Weather is an unofficial Windows port of [Breezy Weather](https://github.com/breezy-weather/breezy-weather), free and open source.
 
@@ -17,7 +17,7 @@
 
 ## Download
 
-Download `0.7.0` from its [GitHub release](https://github.com/Nouni2/Libreccio-Weather/releases/tag/v0.7.0).
+Download `0.8.0` from its [GitHub release](https://github.com/Nouni2/Libreccio-Weather/releases/tag/v0.8.0).
 
 Libreccio Weather is developed and tested on Windows 11. Solar calculations require an x64 process.
 
@@ -45,23 +45,26 @@ Libreccio Weather is developed and tested on Windows 11. Solar calculations requ
 |:---:|:---:|:---:|
 | <img src="assets/images/tokyo.png" alt="The main screen for Tokyo"> | <img src="assets/images/cape-town.png" alt="The main screen for Cape Town"> | <img src="assets/images/phoenix.png" alt="The main screen for Phoenix"> |
 
-| Locations | Settings | Mistray |
-|:---:|:---:|:---:|
-| <img src="assets/images/locations.png" alt="The list of saved locations"> | <img src="assets/images/settings.png" alt="The settings home"> | <img src="assets/images/tray.png" alt="Mistray's daily forecast popup above the tray icon"> |
+| Locations | Settings | Mistray | Notification |
+|:---:|:---:|:---:|:---:|
+| <img src="assets/images/locations.png" alt="The list of saved locations"> | <img src="assets/images/settings.png" alt="The settings home"> | <img src="assets/images/tray.png" alt="Mistray's daily forecast popup above the tray icon"> | <img src="assets/images/notification.png" alt="A Windows notification with today's forecast"> |
 
 </details>
 
 ## Features
 
-- Current weather and daily and hourly forecasts from Open-Meteo, and from Bright Sky (DWD) in Germany, with its weather alerts. Air quality and pollen depend on coverage; pollen covers Europe.
+- Current weather and daily and hourly forecasts from Open-Meteo, Bright Sky (DWD) in Germany, Météo-France, MET Norway and the U.S. National Weather Service. Air quality and pollen depend on coverage; pollen covers Europe.
+- Weather alerts from Bright Sky, Météo-France, MET Norway, the U.S. National Weather Service and 17 ClimWeb sources in Africa, for the countries each one covers.
+- Temperature normals from NCEI, Météo-France and six of the ClimWeb sources.
 - Location search, saved locations, reordering and Undo after deletion.
 - Forecast charts and daily detail pages for temperature, feels-like temperature, precipitation, wind, air quality and UV.
 - Cards for current conditions, including humidity and dew point, visibility, pressure and pollen.
 - Sunrise, sunset, twilight and day length from [Seasonal++](https://github.com/Nouni2/Seasonal-plus-plus); moonrise, moonset, phases and altitude charts.
 - Mistray condition and temperature icons, with an optional second icon. Four popup styles: compact, multiple locations, daily and hourly.
-- Background updates with a refresh interval and Battery saver setting, plus saved forecasts for offline use.
+- Windows notifications for weather alerts, precipitation, and today's and tomorrow's forecasts at the first saved location, while the app is running in its window or in the tray.
+- Background updates with a refresh interval and Battery saver setting, plus saved forecasts for offline use. The app can launch when you sign in to Windows.
 - The 66 languages Breezy Weather is translated into, laid out right to left in Arabic, Persian, Hebrew, Urdu and Central Kurdish, with localized dates and numbers and a choice of measurement units.
-- A dark Material 3 interface with per-monitor scaling and animations at the monitor's refresh rate.
+- Light and dark Material 3 themes, with per-monitor scaling and animations at the monitor's refresh rate.
 - An experimental desktop mode with compact controls, keyboard shortcuts and location context menus.
 
 ## Origin
@@ -78,15 +81,32 @@ The main window uses the selected location's meteorological season for its icon,
 
 ## Scope
 
-In `0.7.0`, you get light and dark themes and forecasts from Open-Meteo, Bright Sky in Germany, Météo-France, MET Norway and the U.S. National Weather Service. NCEI supplies temperature normals. All 17 ClimWeb sources supply alerts, and six also supply temperature normals.
+In `0.8.0`, you get 23 of Breezy Weather's 69 weather sources. The [roadmap](ROADMAP.md) lists the 46 others and the state of each part of the port.
 
-The app can launch when you sign in to Windows. See the [roadmap](ROADMAP.md) for automatic location detection and Windows weather notifications.
+These parts of Breezy Weather are not in the app:
 
-The bundled solar DLL requires x64; you cannot use it in an ARM64 process.
+- Automatic location. You add places through the search.
+- Home screen widgets, the live wallpaper and sharing weather data with other apps.
+
+Sunrise, sunset, twilight and day length need an x64 process; the library that calculates them does not run in an ARM64 one.
 
 ## Data and privacy
 
-You send search terms and location coordinates to [Open-Meteo](https://open-meteo.com/) when you search for a place or request weather. Read [Open-Meteo's privacy policy](https://open-meteo.com/en/terms#privacy).
+When you search for a place, the app sends your search terms to [Open-Meteo](https://open-meteo.com/).
+
+When it refreshes the weather, it sends the location's coordinates to the weather sources that location uses. The app chooses them by country when you add a location, and you can change them in the location's weather sources.
+
+| Source | Receives | Privacy policy |
+|---|---|---|
+| Open-Meteo | Search terms, coordinates | [Open-Meteo](https://open-meteo.com/en/terms#privacy) |
+| Bright Sky | Coordinates | [Bright Sky](https://brightsky.dev/) |
+| Météo-France | Coordinates | [Météo-France](https://meteofrance.com/application-meteo-france-politique-de-confidentialite) |
+| MET Norway | Coordinates | [MET Norway](https://www.met.no/en/About-us/privacy) |
+| U.S. National Weather Service | Coordinates | [National Weather Service](https://www.weather.gov/privacy) |
+| NCEI | The bounds of an area centered on the coordinates | [NCEI](https://www.ncei.noaa.gov/privacy) |
+| ClimWeb sources | The nearest city in the source's list, for temperature normals | |
+
+With update checks on, the app asks [GitHub](https://github.com/) for its list of releases. They are off by default.
 
 Find your saved locations, weather cache and settings in `%LOCALAPPDATA%\Libreccio Weather\`. You need an internet connection to download new forecasts.
 

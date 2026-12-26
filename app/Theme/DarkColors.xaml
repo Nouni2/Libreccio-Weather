@@ -28,6 +28,7 @@
     <SolidColorBrush x:Key="MainCardTextBrush" po:Freeze="True" Color="#E3E2E6" />
     <SolidColorBrush x:Key="BodyTextBrush" po:Freeze="True" Color="#999999" />
     <SolidColorBrush x:Key="SurfaceContainerHighBrush" po:Freeze="True" Color="#2B2930" />
+    <SolidColorBrush x:Key="SurfaceContainerHighestBrush" po:Freeze="True" Color="#36343B" />
     <SolidColorBrush x:Key="OnSurfaceBrush" po:Freeze="True" Color="#E6E0E9" />
     <SolidColorBrush x:Key="OnSurfaceVariantBrush" po:Freeze="True" Color="#CAC4D0" />
     <SolidColorBrush x:Key="PrimaryBrush" po:Freeze="True" Color="#D0BCFF" />
